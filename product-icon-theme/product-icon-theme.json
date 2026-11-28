@@ -30,764 +30,36 @@
             "fontCharacter": "\\e853",
             "fontId": "normal"
         },
+        "account": {
+            "fontCharacter": "\\e853",
+            "fontId": "normal"
+        },
         "breakpoints-activate": {
             "fontCharacter": "\\e72e",
             "fontId": "normal"
         },
-        "breakpoints-remove-all": {
-            "fontCharacter": "\\eb80",
-            "fontId": "normal"
-        },
-        "breakpoints-view-icon": {
-            "fontCharacter": "\\10FFBF",
-            "fontId": "normal"
-        },
-        "callhierarchy-incoming": {
-            "fontCharacter": "\\e649",
-            "fontId": "normal"
-        },
-        "callhierarchy-outgoing": {
-            "fontCharacter": "\\e61d",
-            "fontId": "normal"
-        },
-        "callstack-view-icon": {
-            "fontCharacter": "\\10FFBF",
-            "fontId": "normal"
-        },
-        "callstack-view-session": {
-            "fontCharacter": "\\f0fa",
-            "fontId": "normal"
-        },
-        "chat-editor-label-icon": {
-            "fontCharacter": "\\e0bf",
-            "fontId": "normal"
-        },
-        "comments-view-icon": {
-            "fontCharacter": "\\e0bf",
-            "fontId": "normal"
-        },
-        "debug-collapse-all": {
-            "fontCharacter": "\\e944",
-            "fontId": "normal"
-        },
-        "debug-configure": {
-            "fontCharacter": "\\e8b8",
-            "fontId": "normal"
-        },
-        "debug-console": {
-            "fontCharacter": "\\e868",
-            "fontId": "normal"
-        },
-        "debug-console-clear-all": {
-            "fontCharacter": "\\e0b8",
-            "fontId": "normal"
-        },
-        "debug-console-evaluation-input": {
-            "fontCharacter": "\\e941",
-            "fontId": "normal"
-        },
-        "debug-console-evaluation-prompt": {
-            "fontCharacter": "\\f46a",
-            "fontId": "normal"
-        },
-        "debug-console-view-icon": {
-            "fontCharacter": "\\e868",
-            "fontId": "normal"
-        },
-        "debug-continue": {
-            "fontCharacter": "\\e037",
-            "fontId": "normal"
-        },
-        "debug-disconnect": {
-            "fontCharacter": "\\f35a",
-            "fontId": "normal"
-        },
-        "debug-gripper": {
-            "fontCharacter": "\\e945",
-            "fontId": "normal"
-        },
-        "debug-pause": {
-            "fontCharacter": "\\e034",
-            "fontId": "normal"
-        },
-        "debug-restart": {
-            "fontCharacter": "\\e5d5",
-            "fontId": "normal"
-        },
-        "debug-restart-frame": {
-            "fontCharacter": "\\e8ba",
-            "fontId": "normal"
-        },
-        "debug-reverse-continue": {
-            "fontCharacter": "\\e020",
-            "fontId": "normal"
-        },
-        "debug-stackframe": {
-            "fontCharacter": "\\f500",
-            "fontId": "normal"
-        },
-        "debug-stackframe-focused": {
-            "fontCharacter": "\\f500",
-            "fontId": "normal"
-        },
-        "debug-start": {
-            "fontCharacter": "\\e037",
-            "fontId": "normal"
-        },
-        "debug-step-back": {
-            "fontCharacter": "\\e166",
-            "fontId": "normal"
-        },
-        "debug-step-into": {
-            "fontCharacter": "\\f701",
-            "fontId": "normal"
-        },
-        "debug-step-out": {
-            "fontCharacter": "\\f700",
-            "fontId": "normal"
-        },
-        "debug-step-over": {
-            "fontCharacter": "\\f6ff",
-            "fontId": "normal"
-        },
-        "debug-stop": {
-            "fontCharacter": "\\e047",
-            "fontId": "normal"
-        },
-        "default-view-icon": {
-            "fontCharacter": "\\e65a",
-            "fontId": "normal"
-        },
-        "diff-editor-next-change": {
-            "fontCharacter": "\\e5db",
-            "fontId": "normal"
-        },
-        "diff-editor-previous-change": {
-            "fontCharacter": "\\e5d8",
-            "fontId": "normal"
-        },
-        "diff-editor-toggle-whitespace": {
-            "fontCharacter": "\\f865",
+        "activate-breakpoints": {
+            "fontCharacter": "\\e72e",
             "fontId": "normal"
         },
         "diff-insert": {
             "fontCharacter": "\\f3dd",
             "fontId": "normal"
         },
-        "diff-remove": {
-            "fontCharacter": "\\e15b",
-            "fontId": "normal"
-        },
-        "diff-review-close": {
-            "fontCharacter": "\\e5cd",
-            "fontId": "normal"
-        },
         "diff-review-insert": {
             "fontCharacter": "\\f3dd",
-            "fontId": "normal"
-        },
-        "diff-review-remove": {
-            "fontCharacter": "\\e15b",
-            "fontId": "normal"
-        },
-        "disassembly-editor-label-icon": {
-            "fontCharacter": "\\10FFBF",
-            "fontId": "normal"
-        },
-        "explorer-view-icon": {
-            "fontCharacter": "\\e2c7",
-            "fontId": "normal"
-        },
-        "extensions-clear-search-results": {
-            "fontCharacter": "\\e0b8",
-            "fontId": "normal"
-        },
-        "extensions-configure-recommended": {
-            "fontCharacter": "\\e3c9",
-            "fontId": "normal"
-        },
-        "extensions-editor-label-icon": {
-            "fontCharacter": "\\e1bd",
-            "fontId": "normal"
-        },
-        "extensions-filter": {
-            "fontCharacter": "\\ef4f",
-            "fontId": "normal"
-        },
-        "extensions-info-message": {
-            "fontCharacter": "\\e88e",
-            "fontId": "normal"
-        },
-        "extensions-install-count": {
-            "fontCharacter": "\\e2c0",
-            "fontId": "normal"
-        },
-        "extensions-install-local-in-remote": {
-            "fontCharacter": "\\e2c0",
-            "fontId": "normal"
-        },
-        "extensions-install-workspace-recommended": {
-            "fontCharacter": "\\e2c0",
-            "fontId": "normal"
-        },
-        "extensions-manage": {
-            "fontCharacter": "\\e8b8",
-            "fontId": "normal"
-        },
-        "extensions-rating": {
-            "fontCharacter": "\\f0ec",
-            "fontId": "normal"
-        },
-        "extensions-refresh": {
-            "fontCharacter": "\\e5d5",
-            "fontId": "normal"
-        },
-        "extensions-remote": {
-            "fontCharacter": "\\e1e2",
-            "fontId": "normal"
-        },
-        "extensions-star-empty": {
-            "fontCharacter": "\\f0ec",
-            "fontId": "normal"
-        },
-        "extensions-star-full": {
-            "fontCharacter": "\\f0ec",
-            "fontId": "fill"
-        },
-        "extensions-star-half": {
-            "fontCharacter": "\\ec45",
-            "fontId": "normal"
-        },
-        "extensions-sync-enabled": {
-            "fontCharacter": "\\e627",
-            "fontId": "normal"
-        },
-        "extensions-sync-ignored": {
-            "fontCharacter": "\\e628",
-            "fontId": "normal"
-        },
-        "extensions-view-icon": {
-            "fontCharacter": "\\e1bd",
-            "fontId": "normal"
-        },
-        "extensions-warning-message": {
-            "fontCharacter": "\\e002",
-            "fontId": "normal"
-        },
-        "find-collapsed": {
-            "fontCharacter": "\\f46a",
-            "fontId": "normal"
-        },
-        "find-expanded": {
-            "fontCharacter": "\\e313",
-            "fontId": "normal"
-        },
-        "find-next-match": {
-            "fontCharacter": "\\e5db",
-            "fontId": "normal"
-        },
-        "find-previous-match": {
-            "fontCharacter": "\\e5d8",
-            "fontId": "normal"
-        },
-        "find-replace": {
-            "fontCharacter": "\\e8d4",
-            "fontId": "normal"
-        },
-        "find-replace-all": {
-            "fontCharacter": "\\e877",
-            "fontId": "normal"
-        },
-        "find-selection": {
-            "fontCharacter": "\\e896",
-            "fontId": "normal"
-        },
-        "folding-collapsed": {
-            "fontCharacter": "\\f46a",
-            "fontId": "normal"
-        },
-        "folding-expanded": {
-            "fontCharacter": "\\e313",
-            "fontId": "normal"
-        },
-        "getting-started-beginner": {
-            "fontCharacter": "\\f3e3",
-            "fontId": "normal"
-        },
-        "getting-started-item-checked": {
-            "fontCharacter": "\\e86c",
-            "fontId": "fill"
-        },
-        "getting-started-setup": {
-            "fontCharacter": "\\e87d",
-            "fontId": "normal"
-        },
-        "goto-next-location": {
-            "fontCharacter": "\\e5db",
-            "fontId": "normal"
-        },
-        "goto-previous-location": {
-            "fontCharacter": "\\e5d8",
             "fontId": "normal"
         },
         "keybindings-add": {
             "fontCharacter": "\\f3dd",
             "fontId": "normal"
         },
-        "keybindings-edit": {
-            "fontCharacter": "\\e3c9",
-            "fontId": "normal"
-        },
-        "keybindings-editor-label-icon": {
-            "fontCharacter": "\\e312",
-            "fontId": "normal"
-        },
-        "keybindings-record-keys": {
-            "fontCharacter": "\\10FFBC",
-            "fontId": "normal"
-        },
-        "loaded-scripts-view-icon": {
-            "fontCharacter": "\\10FFBF",
-            "fontId": "normal"
-        },
-        "marker-navigation-next": {
-            "fontCharacter": "\\e313",
-            "fontId": "normal"
-        },
-        "marker-navigation-previous": {
-            "fontCharacter": "\\e316",
-            "fontId": "normal"
-        },
-        "markers-view-filter": {
-            "fontCharacter": "\\ef4f",
-            "fontId": "normal"
-        },
-        "markers-view-icon": {
-            "fontCharacter": "\\e002",
-            "fontId": "normal"
-        },
-        "markers-view-multi-line-collapsed": {
-            "fontCharacter": "\\e313",
-            "fontId": "normal"
-        },
-        "markers-view-multi-line-expanded": {
-            "fontCharacter": "\\e316",
-            "fontId": "normal"
-        },
-        "multi-diff-editor-label-icon": {
-            "fontCharacter": "\\eb7d",
-            "fontId": "normal"
-        },
-        "notebook-clear": {
-            "fontCharacter": "\\e0b8",
-            "fontId": "normal"
-        },
-        "notebook-collapsed": {
-            "fontCharacter": "\\f46a",
-            "fontId": "normal"
-        },
-        "notebook-delete-cell": {
-            "fontCharacter": "\\e872",
-            "fontId": "normal"
-        },
-        "notebook-edit": {
-            "fontCharacter": "\\e3c9",
-            "fontId": "normal"
-        },
-        "notebook-execute": {
-            "fontCharacter": "\\e037",
-            "fontId": "normal"
-        },
-        "notebook-execute-all": {
-            "fontCharacter": "\\e05f",
-            "fontId": "normal"
-        },
-        "notebook-expanded": {
-            "fontCharacter": "\\e313",
-            "fontId": "normal"
-        },
-        "notebook-kernel-configure": {
-            "fontCharacter": "\\e8b8",
-            "fontId": "normal"
-        },
-        "notebook-kernel-select": {
-            "fontCharacter": "\\e30d",
-            "fontId": "normal"
-        },
-        "notebook-mimetype": {
-            "fontCharacter": "\\e86f",
-            "fontId": "normal"
-        },
-        "notebook-move-down": {
-            "fontCharacter": "\\e5db",
-            "fontId": "normal"
-        },
-        "notebook-move-up": {
-            "fontCharacter": "\\e5d8",
-            "fontId": "normal"
-        },
-        "notebook-open-as-text": {
-            "fontCharacter": "\\f84d",
-            "fontId": "normal"
-        },
-        "notebook-render-output": {
-            "fontCharacter": "\\efad",
-            "fontId": "normal"
-        },
-        "notebook-revert": {
-            "fontCharacter": "\\e166",
-            "fontId": "normal"
-        },
-        "notebook-split-cell": {
-            "fontCharacter": "\\f06d",
-            "fontId": "normal"
-        },
-        "notebook-state-error": {
-            "fontCharacter": "\\e5c9",
-            "fontId": "normal"
-        },
-        "notebook-state-success": {
-            "fontCharacter": "\\e5ca",
-            "fontId": "normal"
-        },
-        "notebook-stop-edit": {
-            "fontCharacter": "\\e5ca",
-            "fontId": "normal"
-        },
-        "notebook-unfold": {
-            "fontCharacter": "\\e946",
-            "fontId": "normal"
-        },
-        "notifications-clear": {
-            "fontCharacter": "\\e5cd",
-            "fontId": "normal"
-        },
-        "notifications-clear-all": {
-            "fontCharacter": "\\e0b8",
-            "fontId": "normal"
-        },
-        "notifications-collapse": {
-            "fontCharacter": "\\e313",
-            "fontId": "normal"
-        },
-        "notifications-configure": {
-            "fontCharacter": "\\e8b8",
-            "fontId": "normal"
-        },
-        "notifications-expand": {
-            "fontCharacter": "\\e316",
-            "fontId": "normal"
-        },
-        "notifications-hide": {
-            "fontCharacter": "\\e313",
-            "fontId": "normal"
-        },
-        "open-editors-view-icon": {
-            "fontCharacter": "\\f53e",
-            "fontId": "normal"
-        },
-        "outline-view-icon": {
-            "fontCharacter": "\\f500",
-            "fontId": "normal"
-        },
-        "output-view-icon": {
-            "fontCharacter": "\\ebbe",
-            "fontId": "normal"
-        },
-        "panel-close": {
-            "fontCharacter": "\\e5cd",
-            "fontId": "normal"
-        },
-        "panel-maximize": {
-            "fontCharacter": "\\e316",
-            "fontId": "normal"
-        },
-        "panel-restore": {
-            "fontCharacter": "\\e313",
-            "fontId": "normal"
-        },
-        "parameter-hints-next": {
-            "fontCharacter": "\\e313",
-            "fontId": "normal"
-        },
-        "parameter-hints-previous": {
-            "fontCharacter": "\\e316",
-            "fontId": "normal"
-        },
-        "ports-forward-icon": {
-            "fontCharacter": "\\e145",
-            "fontId": "normal"
-        },
-        "ports-open-browser-icon": {
-            "fontCharacter": "\\e894",
-            "fontId": "normal"
-        },
-        "ports-stop-forward-icon": {
-            "fontCharacter": "\\e5cd",
-            "fontId": "normal"
-        },
-        "ports-view-icon": {
-            "fontCharacter": "\\e63c",
-            "fontId": "normal"
-        },
-        "preferences-clear-input": {
-            "fontCharacter": "\\e0b8",
-            "fontId": "normal"
-        },
-        "preferences-open-settings": {
-            "fontCharacter": "\\f3b2",
-            "fontId": "normal"
-        },
-        "private-ports-view-icon": {
-            "fontCharacter": "\\e897",
-            "fontId": "normal"
-        },
-        "public-ports-view-icon": {
-            "fontCharacter": "\\e8f4",
-            "fontId": "normal"
-        },
-        "refactor-preview-view-icon": {
-            "fontCharacter": "\\f3e3",
-            "fontId": "normal"
-        },
-        "remote-explorer-documentation": {
-            "fontCharacter": "\\f53e",
-            "fontId": "normal"
-        },
-        "remote-explorer-get-started": {
-            "fontCharacter": "\\f0ec",
-            "fontId": "normal"
-        },
-        "remote-explorer-report-issues": {
-            "fontCharacter": "\\e0b7",
-            "fontId": "normal"
-        },
-        "remote-explorer-review-issues": {
-            "fontCharacter": "\\e39e",
-            "fontId": "normal"
-        },
-        "remote-explorer-view-icon": {
-            "fontCharacter": "\\f3db",
-            "fontId": "normal"
-        },
-        "review-comment-collapse": {
-            "fontCharacter": "\\e316",
-            "fontId": "normal"
-        },
-        "run-view-icon": {
-            "fontCharacter": "\\10FFBF",
-            "fontId": "normal"
-        },
-        "runtime-extensions-editor-label-icon": {
-            "fontCharacter": "\\e1bd",
-            "fontId": "normal"
-        },
-        "search-clear-results": {
-            "fontCharacter": "\\e0b8",
-            "fontId": "normal"
-        },
-        "search-collapse-results": {
-            "fontCharacter": "\\e944",
-            "fontId": "normal"
-        },
-        "search-details": {
-            "fontCharacter": "\\e5d3",
-            "fontId": "normal"
-        },
-        "search-editor-label-icon": {
-            "fontCharacter": "\\e8b6",
-            "fontId": "normal"
-        },
-        "search-expand-results": {
-            "fontCharacter": "\\e946",
-            "fontId": "normal"
-        },
-        "search-hide-replace": {
-            "fontCharacter": "\\f46a",
-            "fontId": "normal"
-        },
-        "search-new-editor": {
-            "fontCharacter": "\\e89c",
-            "fontId": "normal"
-        },
-        "search-refresh": {
-            "fontCharacter": "\\e5d5",
-            "fontId": "normal"
-        },
-        "search-remove": {
-            "fontCharacter": "\\e5cd",
-            "fontId": "normal"
-        },
-        "search-replace": {
-            "fontCharacter": "\\e8d4",
-            "fontId": "normal"
-        },
-        "search-replace-all": {
-            "fontCharacter": "\\e877",
-            "fontId": "normal"
-        },
-        "search-show-context": {
-            "fontCharacter": "\\e896",
-            "fontId": "normal"
-        },
-        "search-show-replace": {
-            "fontCharacter": "\\e313",
-            "fontId": "normal"
-        },
-        "search-view-icon": {
-            "fontCharacter": "\\e8b6",
-            "fontId": "normal"
-        },
         "settings-add": {
             "fontCharacter": "\\f3dd",
             "fontId": "normal"
         },
-        "settings-discard": {
-            "fontCharacter": "\\e166",
-            "fontId": "normal"
-        },
-        "settings-edit": {
-            "fontCharacter": "\\e3c9",
-            "fontId": "normal"
-        },
-        "settings-editor-label-icon": {
-            "fontCharacter": "\\e8b8",
-            "fontId": "normal"
-        },
-        "settings-folder-dropdown": {
-            "fontCharacter": "\\e5c5",
-            "fontId": "normal"
-        },
-        "settings-group-collapsed": {
-            "fontCharacter": "\\f46a",
-            "fontId": "normal"
-        },
-        "settings-group-expanded": {
-            "fontCharacter": "\\e313",
-            "fontId": "normal"
-        },
-        "settings-more-action": {
-            "fontCharacter": "\\e8b8",
-            "fontId": "normal"
-        },
-        "settings-remove": {
-            "fontCharacter": "\\e5cd",
-            "fontId": "normal"
-        },
-        "settings-sync-view-icon": {
-            "fontCharacter": "\\e627",
-            "fontId": "normal"
-        },
-        "settings-view-bar-icon": {
-            "fontCharacter": "\\e8b8",
-            "fontId": "normal"
-        },
-        "source-control-view-icon": {
-            "fontCharacter": "\\10FFD9",
-            "fontId": "normal"
-        },
-        "suggest-more-info": {
-            "fontCharacter": "\\f46a",
-            "fontId": "normal"
-        },
-        "tasks-list-configure": {
-            "fontCharacter": "\\e8b8",
-            "fontId": "normal"
-        },
-        "tasks-remove": {
-            "fontCharacter": "\\e5cd",
-            "fontId": "normal"
-        },
-        "terminal-kill": {
-            "fontCharacter": "\\e872",
-            "fontId": "normal"
-        },
         "terminal-new": {
             "fontCharacter": "\\f3dd",
-            "fontId": "normal"
-        },
-        "terminal-rename": {
-            "fontCharacter": "\\e8b8",
-            "fontId": "normal"
-        },
-        "terminal-view-icon": {
-            "fontCharacter": "\\eb8e",
-            "fontId": "normal"
-        },
-        "test-view-icon": {
-            "fontCharacter": "\\ea4b",
-            "fontId": "normal"
-        },
-        "testing-cancel-icon": {
-            "fontCharacter": "\\e5cd",
-            "fontId": "normal"
-        },
-        "testing-debug-icon": {
-            "fontCharacter": "\\10FFBF",
-            "fontId": "normal"
-        },
-        "testing-error-icon": {
-            "fontCharacter": "\\e002",
-            "fontId": "normal"
-        },
-        "testing-failed-icon": {
-            "fontCharacter": "\\e5cd",
-            "fontId": "normal"
-        },
-        "testing-passed-icon": {
-            "fontCharacter": "\\e86c",
-            "fontId": "normal"
-        },
-        "testing-queued-icon": {
-            "fontCharacter": "\\e334",
-            "fontId": "normal"
-        },
-        "testing-run-all-icon": {
-            "fontCharacter": "\\e05f",
-            "fontId": "normal"
-        },
-        "testing-run-icon": {
-            "fontCharacter": "\\e037",
-            "fontId": "normal"
-        },
-        "testing-show-as-list-icon": {
-            "fontCharacter": "\\10FFDA",
-            "fontId": "normal"
-        },
-        "testing-skipped-icon": {
-            "fontCharacter": "\\f6ff",
-            "fontId": "normal"
-        },
-        "timeline-open": {
-            "fontCharacter": "\\e889",
-            "fontId": "normal"
-        },
-        "timeline-pin": {
-            "fontCharacter": "\\e6aa",
-            "fontId": "normal"
-        },
-        "timeline-refresh": {
-            "fontCharacter": "\\e5d5",
-            "fontId": "normal"
-        },
-        "timeline-unpin": {
-            "fontCharacter": "\\e6aa",
-            "fontId": "normal"
-        },
-        "timeline-view-icon": {
-            "fontCharacter": "\\e889",
-            "fontId": "normal"
-        },
-        "variables-view-icon": {
-            "fontCharacter": "\\10FFBF",
-            "fontId": "normal"
-        },
-        "view-pane-container-collapsed": {
-            "fontCharacter": "\\f46a",
-            "fontId": "normal"
-        },
-        "view-pane-container-expanded": {
-            "fontCharacter": "\\e313",
             "fontId": "normal"
         },
         "watch-expressions-add": {
@@ -796,30 +68,6 @@
         },
         "watch-expressions-add-function-breakpoint": {
             "fontCharacter": "\\f3dd",
-            "fontId": "normal"
-        },
-        "watch-expressions-remove-all": {
-            "fontCharacter": "\\eb80",
-            "fontId": "normal"
-        },
-        "watch-view-icon": {
-            "fontCharacter": "\\10FFBF",
-            "fontId": "normal"
-        },
-        "widget-close": {
-            "fontCharacter": "\\e5cd",
-            "fontId": "normal"
-        },
-        "workspace-trust-editor-label-icon": {
-            "fontCharacter": "\\e9e0",
-            "fontId": "normal"
-        },
-        "account": {
-            "fontCharacter": "\\e853",
-            "fontId": "normal"
-        },
-        "activate-breakpoints": {
-            "fontCharacter": "\\e72e",
             "fontId": "normal"
         },
         "add": {
@@ -858,6 +106,22 @@
             "fontCharacter": "\\f182",
             "fontId": "normal"
         },
+        "diff-editor-next-change": {
+            "fontCharacter": "\\e5db",
+            "fontId": "normal"
+        },
+        "find-next-match": {
+            "fontCharacter": "\\e5db",
+            "fontId": "normal"
+        },
+        "goto-next-location": {
+            "fontCharacter": "\\e5db",
+            "fontId": "normal"
+        },
+        "notebook-move-down": {
+            "fontCharacter": "\\e5db",
+            "fontId": "normal"
+        },
         "arrow-down": {
             "fontCharacter": "\\e5db",
             "fontId": "normal"
@@ -878,6 +142,10 @@
             "fontCharacter": "\\ef7d",
             "fontId": "normal"
         },
+        "debug-console-evaluation-input": {
+            "fontCharacter": "\\e941",
+            "fontId": "normal"
+        },
         "arrow-small-right": {
             "fontCharacter": "\\e941",
             "fontId": "normal"
@@ -890,12 +158,32 @@
             "fontCharacter": "\\e915",
             "fontId": "normal"
         },
+        "diff-editor-previous-change": {
+            "fontCharacter": "\\e5d8",
+            "fontId": "normal"
+        },
+        "find-previous-match": {
+            "fontCharacter": "\\e5d8",
+            "fontId": "normal"
+        },
+        "goto-previous-location": {
+            "fontCharacter": "\\e5d8",
+            "fontId": "normal"
+        },
+        "notebook-move-up": {
+            "fontCharacter": "\\e5d8",
+            "fontId": "normal"
+        },
         "arrow-up": {
             "fontCharacter": "\\e5d8",
             "fontId": "normal"
         },
         "beaker-stop": {
             "fontCharacter": "\\e14b",
+            "fontId": "normal"
+        },
+        "test-view-icon": {
+            "fontCharacter": "\\ea4b",
             "fontId": "normal"
         },
         "beaker": {
@@ -920,6 +208,14 @@
         },
         "bold": {
             "fontCharacter": "\\e238",
+            "fontId": "normal"
+        },
+        "open-editors-view-icon": {
+            "fontCharacter": "\\f53e",
+            "fontId": "normal"
+        },
+        "remote-explorer-documentation": {
+            "fontCharacter": "\\f53e",
             "fontId": "normal"
         },
         "book": {
@@ -954,6 +250,10 @@
             "fontCharacter": "\\e65a",
             "fontId": "normal"
         },
+        "callstack-view-session": {
+            "fontCharacter": "\\f0fa",
+            "fontId": "normal"
+        },
         "bug": {
             "fontCharacter": "\\f0fa",
             "fontId": "normal"
@@ -962,8 +262,16 @@
             "fontCharacter": "\\e935",
             "fontId": "normal"
         },
+        "callhierarchy-incoming": {
+            "fontCharacter": "\\e649",
+            "fontId": "normal"
+        },
         "call-incoming": {
             "fontCharacter": "\\e649",
+            "fontId": "normal"
+        },
+        "callhierarchy-outgoing": {
+            "fontCharacter": "\\e61d",
             "fontId": "normal"
         },
         "call-outgoing": {
@@ -972,6 +280,14 @@
         },
         "case-sensitive": {
             "fontCharacter": "\\f6f1",
+            "fontId": "normal"
+        },
+        "notebook-state-success": {
+            "fontCharacter": "\\e5ca",
+            "fontId": "normal"
+        },
+        "notebook-stop-edit": {
+            "fontCharacter": "\\e5ca",
             "fontId": "normal"
         },
         "check": {
@@ -986,6 +302,54 @@
             "fontCharacter": "\\e6b1",
             "fontId": "normal"
         },
+        "find-expanded": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
+        "folding-expanded": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
+        "marker-navigation-next": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
+        "markers-view-multi-line-collapsed": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
+        "notebook-expanded": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
+        "notifications-collapse": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
+        "notifications-hide": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
+        "panel-restore": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
+        "parameter-hints-next": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
+        "search-show-replace": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
+        "settings-group-expanded": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
+        "view-pane-container-expanded": {
+            "fontCharacter": "\\e313",
+            "fontId": "normal"
+        },
         "chevron-down": {
             "fontCharacter": "\\e313",
             "fontId": "normal"
@@ -994,8 +358,64 @@
             "fontCharacter": "\\f46b",
             "fontId": "normal"
         },
+        "debug-console-evaluation-prompt": {
+            "fontCharacter": "\\f46a",
+            "fontId": "normal"
+        },
+        "find-collapsed": {
+            "fontCharacter": "\\f46a",
+            "fontId": "normal"
+        },
+        "folding-collapsed": {
+            "fontCharacter": "\\f46a",
+            "fontId": "normal"
+        },
+        "notebook-collapsed": {
+            "fontCharacter": "\\f46a",
+            "fontId": "normal"
+        },
+        "search-hide-replace": {
+            "fontCharacter": "\\f46a",
+            "fontId": "normal"
+        },
+        "settings-group-collapsed": {
+            "fontCharacter": "\\f46a",
+            "fontId": "normal"
+        },
+        "suggest-more-info": {
+            "fontCharacter": "\\f46a",
+            "fontId": "normal"
+        },
+        "view-pane-container-collapsed": {
+            "fontCharacter": "\\f46a",
+            "fontId": "normal"
+        },
         "chevron-right": {
             "fontCharacter": "\\f46a",
+            "fontId": "normal"
+        },
+        "marker-navigation-previous": {
+            "fontCharacter": "\\e316",
+            "fontId": "normal"
+        },
+        "markers-view-multi-line-expanded": {
+            "fontCharacter": "\\e316",
+            "fontId": "normal"
+        },
+        "notifications-expand": {
+            "fontCharacter": "\\e316",
+            "fontId": "normal"
+        },
+        "panel-maximize": {
+            "fontCharacter": "\\e316",
+            "fontId": "normal"
+        },
+        "parameter-hints-previous": {
+            "fontCharacter": "\\e316",
+            "fontId": "normal"
+        },
+        "review-comment-collapse": {
+            "fontCharacter": "\\e316",
             "fontId": "normal"
         },
         "chevron-up": {
@@ -1030,6 +450,30 @@
             "fontCharacter": "\\e322",
             "fontId": "normal"
         },
+        "debug-console-clear-all": {
+            "fontCharacter": "\\e0b8",
+            "fontId": "normal"
+        },
+        "extensions-clear-search-results": {
+            "fontCharacter": "\\e0b8",
+            "fontId": "normal"
+        },
+        "notebook-clear": {
+            "fontCharacter": "\\e0b8",
+            "fontId": "normal"
+        },
+        "notifications-clear-all": {
+            "fontCharacter": "\\e0b8",
+            "fontId": "normal"
+        },
+        "preferences-clear-input": {
+            "fontCharacter": "\\e0b8",
+            "fontId": "normal"
+        },
+        "search-clear-results": {
+            "fontCharacter": "\\e0b8",
+            "fontId": "normal"
+        },
         "clear-all": {
             "fontCharacter": "\\e0b8",
             "fontId": "normal"
@@ -1046,8 +490,52 @@
             "fontCharacter": "\\e2c0",
             "fontId": "normal"
         },
+        "diff-review-close": {
+            "fontCharacter": "\\e5cd",
+            "fontId": "normal"
+        },
+        "notifications-clear": {
+            "fontCharacter": "\\e5cd",
+            "fontId": "normal"
+        },
+        "panel-close": {
+            "fontCharacter": "\\e5cd",
+            "fontId": "normal"
+        },
+        "search-remove": {
+            "fontCharacter": "\\e5cd",
+            "fontId": "normal"
+        },
+        "settings-remove": {
+            "fontCharacter": "\\e5cd",
+            "fontId": "normal"
+        },
+        "tasks-remove": {
+            "fontCharacter": "\\e5cd",
+            "fontId": "normal"
+        },
+        "testing-cancel-icon": {
+            "fontCharacter": "\\e5cd",
+            "fontId": "normal"
+        },
+        "testing-failed-icon": {
+            "fontCharacter": "\\e5cd",
+            "fontId": "normal"
+        },
+        "widget-close": {
+            "fontCharacter": "\\e5cd",
+            "fontId": "normal"
+        },
         "close": {
             "fontCharacter": "\\e5cd",
+            "fontId": "normal"
+        },
+        "breakpoints-remove-all": {
+            "fontCharacter": "\\eb80",
+            "fontId": "normal"
+        },
+        "watch-expressions-remove-all": {
+            "fontCharacter": "\\eb80",
             "fontId": "normal"
         },
         "close-all": {
@@ -1058,6 +546,18 @@
             "fontCharacter": "\\e2bd",
             "fontId": "normal"
         },
+        "extensions-install-count": {
+            "fontCharacter": "\\e2c0",
+            "fontId": "normal"
+        },
+        "extensions-install-local-in-remote": {
+            "fontCharacter": "\\e2c0",
+            "fontId": "normal"
+        },
+        "extensions-install-workspace-recommended": {
+            "fontCharacter": "\\e2c0",
+            "fontId": "normal"
+        },
         "cloud-download": {
             "fontCharacter": "\\e2c0",
             "fontId": "normal"
@@ -1066,12 +566,24 @@
             "fontCharacter": "\\e2c3",
             "fontId": "normal"
         },
+        "notebook-mimetype": {
+            "fontCharacter": "\\e86f",
+            "fontId": "normal"
+        },
         "code": {
             "fontCharacter": "\\e86f",
             "fontId": "normal"
         },
         "coffee": {
             "fontCharacter": "\\efef",
+            "fontId": "normal"
+        },
+        "debug-collapse-all": {
+            "fontCharacter": "\\e944",
+            "fontId": "normal"
+        },
+        "search-collapse-results": {
+            "fontCharacter": "\\e944",
             "fontId": "normal"
         },
         "collapse-all": {
@@ -1086,12 +598,24 @@
             "fontCharacter": "\\e4fd",
             "fontId": "normal"
         },
+        "remote-explorer-report-issues": {
+            "fontCharacter": "\\e0b7",
+            "fontId": "normal"
+        },
         "comment": {
             "fontCharacter": "\\e0b7",
             "fontId": "normal"
         },
         "comment-add": {
             "fontCharacter": "\\e0b7",
+            "fontId": "normal"
+        },
+        "chat-editor-label-icon": {
+            "fontCharacter": "\\e0bf",
+            "fontId": "normal"
+        },
+        "comments-view-icon": {
+            "fontCharacter": "\\e0bf",
             "fontId": "normal"
         },
         "comment-discussion": {
@@ -1150,7 +674,39 @@
             "fontCharacter": "\\10FFBF",
             "fontId": "normal"
         },
+        "disassembly-editor-label-icon": {
+            "fontCharacter": "\\10FFBF",
+            "fontId": "normal"
+        },
         "debug": {
+            "fontCharacter": "\\10FFBF",
+            "fontId": "normal"
+        },
+        "breakpoints-view-icon": {
+            "fontCharacter": "\\10FFBF",
+            "fontId": "normal"
+        },
+        "callstack-view-icon": {
+            "fontCharacter": "\\10FFBF",
+            "fontId": "normal"
+        },
+        "loaded-scripts-view-icon": {
+            "fontCharacter": "\\10FFBF",
+            "fontId": "normal"
+        },
+        "run-view-icon": {
+            "fontCharacter": "\\10FFBF",
+            "fontId": "normal"
+        },
+        "testing-debug-icon": {
+            "fontCharacter": "\\10FFBF",
+            "fontId": "normal"
+        },
+        "variables-view-icon": {
+            "fontCharacter": "\\10FFBF",
+            "fontId": "normal"
+        },
+        "watch-view-icon": {
             "fontCharacter": "\\10FFBF",
             "fontId": "normal"
         },
@@ -1162,7 +718,19 @@
             "fontCharacter": "\\e868",
             "fontId": "normal"
         },
+        "debug-console": {
+            "fontCharacter": "\\e868",
+            "fontId": "normal"
+        },
+        "debug-console-view-icon": {
+            "fontCharacter": "\\e868",
+            "fontId": "normal"
+        },
         "debug-continue-small": {
+            "fontCharacter": "\\e037",
+            "fontId": "normal"
+        },
+        "debug-continue": {
             "fontCharacter": "\\e037",
             "fontId": "normal"
         },
@@ -1170,17 +738,73 @@
             "fontCharacter": "\\f6b4",
             "fontId": "normal"
         },
+        "debug-disconnect": {
+            "fontCharacter": "\\f35a",
+            "fontId": "normal"
+        },
         "debug-line-by-line": {
             "fontCharacter": "\\e05f",
+            "fontId": "normal"
+        },
+        "debug-pause": {
+            "fontCharacter": "\\e034",
             "fontId": "normal"
         },
         "debug-rerun": {
             "fontCharacter": "\\f0d1",
             "fontId": "normal"
         },
+        "debug-restart": {
+            "fontCharacter": "\\e5d5",
+            "fontId": "normal"
+        },
+        "debug-restart-frame": {
+            "fontCharacter": "\\e8ba",
+            "fontId": "normal"
+        },
+        "debug-reverse-continue": {
+            "fontCharacter": "\\e020",
+            "fontId": "normal"
+        },
+        "debug-stackframe": {
+            "fontCharacter": "\\f500",
+            "fontId": "normal"
+        },
         "debug-stackframe-active": {
             "fontCharacter": "\\f500",
             "fontId": "fill"
+        },
+        "debug-stackframe-focused": {
+            "fontCharacter": "\\f500",
+            "fontId": "normal"
+        },
+        "debug-start": {
+            "fontCharacter": "\\e037",
+            "fontId": "normal"
+        },
+        "debug-step-back": {
+            "fontCharacter": "\\e166",
+            "fontId": "normal"
+        },
+        "debug-step-into": {
+            "fontCharacter": "\\f701",
+            "fontId": "normal"
+        },
+        "debug-step-out": {
+            "fontCharacter": "\\f700",
+            "fontId": "normal"
+        },
+        "debug-step-over": {
+            "fontCharacter": "\\f6ff",
+            "fontId": "normal"
+        },
+        "testing-skipped-icon": {
+            "fontCharacter": "\\f6ff",
+            "fontId": "normal"
+        },
+        "debug-stop": {
+            "fontCharacter": "\\e047",
+            "fontId": "normal"
         },
         "desktop-download": {
             "fontCharacter": "\\eb71",
@@ -1206,6 +830,14 @@
             "fontCharacter": "\\10FFDB",
             "fontId": "normal"
         },
+        "multi-diff-editor-label-icon": {
+            "fontCharacter": "\\eb7d",
+            "fontId": "normal"
+        },
+        "diff-multiple": {
+            "fontCharacter": "\\eb7d",
+            "fontId": "normal"
+        },
         "diff-added": {
             "fontCharacter": "\\e147",
             "fontId": "normal"
@@ -1226,8 +858,24 @@
             "fontCharacter": "\\eaaa",
             "fontId": "normal"
         },
+        "notebook-revert": {
+            "fontCharacter": "\\e166",
+            "fontId": "normal"
+        },
+        "settings-discard": {
+            "fontCharacter": "\\e166",
+            "fontId": "normal"
+        },
         "discard": {
             "fontCharacter": "\\e166",
+            "fontId": "normal"
+        },
+        "keybindings-edit": {
+            "fontCharacter": "\\e3c9",
+            "fontId": "normal"
+        },
+        "settings-edit": {
+            "fontCharacter": "\\e3c9",
             "fontId": "normal"
         },
         "edit": {
@@ -1236,6 +884,10 @@
         },
         "editor-layout": {
             "fontCharacter": "\\e9da",
+            "fontId": "normal"
+        },
+        "search-details": {
+            "fontCharacter": "\\e5d3",
             "fontId": "normal"
         },
         "ellipsis": {
@@ -1250,12 +902,20 @@
             "fontCharacter": "\\f508",
             "fontId": "normal"
         },
+        "notebook-state-error": {
+            "fontCharacter": "\\e5c9",
+            "fontId": "normal"
+        },
         "error": {
             "fontCharacter": "\\e5c9",
             "fontId": "normal"
         },
         "exclude": {
             "fontCharacter": "\\eb80",
+            "fontId": "normal"
+        },
+        "search-expand-results": {
+            "fontCharacter": "\\e946",
             "fontId": "normal"
         },
         "expand-all": {
@@ -1266,8 +926,24 @@
             "fontCharacter": "\\f3b2",
             "fontId": "normal"
         },
+        "extensions-editor-label-icon": {
+            "fontCharacter": "\\e1bd",
+            "fontId": "normal"
+        },
+        "extensions-view-icon": {
+            "fontCharacter": "\\e1bd",
+            "fontId": "normal"
+        },
+        "runtime-extensions-editor-label-icon": {
+            "fontCharacter": "\\e1bd",
+            "fontId": "normal"
+        },
         "extensions": {
             "fontCharacter": "\\e1bd",
+            "fontId": "normal"
+        },
+        "public-ports-view-icon": {
+            "fontCharacter": "\\e8f4",
             "fontId": "normal"
         },
         "eye": {
@@ -1300,6 +976,10 @@
         },
         "file-binary": {
             "fontCharacter": "\\e66d",
+            "fontId": "normal"
+        },
+        "notebook-open-as-text": {
+            "fontCharacter": "\\f84d",
             "fontId": "normal"
         },
         "file-code": {
@@ -1342,6 +1022,10 @@
             "fontCharacter": "\\eb2c",
             "fontId": "normal"
         },
+        "explorer-view-icon": {
+            "fontCharacter": "\\e2c7",
+            "fontId": "normal"
+        },
         "files": {
             "fontCharacter": "\\e2c7",
             "fontId": "normal"
@@ -1349,6 +1033,14 @@
         "filter-filled": {
             "fontCharacter": "\\ef4f",
             "fontId": "fill"
+        },
+        "extensions-filter": {
+            "fontCharacter": "\\ef4f",
+            "fontId": "normal"
+        },
+        "markers-view-filter": {
+            "fontCharacter": "\\ef4f",
+            "fontId": "normal"
         },
         "filter": {
             "fontCharacter": "\\ef4f",
@@ -1394,6 +1086,30 @@
             "fontCharacter": "\\e252",
             "fontId": "normal"
         },
+        "debug-configure": {
+            "fontCharacter": "\\e8b8",
+            "fontId": "normal"
+        },
+        "extensions-manage": {
+            "fontCharacter": "\\e8b8",
+            "fontId": "normal"
+        },
+        "notifications-configure": {
+            "fontCharacter": "\\e8b8",
+            "fontId": "normal"
+        },
+        "settings-more-action": {
+            "fontCharacter": "\\e8b8",
+            "fontId": "normal"
+        },
+        "tasks-list-configure": {
+            "fontCharacter": "\\e8b8",
+            "fontId": "normal"
+        },
+        "terminal-rename": {
+            "fontCharacter": "\\e8b8",
+            "fontId": "normal"
+        },
         "gear": {
             "fontCharacter": "\\e8b8",
             "fontId": "normal"
@@ -1426,12 +1142,20 @@
             "fontCharacter": "\\10FFD9",
             "fontId": "normal"
         },
+        "git-branch-changes": {
+            "fontCharacter": "\\10FFD8",
+            "fontId": "normal"
+        },
         "git-branch-create": {
             "fontCharacter": "\\10FFD9",
             "fontId": "normal"
         },
         "git-branch-delete": {
             "fontCharacter": "\\10FFD9",
+            "fontId": "normal"
+        },
+        "git-branch-staged-changes": {
+            "fontCharacter": "\\10FFD6",
             "fontId": "normal"
         },
         "git-commit": {
@@ -1482,8 +1206,16 @@
             "fontCharacter": "\\f3c5",
             "fontId": "normal"
         },
+        "ports-open-browser-icon": {
+            "fontCharacter": "\\e894",
+            "fontId": "normal"
+        },
         "globe": {
             "fontCharacter": "\\e894",
+            "fontId": "normal"
+        },
+        "preferences-open-settings": {
+            "fontCharacter": "\\f3b2",
             "fontId": "normal"
         },
         "go-to-file": {
@@ -1510,6 +1242,10 @@
             "fontCharacter": "\\e268",
             "fontId": "normal"
         },
+        "debug-gripper": {
+            "fontCharacter": "\\e945",
+            "fontId": "normal"
+        },
         "gripper": {
             "fontCharacter": "\\e945",
             "fontId": "normal"
@@ -1518,8 +1254,20 @@
             "fontCharacter": "\\e886",
             "fontId": "normal"
         },
+        "getting-started-setup": {
+            "fontCharacter": "\\e87d",
+            "fontId": "normal"
+        },
         "heart": {
             "fontCharacter": "\\e87d",
+            "fontId": "normal"
+        },
+        "timeline-open": {
+            "fontCharacter": "\\e889",
+            "fontId": "normal"
+        },
+        "timeline-view-icon": {
+            "fontCharacter": "\\e889",
             "fontId": "normal"
         },
         "history": {
@@ -1544,6 +1292,10 @@
         },
         "indent": {
             "fontCharacter": "\\e23e",
+            "fontId": "normal"
+        },
+        "extensions-info-message": {
+            "fontCharacter": "\\e88e",
             "fontId": "normal"
         },
         "info": {
@@ -1574,6 +1326,10 @@
             "fontCharacter": "\\e39e",
             "fontId": "fill"
         },
+        "remote-explorer-review-issues": {
+            "fontCharacter": "\\e39e",
+            "fontId": "normal"
+        },
         "issues": {
             "fontCharacter": "\\e39e",
             "fontId": "normal"
@@ -1600,6 +1356,10 @@
         },
         "key": {
             "fontCharacter": "\\e73c",
+            "fontId": "normal"
+        },
+        "keybindings-editor-label-icon": {
+            "fontCharacter": "\\e312",
             "fontId": "normal"
         },
         "keyboard": {
@@ -1682,6 +1442,14 @@
             "fontCharacter": "\\f3e3",
             "fontId": "normal"
         },
+        "getting-started-beginner": {
+            "fontCharacter": "\\f3e3",
+            "fontId": "normal"
+        },
+        "refactor-preview-view-icon": {
+            "fontCharacter": "\\f3e3",
+            "fontId": "normal"
+        },
         "lightbulb": {
             "fontCharacter": "\\f3e3",
             "fontId": "normal"
@@ -1710,8 +1478,16 @@
             "fontCharacter": "\\e242",
             "fontId": "normal"
         },
+        "search-show-context": {
+            "fontCharacter": "\\e896",
+            "fontId": "normal"
+        },
         "list-selection": {
             "fontCharacter": "\\e896",
+            "fontId": "normal"
+        },
+        "testing-show-as-list-icon": {
+            "fontCharacter": "\\10FFDA",
             "fontId": "normal"
         },
         "list-tree": {
@@ -1735,6 +1511,10 @@
             "fontId": "normal"
         },
         "lock-small": {
+            "fontCharacter": "\\e897",
+            "fontId": "normal"
+        },
+        "private-ports-view-icon": {
             "fontCharacter": "\\e897",
             "fontId": "normal"
         },
@@ -1764,6 +1544,10 @@
         },
         "mail-reply": {
             "fontCharacter": "\\e15e",
+            "fontId": "normal"
+        },
+        "map": {
+            "fontCharacter": "\\e55b",
             "fontId": "normal"
         },
         "markdown": {
@@ -1838,6 +1622,10 @@
             "fontCharacter": "\\e710",
             "fontId": "normal"
         },
+        "search-new-editor": {
+            "fontCharacter": "\\e89c",
+            "fontId": "normal"
+        },
         "new-file": {
             "fontCharacter": "\\e89c",
             "fontId": "normal"
@@ -1882,6 +1670,10 @@
             "fontCharacter": "\\f233",
             "fontId": "normal"
         },
+        "output-view-icon": {
+            "fontCharacter": "\\ebbe",
+            "fontId": "normal"
+        },
         "output": {
             "fontCharacter": "\\ebbe",
             "fontId": "normal"
@@ -1894,12 +1686,28 @@
             "fontCharacter": "\\e997",
             "fontId": "normal"
         },
+        "testing-passed-icon": {
+            "fontCharacter": "\\e86c",
+            "fontId": "normal"
+        },
         "pass": {
             "fontCharacter": "\\e86c",
             "fontId": "normal"
         },
+        "getting-started-item-checked": {
+            "fontCharacter": "\\e86c",
+            "fontId": "fill"
+        },
         "pass-filled": {
             "fontCharacter": "\\e86c",
+            "fontId": "fill"
+        },
+        "extensions-configure-recommended": {
+            "fontCharacter": "\\e3c9",
+            "fontId": "normal"
+        },
+        "notebook-edit": {
+            "fontCharacter": "\\e3c9",
             "fontId": "normal"
         },
         "pencil": {
@@ -1934,7 +1742,15 @@
             "fontCharacter": "\\e521",
             "fontId": "normal"
         },
+        "timeline-pin": {
+            "fontCharacter": "\\e6aa",
+            "fontId": "normal"
+        },
         "pin": {
+            "fontCharacter": "\\e6aa",
+            "fontId": "normal"
+        },
+        "timeline-unpin": {
             "fontCharacter": "\\e6aa",
             "fontId": "normal"
         },
@@ -1946,6 +1762,10 @@
             "fontCharacter": "\\e6aa",
             "fontId": "normal"
         },
+        "notebook-execute": {
+            "fontCharacter": "\\e037",
+            "fontId": "normal"
+        },
         "play": {
             "fontCharacter": "\\e037",
             "fontId": "normal"
@@ -1954,8 +1774,16 @@
             "fontCharacter": "\\e1c4",
             "fontId": "normal"
         },
+        "ports-view-icon": {
+            "fontCharacter": "\\e63c",
+            "fontId": "normal"
+        },
         "plug": {
             "fontCharacter": "\\e63c",
+            "fontId": "normal"
+        },
+        "ports-forward-icon": {
+            "fontCharacter": "\\e145",
             "fontId": "normal"
         },
         "plus": {
@@ -1964,6 +1792,10 @@
         },
         "preserve-case": {
             "fontCharacter": "\\f6f1",
+            "fontId": "normal"
+        },
+        "notebook-render-output": {
+            "fontCharacter": "\\efad",
             "fontId": "normal"
         },
         "preview": {
@@ -1998,6 +1830,10 @@
             "fontCharacter": "\\e837",
             "fontId": "normal"
         },
+        "keybindings-record-keys": {
+            "fontCharacter": "\\10FFBC",
+            "fontId": "normal"
+        },
         "record-keys": {
             "fontCharacter": "\\10FFBC",
             "fontId": "normal"
@@ -2014,6 +1850,18 @@
             "fontCharacter": "\\f801",
             "fontId": "normal"
         },
+        "extensions-refresh": {
+            "fontCharacter": "\\e5d5",
+            "fontId": "normal"
+        },
+        "search-refresh": {
+            "fontCharacter": "\\e5d5",
+            "fontId": "normal"
+        },
+        "timeline-refresh": {
+            "fontCharacter": "\\e5d5",
+            "fontId": "normal"
+        },
         "refresh": {
             "fontCharacter": "\\e5d5",
             "fontId": "normal"
@@ -2022,12 +1870,28 @@
             "fontCharacter": "\\f750",
             "fontId": "normal"
         },
+        "extensions-remote": {
+            "fontCharacter": "\\e1e2",
+            "fontId": "normal"
+        },
         "remote": {
             "fontCharacter": "\\e1e2",
             "fontId": "normal"
         },
+        "remote-explorer-view-icon": {
+            "fontCharacter": "\\f3db",
+            "fontId": "normal"
+        },
         "remote-explorer": {
             "fontCharacter": "\\f3db",
+            "fontId": "normal"
+        },
+        "diff-remove": {
+            "fontCharacter": "\\e15b",
+            "fontId": "normal"
+        },
+        "diff-review-remove": {
+            "fontCharacter": "\\e15b",
             "fontId": "normal"
         },
         "remove": {
@@ -2042,8 +1906,24 @@
             "fontCharacter": "\\fff8e",
             "fontId": "normal"
         },
+        "find-replace": {
+            "fontCharacter": "\\e8d4",
+            "fontId": "normal"
+        },
+        "search-replace": {
+            "fontCharacter": "\\e8d4",
+            "fontId": "normal"
+        },
         "replace": {
             "fontCharacter": "\\e8d4",
+            "fontId": "normal"
+        },
+        "find-replace-all": {
+            "fontCharacter": "\\e877",
+            "fontId": "normal"
+        },
+        "search-replace-all": {
+            "fontCharacter": "\\e877",
             "fontId": "normal"
         },
         "replace-all": {
@@ -2057,6 +1937,10 @@
         "repo": {
             "fontCharacter": "\\10FFF1",
             "fontId": "normal"
+        },
+        "repo-selected": {
+            "fontCharacter": "\\10FFF1",
+            "fontId": "fill"
         },
         "repo-clone": {
             "fontCharacter": "\\e3bb",
@@ -2118,8 +2002,20 @@
             "fontCharacter": "\\ead5",
             "fontId": "normal"
         },
+        "testing-run-icon": {
+            "fontCharacter": "\\e037",
+            "fontId": "normal"
+        },
         "run": {
             "fontCharacter": "\\e037",
+            "fontId": "normal"
+        },
+        "notebook-execute-all": {
+            "fontCharacter": "\\e05f",
+            "fontId": "normal"
+        },
+        "testing-run-all-icon": {
+            "fontCharacter": "\\e05f",
             "fontId": "normal"
         },
         "run-all": {
@@ -2158,6 +2054,14 @@
             "fontCharacter": "\\e5d1",
             "fontId": "normal"
         },
+        "search-editor-label-icon": {
+            "fontCharacter": "\\e8b6",
+            "fontId": "normal"
+        },
+        "search-view-icon": {
+            "fontCharacter": "\\e8b6",
+            "fontId": "normal"
+        },
         "search": {
             "fontCharacter": "\\e8b6",
             "fontId": "normal"
@@ -2174,6 +2078,10 @@
             "fontCharacter": "\\10FFD1",
             "fontId": "normal"
         },
+        "find-selection": {
+            "fontCharacter": "\\e896",
+            "fontId": "normal"
+        },
         "selection": {
             "fontCharacter": "\\e896",
             "fontId": "normal"
@@ -2186,6 +2094,10 @@
             "fontCharacter": "\\e875",
             "fontId": "normal"
         },
+        "notebook-kernel-select": {
+            "fontCharacter": "\\e30d",
+            "fontId": "normal"
+        },
         "server-environment": {
             "fontCharacter": "\\e30d",
             "fontId": "normal"
@@ -2194,12 +2106,28 @@
             "fontCharacter": "\\fff7e",
             "fontId": "normal"
         },
+        "settings-editor-label-icon": {
+            "fontCharacter": "\\e8b8",
+            "fontId": "normal"
+        },
         "settings": {
+            "fontCharacter": "\\e8b8",
+            "fontId": "normal"
+        },
+        "notebook-kernel-configure": {
+            "fontCharacter": "\\e8b8",
+            "fontId": "normal"
+        },
+        "settings-view-bar-icon": {
             "fontCharacter": "\\e8b8",
             "fontId": "normal"
         },
         "settings-gear": {
             "fontCharacter": "\\e8b8",
+            "fontId": "normal"
+        },
+        "workspace-trust-editor-label-icon": {
+            "fontCharacter": "\\e9e0",
             "fontId": "normal"
         },
         "shield": {
@@ -2222,8 +2150,16 @@
             "fontCharacter": "\\f31c",
             "fontId": "normal"
         },
+        "keybindings-sort": {
+            "fontCharacter": "\\fff33",
+            "fontId": "normal"
+        },
         "sort-precedence": {
             "fontCharacter": "\\fff33",
+            "fontId": "normal"
+        },
+        "source-control-view-icon": {
+            "fontCharacter": "\\10FFD9",
             "fontId": "normal"
         },
         "source-control": {
@@ -2234,8 +2170,20 @@
             "fontCharacter": "\\f3bf",
             "fontId": "normal"
         },
+        "notebook-split-cell": {
+            "fontCharacter": "\\f06d",
+            "fontId": "normal"
+        },
         "split-vertical": {
             "fontCharacter": "\\f06d",
+            "fontId": "normal"
+        },
+        "extensions-rating": {
+            "fontCharacter": "\\f0ec",
+            "fontId": "normal"
+        },
+        "remote-explorer-get-started": {
+            "fontCharacter": "\\f0ec",
             "fontId": "normal"
         },
         "star": {
@@ -2250,12 +2198,24 @@
             "fontCharacter": "\\f0ec",
             "fontId": "normal"
         },
+        "extensions-star-empty": {
+            "fontCharacter": "\\f0ec",
+            "fontId": "normal"
+        },
         "star-empty": {
             "fontCharacter": "\\f0ec",
             "fontId": "normal"
         },
+        "extensions-star-full": {
+            "fontCharacter": "\\f0ec",
+            "fontId": "fill"
+        },
         "star-full": {
             "fontCharacter": "\\f0ec",
+            "fontId": "fill"
+        },
+        "extensions-star-half": {
+            "fontCharacter": "\\ec45",
             "fontId": "normal"
         },
         "star-half": {
@@ -2276,6 +2236,10 @@
         },
         "symbol-boolean": {
             "fontCharacter": "\\e9f6",
+            "fontId": "normal"
+        },
+        "outline-view-icon": {
+            "fontCharacter": "\\f500",
             "fontId": "normal"
         },
         "symbol-class": {
@@ -2426,8 +2390,20 @@
             "fontCharacter": "\\f851",
             "fontId": "normal"
         },
+        "extensions-sync-enabled": {
+            "fontCharacter": "\\e627",
+            "fontId": "normal"
+        },
+        "settings-sync-view-icon": {
+            "fontCharacter": "\\e627",
+            "fontId": "normal"
+        },
         "sync": {
             "fontCharacter": "\\e627",
+            "fontId": "normal"
+        },
+        "extensions-sync-ignored": {
+            "fontCharacter": "\\e628",
             "fontId": "normal"
         },
         "sync-ignored": {
@@ -2452,6 +2428,10 @@
         },
         "tasklist": {
             "fontCharacter": "\\e6b1",
+            "fontId": "normal"
+        },
+        "terminal-view-icon": {
+            "fontCharacter": "\\eb8e",
             "fontId": "normal"
         },
         "terminal": {
@@ -2486,12 +2466,24 @@
             "fontCharacter": "\\e869",
             "fontId": "normal"
         },
+        "notebook-delete-cell": {
+            "fontCharacter": "\\e872",
+            "fontId": "normal"
+        },
+        "terminal-kill": {
+            "fontCharacter": "\\e872",
+            "fontId": "normal"
+        },
         "trash": {
             "fontCharacter": "\\e872",
             "fontId": "normal"
         },
         "trashcan": {
             "fontCharacter": "\\e872",
+            "fontId": "normal"
+        },
+        "settings-folder-dropdown": {
+            "fontCharacter": "\\e5c5",
             "fontId": "normal"
         },
         "triangle-down": {
@@ -2520,6 +2512,10 @@
         },
         "type-hierarchy-super": {
             "fontCharacter": "\\e0ad",
+            "fontId": "normal"
+        },
+        "notebook-unfold": {
+            "fontCharacter": "\\e946",
             "fontId": "normal"
         },
         "unfold": {
@@ -2582,12 +2578,32 @@
             "fontCharacter": "\\f4c5",
             "fontId": "normal"
         },
+        "extensions-warning-message": {
+            "fontCharacter": "\\e002",
+            "fontId": "normal"
+        },
+        "markers-view-icon": {
+            "fontCharacter": "\\e002",
+            "fontId": "normal"
+        },
+        "testing-error-icon": {
+            "fontCharacter": "\\e002",
+            "fontId": "normal"
+        },
         "warning": {
             "fontCharacter": "\\e002",
             "fontId": "normal"
         },
+        "testing-queued-icon": {
+            "fontCharacter": "\\e334",
+            "fontId": "normal"
+        },
         "watch": {
             "fontCharacter": "\\e334",
+            "fontId": "normal"
+        },
+        "diff-editor-toggle-whitespace": {
+            "fontCharacter": "\\f865",
             "fontId": "normal"
         },
         "whitespace": {
@@ -2596,6 +2612,10 @@
         },
         "whole-word": {
             "fontCharacter": "\\f6f0",
+            "fontId": "normal"
+        },
+        "default-view-icon": {
+            "fontCharacter": "\\e65a",
             "fontId": "normal"
         },
         "window": {
@@ -2626,6 +2646,10 @@
             "fontCharacter": "\\e869",
             "fontId": "normal"
         },
+        "ports-stop-forward-icon": {
+            "fontCharacter": "\\e5cd",
+            "fontId": "normal"
+        },
         "x": {
             "fontCharacter": "\\e5cd",
             "fontId": "normal"
@@ -2642,32 +2666,8 @@
             "fontCharacter": "\\e900",
             "fontId": "normal"
         },
-        "git-branch-changes": {
-            "fontCharacter": "\\10FFD8",
-            "fontId": "normal"
-        },
-        "diff-multiple": {
-            "fontCharacter": "\\eb7d",
-            "fontId": "normal"
-        },
-        "map": {
-            "fontCharacter": "\\e55b",
-            "fontId": "normal"
-        },
-        "git-branch-staged-changes": {
-            "fontCharacter": "\\10FFD6",
-            "fontId": "normal"
-        },
         "variable-group": {
             "fontCharacter": "\\f51d",
-            "fontId": "normal"
-        },
-        "repo-selected": {
-            "fontCharacter": "\\10FFF1",
-            "fontId": "fill"
-        },
-        "keybindings-sort": {
-            "fontCharacter": "\\fff33",
             "fontId": "normal"
         },
         "developer-tools": {
@@ -2680,18 +2680,6 @@
         },
         "shellcheck-logo": {
             "fontCharacter": "\\eb8e",
-            "fontId": "normal"
-        },
-        "download": {
-            "fontCharacter": "\\f090",
-            "fontId": "normal"
-        },
-        "eraser": {
-            "fontCharacter": "\\e6d0",
-            "fontId": "normal"
-        },
-        "flag": {
-            "fontCharacter": "\\e153",
             "fontId": "normal"
         },
         "add-compact": {
@@ -2882,6 +2870,10 @@
             "fontCharacter": "\\10FFDB",
             "fontId": "normal"
         },
+        "download": {
+            "fontCharacter": "\\f090",
+            "fontId": "normal"
+        },
         "edit-compact": {
             "fontCharacter": "\\e3c9",
             "fontId": "normal"
@@ -2894,6 +2886,10 @@
             "fontCharacter": "\\e3c9",
             "fontId": "normal"
         },
+        "eraser": {
+            "fontCharacter": "\\e6d0",
+            "fontId": "normal"
+        },
         "error-compact": {
             "fontCharacter": "\\e000",
             "fontId": "normal"
@@ -2904,6 +2900,10 @@
         },
         "file-media-compact": {
             "fontCharacter": "\\e3f4",
+            "fontId": "normal"
+        },
+        "flag": {
+            "fontCharacter": "\\e153",
             "fontId": "normal"
         },
         "folder-compact": {
@@ -3027,7 +3027,7 @@
             "fontId": "fill"
         },
         "layout-sidebar-right-off": {
-            "fontCharacter": "f7e5",
+            "fontCharacter": "\\f7e5",
             "fontId": "normal"
         },
         "library-compact": {
@@ -3274,6 +3274,10 @@
             "fontCharacter": "\\fff8e",
             "fontId": "normal"
         },
+        "terminal-secure": {
+            "fontCharacter": "\\10FFC0",
+            "fontId": "normal"
+        },
         "thinking": {
             "fontCharacter": "\\e09f",
             "fontId": "normal"
@@ -3344,10 +3348,6 @@
         },
         "worktree": {
             "fontCharacter": "\\f38d",
-            "fontId": "normal"
-        },
-        "terminal-secure": {
-            "fontCharacter": "\\10FFC0",
             "fontId": "normal"
         }
     }
