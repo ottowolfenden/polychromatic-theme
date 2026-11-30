@@ -4,6 +4,8 @@ set -e
 
 cd "$(dirname "${BASH_SOURCE[0]}")"
 
+./product-icon-theme/generate.sh
+
 oldvsixs=(polychromatic-theme-*.vsix)
 readme="README.md"
 oldreadme=$(mktemp)
@@ -19,4 +21,5 @@ sed -i '/<!-- end githubonly -->/i -->' "$readme"
 
 vsce package
 
-[[ $(wc -l polychromatic-theme-*.vsix | wc -l) != 1 ]] && rm -f "${oldvsixs[@]}"
+[[ $(wc -l polychromatic-theme-*.vsix | wc -l) != 1 ]] && 
+    rm -f "${oldvsixs[@]}"

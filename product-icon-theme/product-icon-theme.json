@@ -6,7 +6,7 @@
             "id": "normal",
             "src": [
                 {
-                    "path": "./material-symbols-extended-24px.ttf",
+                    "path": "./material-symbols-extended-24px.woff2",
                     "format": "truetype"
                 }
             ],
@@ -17,7 +17,7 @@
             "id": "fill",
             "src": [
                 {
-                    "path": "./material-symbols-extended-24px-fill.ttf",
+                    "path": "./material-symbols-extended-24px-fill.woff2",
                     "format": "truetype"
                 }
             ],
