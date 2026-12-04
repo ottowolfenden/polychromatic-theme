@@ -701,9 +701,9 @@
         "textLink.activeForeground": "#505050",
         "sideBar.foreground": "#707070",
         "sideBar.background": "#f6f6f6",
-        "sideBar.border": "#dcdcdca0",
+        "sideBar.border": "#f6f6f6",
         "sideBarTitle.foreground": "#000",
-        "sideBarSectionHeader.background": "#00000004",
+        "sideBarSectionHeader.background": "#fff0",
         "sideBarSectionHeader.border": "#fff0",
         "panel.dropBackground": "#505050",
         "sash.hoverBorder": "#4285f450",
@@ -861,9 +861,10 @@
         "scmGraph.foreground3": "#4285f4",
         "scmGraph.foreground4": "#0057ca",
         "scmGraph.foreground5": "#7248b9",
-        "surface.border": "#fff0",
+        "surface.border": "#f6f6f6",
         "modernActivityBar.background": "#f6f6f6",
         "modernTab.activeBackground": "#4285f41b",
+        "modernEditorTab.activeBackground": "#fff",
         "modernSash.gripForeground": "#fff0",
         "modernUI.shellBackground": "#f6f6f6",
         "modernUI.inactiveShellBackground": "#f6f6f6",
@@ -873,6 +874,10 @@
         "checkbox.selectBackground": "#ececec",
         "checkbox.foreground": "#000",
         "checkbox.border": "#fff0",
-        "checkbox.selectBorder": "#fff0"
+        "checkbox.selectBorder": "#fff0",
+        "modernPanel.border": "#f6f6f6",
+        "modernActivityBar.border": "#f6f6f6",
+        "modernSideBar.border": "#f6f6f6",
+        "surface.background": "#f6f6f6"
     }
 }
