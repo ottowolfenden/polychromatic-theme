@@ -36,6 +36,11 @@ Or download the VSIX file from [Releases](https://github.com/ottowolfenden/polyc
 <img src="screenshots/dark.png" alt="dark theme">
 <img src="screenshots/light.png" alt="light theme">
 
+## Future Improvements
+
+- The current file icon theme currently has a mix of material symbols icons from [Material Theme Icons](https://github.com/kd3n1z/vsc-material-theme-icons). In future all the file icons will be from [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended). There will be a monochrome file icon theme and colour file icon theme (generated with scripts using SVGs directly from [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended)). Only two themes will be needed as the schema allows for light and dark icons to be defined in the same file.
+- The colour theme is currently difficult to maintain as every change must be applied to both, so in future there will be a solution that allows one theme definition to apply to both, and also the ability to override in each theme.
+
 ## Credit
 - Colour scheme for dark theme originally from [Material Theme](https://github.com/t3dotgg/vsc-material-but-i-wont-sue-you) (specifically Material Theme Darker).
 - File icon theme contains icons from [Material Theme Icons](https://github.com/kd3n1z/vsc-material-theme-icons) and  [Material Symbols](https://fonts.google.com/icons), with some modified/replaced.
