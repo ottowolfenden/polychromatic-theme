@@ -9,7 +9,7 @@
     },
     "license": "MIT",
     "icon": "assets/icon.png",
-    "version": "6.9.4",
+    "version": "6.9.5",
     "engines": {
         "vscode": "^1.61.0"
     },
