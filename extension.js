@@ -10,14 +10,12 @@ const settings = {
 };
 
 module.exports = {
-    activate: async context => {
-        if (context.globalState.get("configured")) return;
+    activate: async () => {
         const config = vscode.workspace.getConfiguration();
         await Promise.all(
             Object.entries(settings).map(([key, val]) =>
                 config.update(key, val, vscode.ConfigurationTarget.Global)
             )
         );
-        await context.globalState.update("configured", true);
     }
 };
