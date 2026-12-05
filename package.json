@@ -9,14 +9,18 @@
     },
     "license": "MIT",
     "icon": "assets/icon.png",
-    "version": "6.9.2",
+    "version": "6.9.3",
     "engines": {
         "vscode": "^1.61.0"
     },
-    "categories": ["Themes"],
+    "categories": [
+        "Themes"
+    ],
     "main": "./extension.js",
     "browser": "./extension.js",
-    "activationEvents": ["onStartupFinished"],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
     "contributes": {
         "themes": [
             {
