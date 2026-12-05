@@ -1,0 +1,19 @@
+{
+    "name": "Publish",
+    "on": { "workflow_dispatch": {}, "push": { "tags": ["v*"] } },
+    "jobs": {
+        "publish": {
+            "runs-on": "ubuntu-latest",
+            "permissions": { "contents": "read", "id-token": "write" },
+            "steps": [
+                { "uses": "actions/checkout@v4" },
+                { "uses": "actions/setup-node@v4", "with": { "node-version": 22 } },
+                { "run": "npm ci" },
+                {
+                    "name": "Release",
+                    "run": "./package.sh && npx @vscode/vsce publish --oidc && npx @vscode/vsce publish --target web --oidc"
+                }
+            ]
+        }
+    }
+}
