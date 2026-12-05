@@ -49,6 +49,7 @@
     "scripts": {
         "build": "scripts/build.sh",
         "package": "scripts/package.sh",
-        "publish": "scripts/publish.sh"
+        "publish": "scripts/publish.sh",
+        "release": "scripts/release.sh"
     }
 }
