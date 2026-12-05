@@ -9,10 +9,11 @@
     },
     "license": "MIT",
     "icon": "assets/icon.png",
-    "version": "6.8.1",
-    "engines": { "vscode": "^1.51.0" },
+    "version": "6.9.0",
+    "engines": { "vscode": "^1.61.0" },
     "categories": ["Themes"],
     "main": "./extension.js",
+    "browser": "./extension.js",
     "activationEvents": ["onStartupFinished"],
     "contributes": {
         "themes": [
@@ -43,5 +44,6 @@
                 "path": "./product-icon-theme/product-icon-theme.json"
             }
         ]
-    }
+    },
+    "devDependencies": { "vsce": "^2.15.0" }
 }
