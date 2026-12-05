@@ -13,14 +13,10 @@
     "engines": {
         "vscode": "^1.61.0"
     },
-    "categories": [
-        "Themes"
-    ],
+    "categories": ["Themes"],
     "main": "./extension.js",
     "browser": "./extension.js",
-    "activationEvents": [
-        "onStartupFinished"
-    ],
+    "activationEvents": ["onStartupFinished"],
     "contributes": {
         "themes": [
             {
@@ -47,7 +43,7 @@
             {
                 "id": "polychromatic-product-icon-theme",
                 "label": "Polychromatic Product Icon Theme",
-                "path": "./product-icon-theme/product-icon-theme.json"
+                "path": "./product-icon-theme/dist/product-icon-theme.json"
             }
         ]
     },

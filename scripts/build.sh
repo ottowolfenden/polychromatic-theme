@@ -4,4 +4,4 @@ set -e
 
 cd "$(dirname "${BASH_SOURCE[0]}")"/..
 
-./product-icon-theme/generate.sh
+./product-icon-theme/src/generate.sh

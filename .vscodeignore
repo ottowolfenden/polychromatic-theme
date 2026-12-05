@@ -1,5 +1,6 @@
+**/src
 .vscode
-todo.md
+.github
+.gitignore
+scripts
 assets/title*.png
-package.sh
-product-icon-theme/generator

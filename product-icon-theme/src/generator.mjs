@@ -1,5 +1,5 @@
 import fs from "fs";
-import productIconTheme from "./product-icon-theme.json" with { type: "json" };
+import productIconTheme from "../dist/product-icon-theme.json" with { type: "json" };
 import codiconMaterialSymbols from "./codicon-material-symbols.json" with { type: "json" };
 import codiconVscIds from "./codicon-vsc-ids.json" with { type: "json" };
 
@@ -18,4 +18,4 @@ productIconTheme.iconDefinitions = Object.fromEntries(
     )
 );
 
-fs.writeFileSync("product-icon-theme.json", JSON.stringify(productIconTheme, null, 4));
+fs.writeFileSync("../dist/product-icon-theme.json", JSON.stringify(productIconTheme, null, 4));
