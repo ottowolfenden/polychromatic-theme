@@ -9,12 +9,18 @@
     },
     "license": "MIT",
     "icon": "assets/icon.png",
-    "version": "6.9.0",
-    "engines": { "vscode": "^1.61.0" },
-    "categories": ["Themes"],
+    "version": "6.9.1",
+    "engines": {
+        "vscode": "^1.61.0"
+    },
+    "categories": [
+        "Themes"
+    ],
     "main": "./extension.js",
     "browser": "./extension.js",
-    "activationEvents": ["onStartupFinished"],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
     "contributes": {
         "themes": [
             {
@@ -45,7 +51,9 @@
             }
         ]
     },
-    "devDependencies": { "vsce": "^2.15.0" },
+    "devDependencies": {
+        "vsce": "^2.15.0"
+    },
     "scripts": {
         "build": "scripts/build.sh",
         "package": "scripts/package.sh",
