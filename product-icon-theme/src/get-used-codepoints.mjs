@@ -1,4 +1,4 @@
-import codiconMaterialSymbols from "../codicon-material-symbols.json" with { type: "json" };
+import codiconMaterialSymbols from "./codicon-material-symbols.json" with { type: "json" };
 
 console.log(
     [
