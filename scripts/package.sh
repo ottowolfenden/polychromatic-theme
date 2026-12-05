@@ -2,7 +2,7 @@
 
 set -e
 
-cd "$(dirname "${BASH_SOURCE[0]}")"
+cd "$(dirname "${BASH_SOURCE[0]}")"/..
 
 oldvsixs=(polychromatic-theme-*.vsix)
 readme="README.md"

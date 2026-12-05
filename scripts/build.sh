@@ -2,6 +2,6 @@
 
 set -e
 
-cd "$(dirname "${BASH_SOURCE[0]}")"
+cd "$(dirname "${BASH_SOURCE[0]}")"/..
 
 ./product-icon-theme/generate.sh

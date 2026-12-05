@@ -45,5 +45,10 @@
             }
         ]
     },
-    "devDependencies": { "vsce": "^2.15.0" }
+    "devDependencies": { "vsce": "^2.15.0" },
+    "scripts": {
+        "build": "scripts/build.sh",
+        "package": "scripts/package.sh",
+        "publish": "scripts/publish.sh"
+    }
 }
