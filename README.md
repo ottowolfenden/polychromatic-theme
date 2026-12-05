@@ -33,8 +33,8 @@ Or download the VSIX file from [Releases](https://github.com/ottowolfenden/polyc
 <!-- end githubonly -->
 
 ## Screenshots
-<img src="screenshots/dark.png" alt="dark theme">
-<img src="screenshots/light.png" alt="light theme">
+<img src="screenshots/dark.webp" alt="dark theme">
+<img src="screenshots/light.webp" alt="light theme">
 
 ## Future Improvements
 
