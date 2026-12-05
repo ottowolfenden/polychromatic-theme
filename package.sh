@@ -17,8 +17,8 @@ trap restore EXIT
 sed -i '/<!-- begin githubonly -->/a <!--' "$readme"
 sed -i '/<!-- end githubonly -->/i -->' "$readme"
 
-vsce package
-vsce package --target web
+npx vsce package
+npx vsce package --target web
 
 [[ $(wc -l polychromatic-theme-*.vsix | wc -l) != 1 ]] && 
     rm -f "${oldvsixs[@]}"
