@@ -9,15 +9,12 @@
                 { "uses": "actions/checkout@v4" },
                 { "uses": "actions/setup-node@v4", "with": { "node-version": 22 } },
                 { "run": "npm ci" },
-                { "name": "Release", "run": "npm run package && npm run publish" },
+                { "name": "Release", "run": "npm run publish" },
                 {
                     "name": "GitHub Release",
                     "if": "startsWith(github.ref, 'refs/tags/')",
                     "uses": "softprops/action-gh-release@v3",
-                    "with": {
-                        "generate_release_notes": true,
-                        "files": "polychromatic-theme-*.vsix"
-                    }
+                    "with": { "generate_release_notes": true, "files": "*.vsix" }
                 }
             ]
         }
