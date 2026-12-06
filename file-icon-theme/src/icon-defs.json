@@ -306,7 +306,7 @@
     },
     {
         "svg": "article",
-        "colour": "fg2",
+        "colour": "grey",
         "purpose": { "fileExtensions": ["txt"], "languageIds": ["plaintext"] }
     },
     {
@@ -398,7 +398,7 @@
     },
     {
         "svg": "settings_applications",
-        "colour": "fg2",
+        "colour": "grey",
         "purpose": {
             "fileExtensions": ["conf", "config", "prefs", "properties", "props", "settings"],
             "fileNames": [".editorconfig", ".firebaserc"]
@@ -406,7 +406,7 @@
     },
     {
         "svg": "deployed_code",
-        "colour": "fg2",
+        "colour": "grey",
         "purpose": {
             "fileExtensions": [
                 "appx",
@@ -476,12 +476,12 @@
     },
     {
         "svg": "check_circle",
-        "colour": "fg2",
+        "colour": "orange",
         "purpose": { "fileExtensions": ["todo", "do"] }
     },
     {
         "svg": "subtitles",
-        "colour": "fg2",
+        "colour": "grey",
         "purpose": { "fileExtensions": ["ass", "ssa", "smi", "srt"] }
     },
     {
@@ -524,7 +524,7 @@
     },
     {
         "svg": "album",
-        "colour": "fg2",
+        "colour": "grey",
         "purpose": {
             "fileExtensions": [
                 "iso",
@@ -568,7 +568,7 @@
     },
     {
         "svg": "visibility_off",
-        "colour": "fg2",
+        "colour": "grey",
         "purpose": {
             "languageIds": ["ignore"],
             "fileNames": [

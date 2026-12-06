@@ -11,5 +11,6 @@
     "lightblue": { "dark": "#89ddff", "light": "#4285f4" },
     "darkblue": { "dark": "#82aaff", "light": "#0057ca" },
     "purple": { "dark": "#c792ea", "light": "#7248b9" },
-    "pink": { "dark": "#ff9cac", "light": "#ff80ab" }
+    "pink": { "dark": "#ff9cac", "light": "#ff80ab" },
+    "grey": { "dark": "#b3b3b3", "light": "#505050" }
 }

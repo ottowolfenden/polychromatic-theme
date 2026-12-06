@@ -846,7 +846,7 @@
             "iconPath": "./svgs/light/_code_xaml-fill-darkblue.svg"
         },
         "article-light": {
-            "iconPath": "./svgs/light/article-fg2.svg"
+            "iconPath": "./svgs/light/article-grey.svg"
         },
         "copyright-light": {
             "iconPath": "./svgs/light/copyright-yellow.svg"
@@ -885,10 +885,10 @@
             "iconPath": "./svgs/light/diamond-red.svg"
         },
         "settings_applications-light": {
-            "iconPath": "./svgs/light/settings_applications-fg2.svg"
+            "iconPath": "./svgs/light/settings_applications-grey.svg"
         },
         "deployed_code-light": {
-            "iconPath": "./svgs/light/deployed_code-fg2.svg"
+            "iconPath": "./svgs/light/deployed_code-grey.svg"
         },
         "code_xml-light": {
             "iconPath": "./svgs/light/code_xml-orange.svg"
@@ -909,10 +909,10 @@
             "iconPath": "./svgs/light/apk_document-green.svg"
         },
         "check_circle-light": {
-            "iconPath": "./svgs/light/check_circle-fg2.svg"
+            "iconPath": "./svgs/light/check_circle-orange.svg"
         },
         "subtitles-light": {
-            "iconPath": "./svgs/light/subtitles-fg2.svg"
+            "iconPath": "./svgs/light/subtitles-grey.svg"
         },
         "web-light": {
             "iconPath": "./svgs/light/web-orange.svg"
@@ -927,7 +927,7 @@
             "iconPath": "./svgs/light/_file_3d-yellow.svg"
         },
         "album-light": {
-            "iconPath": "./svgs/light/album-fg2.svg"
+            "iconPath": "./svgs/light/album-grey.svg"
         },
         "language-light": {
             "iconPath": "./svgs/light/language-orange.svg"
@@ -936,7 +936,7 @@
             "iconPath": "./svgs/light/_git_branch-pink.svg"
         },
         "visibility_off-light": {
-            "iconPath": "./svgs/light/visibility_off-fg2.svg"
+            "iconPath": "./svgs/light/visibility_off-grey.svg"
         },
         "draft-dark": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
@@ -1047,7 +1047,7 @@
             "iconPath": "./svgs/dark/_code_xaml-fill-darkblue.svg"
         },
         "article-dark": {
-            "iconPath": "./svgs/dark/article-fg2.svg"
+            "iconPath": "./svgs/dark/article-grey.svg"
         },
         "copyright-dark": {
             "iconPath": "./svgs/dark/copyright-yellow.svg"
@@ -1086,10 +1086,10 @@
             "iconPath": "./svgs/dark/diamond-red.svg"
         },
         "settings_applications-dark": {
-            "iconPath": "./svgs/dark/settings_applications-fg2.svg"
+            "iconPath": "./svgs/dark/settings_applications-grey.svg"
         },
         "deployed_code-dark": {
-            "iconPath": "./svgs/dark/deployed_code-fg2.svg"
+            "iconPath": "./svgs/dark/deployed_code-grey.svg"
         },
         "code_xml-dark": {
             "iconPath": "./svgs/dark/code_xml-orange.svg"
@@ -1110,10 +1110,10 @@
             "iconPath": "./svgs/dark/apk_document-green.svg"
         },
         "check_circle-dark": {
-            "iconPath": "./svgs/dark/check_circle-fg2.svg"
+            "iconPath": "./svgs/dark/check_circle-orange.svg"
         },
         "subtitles-dark": {
-            "iconPath": "./svgs/dark/subtitles-fg2.svg"
+            "iconPath": "./svgs/dark/subtitles-grey.svg"
         },
         "web-dark": {
             "iconPath": "./svgs/dark/web-orange.svg"
@@ -1128,7 +1128,7 @@
             "iconPath": "./svgs/dark/_file_3d-yellow.svg"
         },
         "album-dark": {
-            "iconPath": "./svgs/dark/album-fg2.svg"
+            "iconPath": "./svgs/dark/album-grey.svg"
         },
         "language-dark": {
             "iconPath": "./svgs/dark/language-orange.svg"
@@ -1137,7 +1137,7 @@
             "iconPath": "./svgs/dark/_git_branch-pink.svg"
         },
         "visibility_off-dark": {
-            "iconPath": "./svgs/dark/visibility_off-fg2.svg"
+            "iconPath": "./svgs/dark/visibility_off-grey.svg"
         }
     }
 }
