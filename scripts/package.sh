@@ -4,6 +4,7 @@ set -e
 
 cd "$(dirname "${BASH_SOURCE[0]}")"/..
 
+oldvsixs=(polychromatic-theme-*.vsix)
 readme="README.md"
 oldreadme=$(mktemp)
 
@@ -18,3 +19,6 @@ sed -i '/<!-- end githubonly -->/i -->' "$readme"
 
 npx @vscode/vsce package
 npx @vscode/vsce package --target web
+
+[[ $(wc -l polychromatic-theme-*.vsix | wc -l) != 2 ]] && 
+    rm -f "${oldvsixs[@]}"
