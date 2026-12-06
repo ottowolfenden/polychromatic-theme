@@ -2,7 +2,7 @@
 
 cd "$(dirname "${BASH_SOURCE[0]}")"/.. || exit
 
-mkdir -p src/svgs/ dist/svgs/{dark,light,dark-mono,light-mono}
+mkdir -p src/svgs
 
 tmp=$(mktemp)
 mse="https://github.com/ottowolfenden/material-symbols-extended/raw/refs/heads/main"
