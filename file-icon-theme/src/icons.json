@@ -1,0 +1,20 @@
+[
+    { "svg": "draft", "colour": "fg2", "purposes": { "file": [] } },
+    { "svg": "folder", "colour": "lightblue", "purposes": { "folder": [] } },
+    { "svg": "folder_open", "colour": "lightblue", "purposes": { "folderExpanded": [] } },
+    {
+        "svg": "_json",
+        "colour": "darkblue",
+        "purposes": {
+            "fileNames": [
+                ".prettierrc",
+                ".jscsrc",
+                ".jshintrc",
+                "composer.lock",
+                ".jsbeautifyrc"
+            ],
+            "fileExtensions": ["json", "jsonc", "json5"],
+            "languageIds": ["json", "jsonc"]
+        }
+    }
+]
