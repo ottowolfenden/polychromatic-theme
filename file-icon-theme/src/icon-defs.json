@@ -3,7 +3,7 @@
     { "svg": "folder", "colour": "fg2", "purpose": "folder" },
     { "svg": "folder_open", "colour": "lightblue", "purpose": "folderExpanded" },
     {
-        "svg": "_json",
+        "svg": "data_object",
         "colour": "darkblue",
         "purpose": {
             "fileNames": [
