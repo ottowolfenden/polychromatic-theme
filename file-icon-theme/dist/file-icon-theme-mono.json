@@ -13,11 +13,19 @@
     "fileExtensions": {
         "json": "_json-dark",
         "jsonc": "_json-dark",
-        "json5": "_json-dark"
+        "json5": "_json-dark",
+        "ascx": "_code_html-dark",
+        "asp": "_code_html-dark",
+        "aspx": "_code_html-dark",
+        "ejs": "_code_html-dark",
+        "html": "_code_html-dark",
+        "lit": "_code_html-dark",
+        "htm": "_code_html-dark"
     },
     "languageIds": {
         "json": "_json-dark",
-        "jsonc": "_json-dark"
+        "jsonc": "_json-dark",
+        "html": "_code_html-dark"
     },
     "light": {
         "file": "draft-light",
@@ -33,11 +41,19 @@
         "fileExtensions": {
             "json": "_json-light",
             "jsonc": "_json-light",
-            "json5": "_json-light"
+            "json5": "_json-light",
+            "ascx": "_code_html-light",
+            "asp": "_code_html-light",
+            "aspx": "_code_html-light",
+            "ejs": "_code_html-light",
+            "html": "_code_html-light",
+            "lit": "_code_html-light",
+            "htm": "_code_html-light"
         },
         "languageIds": {
             "json": "_json-light",
-            "jsonc": "_json-light"
+            "jsonc": "_json-light",
+            "html": "_code_html-light"
         }
     },
     "iconDefinitions": {
@@ -53,6 +69,9 @@
         "_json-light": {
             "iconPath": "./svgs/light-mono/_json-darkblue.svg"
         },
+        "_code_html-light": {
+            "iconPath": "./svgs/light-mono/_code_html-orange.svg"
+        },
         "draft-dark": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
         },
@@ -64,6 +83,9 @@
         },
         "_json-dark": {
             "iconPath": "./svgs/dark-mono/_json-darkblue.svg"
+        },
+        "_code_html-dark": {
+            "iconPath": "./svgs/dark-mono/_code_html-orange.svg"
         }
     }
 }
