@@ -41,6 +41,11 @@
                 "id": "polychromatic-file-icon-theme",
                 "label": "Polychromatic File Icon Theme",
                 "path": "./file-icon-theme/file-icon-theme.json"
+            },
+            {
+                "id": "polychromatic-file-icon-theme",
+                "label": "Polychromatic File Icon Theme Monochrome",
+                "path": "./file-icon-theme/file-icon-theme-mono.json"
             }
         ],
         "productIconThemes": [
