@@ -57,7 +57,7 @@
         ]
     },
     "devDependencies": {
-        "degit": "^3.10.1",
+        "@material-design-icons/scripts": "^0.5.2",
         "vsce": "^2.15.0"
     },
     "scripts": {
