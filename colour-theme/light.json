@@ -856,7 +856,7 @@
         "scmGraph.historyItemBaseRefColor": "#7248b9",
         "scmGraph.historyItemHoverLabelForeground": "#fff",
         "scmGraph.historyItemHoverDefaultLabelForeground": "#0057ca",
-        "scmGraph.foreground1": "#fd6132",
+        "scmGraph.foreground1": "#f76d47",
         "scmGraph.foreground2": "#f1b911",
         "scmGraph.foreground3": "#4285f4",
         "scmGraph.foreground4": "#0057ca",
