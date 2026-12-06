@@ -1,5 +1,5 @@
 #!/bin/bash
 
-cd "$(dirname "${BASH_SOURCE[0]}")" || exit
+cd "$(dirname "${BASH_SOURCE[0]}")"/.. || exit
 
-./fetch-svgs.sh
+node src/generate-svgs.mjs
