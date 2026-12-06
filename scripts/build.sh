@@ -1,10 +1,8 @@
 #!/bin/bash
 
-set -e
-
-cd "$(dirname "${BASH_SOURCE[0]}")"/..
+cd "$(dirname "${BASH_SOURCE[0]}")"/.. || exit
 
 for arg do
     [[ "$arg" == "file" ]] && ./file-icon-theme/src/main.sh
-    [[ "$arg" == "product" ]] && ./product-icon-theme/src/main.sh
+    [[ "$arg" == "product" ]] && ./product-icon-theme/src/main.sh || true
 done
