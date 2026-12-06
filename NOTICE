@@ -1,0 +1,31 @@
+This repository contains modified verions of 
+[Google Material Symbols](https://github.com/google/material-design-icons/)
+(which is licensed under the Apache License 2.0) and is not affiliated with
+Google in any way. The original glyphs in the fonts are Copyright 2026
+Google LLC.
+
+The following icons in this repository are intended to be used to 
+identify programming languages or source code file formats (these
+icons can be viewed in the table above or in the 
+[svgs](https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs) 
+directory).
+
+_c_plus_plus, _code_js, _code_js_map, _code_ts, _code_css, 
+_code_c, _code_cpp, _code_csharp, _code_vb, _code_lua, _code_hs,
+_code_qml, _code_kotlin, _code_go, _code_php, _code_xaml,
+_code_java, _code_java_box, _code_html
+
+These icons, as well as the rest of the icons in this project are 
+not replicas, traced or copied versions; all are original, 
+monochrome, simplified icons in the material style designed 
+without the use of any assets from the originals, and only using
+generic references to components of the originals. The icons may 
+be associated with third-party programming languages, 
+organisations or brands. All third-party names, trademarks, logos 
+and brands are property of their respective owners. This project is 
+not affiliated with or sponsored by any of the organisations or 
+trademark owners referenced by these icons. No rights to third-party
+trademarks, logos or other brand assets are granted or implied by 
+the distribution of this font. Users are responsible for ensuring 
+their use of the icons complies with the applicable brand usage 
+requirements and other policies.
