@@ -1,0 +1,18 @@
+{
+    "hidesExplorerArrows": true,
+    "file": "draft.dark",
+    "folder": "folder.dark",
+    "folderExpanded": "folder_open.dark",
+    "fileNames": {},
+    "fileExtensions": {},
+    "languageIds": {},
+    "light": {
+        "file": "file.light",
+        "folder": "folder.light",
+        "folderExpanded": "folder_open.light",
+        "fileNames": {},
+        "fileExtensions": {},
+        "languageIds": {}
+    },
+    "iconDefinitions": {}
+}

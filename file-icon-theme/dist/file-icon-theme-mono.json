@@ -1,0 +1,18 @@
+{
+    "hidesExplorerArrows": true,
+    "file": "draft.dark.mono",
+    "folder": "folder.dark.mono",
+    "folderExpanded": "folder_open.dark.mono",
+    "fileNames": {},
+    "fileExtensions": {},
+    "languageIds": {},
+    "light": {
+        "file": "file.light.mono",
+        "folder": "folder.light.mono",
+        "folderExpanded": "folder_open.light.mono",
+        "fileNames": {},
+        "fileExtensions": {},
+        "languageIds": {}
+    },
+    "iconDefinitions": {}
+}
