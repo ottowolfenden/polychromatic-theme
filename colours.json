@@ -1,0 +1,15 @@
+{
+    "bg1": { "dark": "#000000", "light": "#ffffff" },
+    "bg2": { "dark": "#0e0e0e", "light": "#f6f6f6" },
+    "fg1": { "dark": "#ffffff", "light": "#505050" },
+    "fg2": { "dark": "#7f7f7f", "light": "#707070" },
+    "fg3": { "dark": "#808080", "light": "#9f9f9f" },
+    "red": { "dark": "#f07178", "light": "#ea4335" },
+    "orange": { "dark": "#f78c6c", "light": "#fd6132" },
+    "yellow": { "dark": "#ffcb6b", "light": "#e2931d" },
+    "green": { "dark": "#c3e88d", "light": "#34a853" },
+    "lightblue": { "dark": "#89ddff", "light": "#4285f4" },
+    "darkblue": { "dark": "#82aaff", "light": "#0057ca" },
+    "purple": { "dark": "#c792ea", "light": "#7248b9" },
+    "pink": { "dark": "#ff9cac", "light": "#ff80ab" }
+}
