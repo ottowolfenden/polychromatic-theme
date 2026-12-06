@@ -2,10 +2,29 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Update product-icon-theme.json",
-            "type": "shell",
-            "command": "./product-icon-theme/generator/generate.sh",
+            "label": "Build",
+            "type": "process",
+            "command": "bash",
+            "args": ["-c", "npm run build ${input:build}"],
             "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+            "id": "build",
+            "type": "command",
+            "command": "extension.commandvariable.pickStringRemember",
+            "args": {
+                "description": "",
+                "key": "build",
+                "multiPick": true,
+                "separator": " ",
+                "options": [
+                    { "label": "File icon theme", "value": "file" },
+                    { "label": "Product icon theme", "value": "product" }
+                ],
+                "default": ""
+            }
         }
     ]
 }

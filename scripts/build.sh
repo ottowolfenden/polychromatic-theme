@@ -4,4 +4,7 @@ set -e
 
 cd "$(dirname "${BASH_SOURCE[0]}")"/..
 
-./product-icon-theme/src/generate.sh
+for arg do
+    [[ "$arg" == "file" ]] && ./file-icon-theme/src/main.sh
+    [[ "$arg" == "product" ]] && ./product-icon-theme/src/main.sh
+done
