@@ -58,6 +58,7 @@
     },
     "devDependencies": {
         "@material-design-icons/scripts": "^0.5.2",
+        "@xmldom/xmldom": "^0.9.12",
         "vsce": "^2.15.0"
     },
     "scripts": {
