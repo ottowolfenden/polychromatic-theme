@@ -13,7 +13,7 @@
                 "composer.lock",
                 ".jsbeautifyrc"
             ],
-            "fileExtensions": ["json", "jsonc", "json5"],
+            "fileExtensions": ["json", "jsonc", "json5", "json1", "ndjson"],
             "languageIds": ["json", "jsonc"]
         }
     },
@@ -63,13 +63,11 @@
                 "bmp",
                 "bpg",
                 "brk",
-                "cur",
                 "dds",
                 "dng",
                 "exr",
                 "fpx",
                 "gbr",
-                "gif",
                 "ico",
                 "img",
                 "jb2",
@@ -154,5 +152,443 @@
         "svg": "tsv",
         "colour": "green",
         "purpose": { "fileExtensions": ["tsv"] }
+    },
+    {
+        "svg": "database",
+        "colour": "yellow",
+        "purpose": {
+            "fileExtensions": ["sql", "sqlite", "accdb", "db", "mdb", "pdb"],
+            "languageIds": "sql"
+        }
+    },
+    {
+        "svg": "_code_vb",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["vb"], "languageIds": "vb" }
+    },
+    {
+        "svg": "_toml",
+        "colour": "red",
+        "purpose": { "fileExtensions": ["toml"], "languageIds": "toml" }
+    },
+    {
+        "svg": "_code_php-fill",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["php"], "languageIds": ["php"] }
+    },
+    {
+        "svg": "description",
+        "colour": "red",
+        "purpose": { "fileExtensions": ["pdf"] }
+    },
+    {
+        "svg": "sticky_note_2",
+        "colour": "yellow",
+        "purpose": { "fileExtensions": ["note"] }
+    },
+    {
+        "svg": "movie",
+        "colour": "pink",
+        "purpose": {
+            "fileExtensions": [
+                "avi",
+                "flv",
+                "m2v",
+                "m4v",
+                "mkv",
+                "mov",
+                "mp2",
+                "mp4",
+                "mpe",
+                "mpeg",
+                "mpg",
+                "mpv",
+                "ogg",
+                "ogv",
+                "qt",
+                "rm",
+                "rmvb",
+                "vob",
+                "webm",
+                "wmv",
+                "yuv"
+            ]
+        }
+    },
+    {
+        "svg": "slab_serif",
+        "colour": "purple",
+        "purpose": {
+            "fileExtensions": [
+                "bmap",
+                "eot",
+                "fnt",
+                "font",
+                "fonts",
+                "mrf",
+                "ntf",
+                "odttf",
+                "otf",
+                "sui",
+                "suit",
+                "ttc",
+                "ttf",
+                "woff",
+                "woff2"
+            ]
+        }
+    },
+    {
+        "svg": "key",
+        "colour": "purple",
+        "purpose": { "fileExtensions": ["asc", "key", "pem", "pub"] }
+    },
+    {
+        "svg": "description",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["doc", "docx", "rtf"] }
+    },
+    {
+        "svg": "_code_go",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["go"], "languageIds": ["go"] }
+    },
+    {
+        "svg": "_vector_box",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["svg", "eps"] }
+    },
+    {
+        "svg": "_code_csharp-fill",
+        "colour": "purple",
+        "purpose": { "fileExtensions": ["cs", "csx"], "languageIds": ["csharp"] }
+    },
+    {
+        "svg": "_code_hs",
+        "colour": "purple",
+        "purpose": { "fileExtensions": ["hs"], "languageIds": "haskell" }
+    },
+    {
+        "svg": "_code_java-fill",
+        "colour": "orange",
+        "purpose": { "fileExtensions": ["java", "jsp"], "languageIds": ["java"] }
+    },
+    {
+        "svg": "_code_java_box",
+        "colour": "orange",
+        "purpose": { "fileExtensions": ["jar"] }
+    },
+    {
+        "svg": "folder_zip",
+        "colour": "fg2",
+        "purpose": {
+            "fileExtensions": [
+                "7z",
+                "vsix",
+                "7zip",
+                "bzip2",
+                "gz",
+                "gzip",
+                "pzip",
+                "rar",
+                "tar",
+                "tgz",
+                "wim",
+                "xz",
+                "zip"
+            ]
+        }
+    },
+    {
+        "svg": "_code_xaml-fill",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["xaml"] }
+    },
+    {
+        "svg": "article",
+        "colour": "fg2",
+        "purpose": { "fileExtensions": ["txt"], "languageIds": ["plaintext"] }
+    },
+    {
+        "svg": "copyright",
+        "colour": "yellow",
+        "purpose": {
+            "fileNames": [
+                "license",
+                "license.md",
+                "license.md.rendered",
+                "license.txt",
+                "copying",
+                "copying.md",
+                "copying.md.rendered",
+                "copying.txt"
+            ]
+        }
+    },
+    {
+        "svg": "attribution",
+        "colour": "yellow",
+        "purpose": {
+            "fileNames": ["CREDITS", "credits.txt", "credits.md", "credits.md.rendered"]
+        }
+    },
+    {
+        "svg": "link",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["url"] }
+    },
+    {
+        "svg": "_presentation",
+        "colour": "orange",
+        "purpose": {
+            "fileExtensions": [
+                "pot",
+                "potm",
+                "potx",
+                "ppa",
+                "ppam",
+                "pps",
+                "ppsm",
+                "ppsx",
+                "ppt",
+                "pptm",
+                "pptx"
+            ]
+        }
+    },
+    {
+        "svg": "_code_lua",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["lua"], "languageIds": ["lua"] }
+    },
+    {
+        "svg": "music_note",
+        "colour": "pink",
+        "purpose": { "fileExtensions": ["aiff", "flac", "m4a", "mp3", "wma"] }
+    },
+    {
+        "svg": "info",
+        "colour": "orange",
+        "purpose": { "fileNames": ["README", "readme.md", "readme.md.rendered"] }
+    },
+    {
+        "svg": "_tex",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["sty", "tex"] }
+    },
+    {
+        "svg": "_code_kotlin-fill",
+        "colour": "purple",
+        "purpose": { "fileExtensions": ["kt"] }
+    },
+    {
+        "svg": "_code_qml-fill",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["qml"], "languageIds": ["qml"] }
+    },
+    {
+        "svg": "_book_code",
+        "colour": "orange",
+        "purpose": { "fileExtensions": ["ipynb", "qmd", "rmd", "nb", "mlx", "livemd", "knb"] }
+    },
+    {
+        "svg": "diamond",
+        "colour": "red",
+        "purpose": { "fileExtensions": ["erb", "lock", "rb"], "languageIds": ["ruby"] }
+    },
+    {
+        "svg": "settings_applications",
+        "colour": "fg2",
+        "purpose": {
+            "fileExtensions": ["conf", "config", "prefs", "properties", "props", "settings"],
+            "fileNames": [".editorconfig", ".firebaserc"]
+        }
+    },
+    {
+        "svg": "deployed_code",
+        "colour": "fg2",
+        "purpose": {
+            "fileExtensions": [
+                "appx",
+                "app",
+                "dmg",
+                "deb",
+                "hpkg",
+                "ipg",
+                "msi",
+                "rpm",
+                "sis",
+                "sisx",
+                "xap",
+                "appimage",
+                "dll",
+                "exe"
+            ]
+        }
+    },
+    {
+        "svg": "code_xml",
+        "colour": "orange",
+        "purpose": {
+            "fileNames": [".htaccess"],
+            "fileExtensions": [
+                "dtd",
+                "iml",
+                "manifest",
+                "mxml",
+                "plist",
+                "project",
+                "resx",
+                "tmLanguage",
+                "xml",
+                "xquery",
+                "xsd",
+                "xsl",
+                "xslt"
+            ],
+            "languageIds": ["xml", "xsl"]
+        }
+    },
+    {
+        "svg": "android",
+        "colour": "green",
+        "purpose": { "fileNames": ["androidmanifest.xml"] }
+    },
+    {
+        "svg": "_file_diff",
+        "colour": "pink",
+        "purpose": { "languageIds": ["diff"] }
+    },
+    {
+        "svg": "arrow_selector_tool",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["ani", "cur", "smes", "cursor"] }
+    },
+    {
+        "svg": "gif_box",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["gif", "gifv"] }
+    },
+    {
+        "svg": "apk_document",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["apk", "aab"] }
+    },
+    {
+        "svg": "check_circle",
+        "colour": "fg2",
+        "purpose": { "fileExtensions": ["todo", "do"] }
+    },
+    {
+        "svg": "subtitles",
+        "colour": "fg2",
+        "purpose": { "fileExtensions": ["ass", "ssa", "smi", "srt"] }
+    },
+    {
+        "svg": "web",
+        "colour": "orange",
+        "purpose": { "fileExtensions": ["mhtml", "maff", "webarchive"] }
+    },
+    {
+        "svg": "mail",
+        "colour": "darkblue",
+        "purpose": {
+            "fileExtensions": ["eml", "msg", "mbox", "ics"],
+            "fileNames": [".mailmap"]
+        }
+    },
+    {
+        "svg": "downloading",
+        "colour": "fg2",
+        "purpose": { "fileExtensions": ["!ut", "crdownload", "opdownload", "part", "partial"] }
+    },
+    {
+        "svg": "_file_3d",
+        "colour": "yellow",
+        "purpose": {
+            "fileExtensions": [
+                "stl",
+                "fbx",
+                "glb",
+                "gltf",
+                "blend",
+                "3mf",
+                "step",
+                "stp",
+                "iges",
+                "igs",
+                "usda",
+                "usdc"
+            ]
+        }
+    },
+    {
+        "svg": "album",
+        "colour": "fg2",
+        "purpose": {
+            "fileExtensions": [
+                "iso",
+                "rom",
+                "bin",
+                "vhd",
+                "vhdx",
+                "qcow2",
+                "vmdk",
+                "nrg",
+                "mdf",
+                "mds",
+                "cue",
+                "chd",
+                "esd",
+                "udf",
+                "vcd",
+                "zso"
+            ]
+        }
+    },
+    {
+        "svg": "language",
+        "colour": "orange",
+        "purpose": { "fileNames": [".browserslistrc"] }
+    },
+    {
+        "svg": "_git_branch",
+        "colour": "pink",
+        "purpose": {
+            "fileExtensions": ["patch"],
+            "languageIds": ["git-commit", "git-rebase", "git"],
+            "fileNames": [
+                ".gitconfig",
+                ".gitattributes",
+                ".gitmodules",
+                ".gitkeep",
+                "git-history"
+            ]
+        }
+    },
+    {
+        "svg": "visibility_off",
+        "colour": "fg2",
+        "purpose": {
+            "languageIds": ["ignore"],
+            "fileNames": [
+                ".stylelintignore-sync",
+                ".stylelintignore",
+                ".prettierignore-sync",
+                ".prettierignore",
+                ".npmignore-sync",
+                ".npmignore",
+                ".jshintignore-sync",
+                ".jshintignore",
+                ".gitignore-sync",
+                ".gitignore",
+                ".eslintignore-sync",
+                ".eslintignore",
+                ".buildignore-sync",
+                ".buildignore",
+                "test.vscodeignore",
+                "test.dockerignore"
+            ]
+        }
     }
 ]
