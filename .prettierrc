@@ -5,10 +5,5 @@
     "printWidth": 95,
     "quoteProps": "preserve",
     "bracketSameLine": true,
-    "overrides": [
-        {
-            "files": ["package.json", ".github/workflows/publish.yml"],
-            "options": { "parser": "json" }
-        }
-    ]
+    "overrides": [{ "files": ["*.yml"], "options": { "parser": "json" } }]
 }
