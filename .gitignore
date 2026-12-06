@@ -1,3 +1,4 @@
 node_modules
 *.vsix
 old-file-icon-theme.json
+file-icon-theme/src/svgs
