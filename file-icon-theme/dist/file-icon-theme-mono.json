@@ -1,18 +1,69 @@
 {
     "hidesExplorerArrows": true,
-    "file": "draft.dark.mono",
-    "folder": "folder.dark.mono",
-    "folderExpanded": "folder_open.dark.mono",
-    "fileNames": {},
-    "fileExtensions": {},
-    "languageIds": {},
-    "light": {
-        "file": "file.light.mono",
-        "folder": "folder.light.mono",
-        "folderExpanded": "folder_open.light.mono",
-        "fileNames": {},
-        "fileExtensions": {},
-        "languageIds": {}
+    "file": "draft-dark",
+    "folder": "folder-dark",
+    "folderExpanded": "folder_open-dark",
+    "fileNames": {
+        ".prettierrc": "_json-dark",
+        ".jscsrc": "_json-dark",
+        ".jshintrc": "_json-dark",
+        "composer.lock": "_json-dark",
+        ".jsbeautifyrc": "_json-dark"
     },
-    "iconDefinitions": {}
+    "fileExtensions": {
+        "json": "_json-dark",
+        "jsonc": "_json-dark",
+        "json5": "_json-dark"
+    },
+    "languageIds": {
+        "json": "_json-dark",
+        "jsonc": "_json-dark"
+    },
+    "light": {
+        "file": "draft-light",
+        "folder": "folder-light",
+        "folderExpanded": "folder_open-light",
+        "fileNames": {
+            ".prettierrc": "_json-light",
+            ".jscsrc": "_json-light",
+            ".jshintrc": "_json-light",
+            "composer.lock": "_json-light",
+            ".jsbeautifyrc": "_json-light"
+        },
+        "fileExtensions": {
+            "json": "_json-light",
+            "jsonc": "_json-light",
+            "json5": "_json-light"
+        },
+        "languageIds": {
+            "json": "_json-light",
+            "jsonc": "_json-light"
+        }
+    },
+    "iconDefinitions": {
+        "draft-light": {
+            "iconPath": "./svgs/light-mono/draft-fg2.svg"
+        },
+        "folder-light": {
+            "iconPath": "./svgs/light-mono/folder-fg2.svg"
+        },
+        "folder_open-light": {
+            "iconPath": "./svgs/light-mono/folder_open-lightblue.svg"
+        },
+        "_json-light": {
+            "iconPath": "./svgs/light-mono/_json-darkblue.svg"
+        },
+        "draft-dark": {
+            "iconPath": "./svgs/dark-mono/draft-fg2.svg"
+        },
+        "folder-dark": {
+            "iconPath": "./svgs/dark-mono/folder-fg2.svg"
+        },
+        "folder_open-dark": {
+            "iconPath": "./svgs/dark-mono/folder_open-lightblue.svg"
+        },
+        "_json-dark": {
+            "iconPath": "./svgs/dark-mono/_json-darkblue.svg"
+        }
+    }
 }

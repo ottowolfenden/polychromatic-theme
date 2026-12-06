@@ -1,6 +1,6 @@
 [
     { "svg": "draft", "colour": "fg2", "purpose": "file" },
-    { "svg": "folder", "colour": "lightblue", "purpose": "folder" },
+    { "svg": "folder", "colour": "fg2", "purpose": "folder" },
     { "svg": "folder_open", "colour": "lightblue", "purpose": "folderExpanded" },
     {
         "svg": "_json",
@@ -15,15 +15,6 @@
             ],
             "fileExtensions": ["json", "jsonc", "json5"],
             "languageIds": ["json", "jsonc"]
-        }
-    },
-    {
-        "svg": "_code_csharp",
-        "colour": "darkblue",
-        "purpose": {
-            "fileNames": ["REMOVE THIS.cs"],
-            "fileExtensions": ["cs", "csx"],
-            "languageIds": ["csharp"]
         }
     }
 ]
