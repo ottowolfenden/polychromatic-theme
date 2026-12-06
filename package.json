@@ -57,6 +57,7 @@
         ]
     },
     "devDependencies": {
+        "degit": "^3.10.1",
         "vsce": "^2.15.0"
     },
     "scripts": {
