@@ -37,10 +37,64 @@
         "sh": "_file_shellscript-dark",
         "tcsh": "_file_shellscript-dark",
         "zsh": "_file_shellscript-dark",
-        "esx": "_code_js-dark",
-        "js": "_code_js-dark",
-        "cjs": "_code_js-dark",
-        "mjs": "_code_js-dark"
+        "ami": "image-dark",
+        "apx": "image-dark",
+        "bmp": "image-dark",
+        "bpg": "image-dark",
+        "brk": "image-dark",
+        "cur": "image-dark",
+        "dds": "image-dark",
+        "dng": "image-dark",
+        "exr": "image-dark",
+        "fpx": "image-dark",
+        "gbr": "image-dark",
+        "gif": "image-dark",
+        "ico": "image-dark",
+        "img": "image-dark",
+        "jb2": "image-dark",
+        "jbig2": "image-dark",
+        "jng": "image-dark",
+        "jpeg": "image-dark",
+        "jpg": "image-dark",
+        "jxr": "image-dark",
+        "pbm": "image-dark",
+        "pgf": "image-dark",
+        "pic": "image-dark",
+        "png": "image-dark",
+        "raw": "image-dark",
+        "tif": "image-dark",
+        "tiff": "image-dark",
+        "webp": "image-dark",
+        "c": "_code_c-dark",
+        "h": "_code_c-dark",
+        "cpp": "_c_plus_plus-dark",
+        "c++": "_c_plus_plus-dark",
+        "cc": "_c_plus_plus-dark",
+        "cxx": "_c_plus_plus-dark",
+        "mm": "_c_plus_plus-dark",
+        "hh": "_c_plus_plus-dark",
+        "hpp": "_c_plus_plus-dark",
+        "h++": "_c_plus_plus-dark",
+        "hxx": "_c_plus_plus-dark",
+        "yaml": "_yaml-dark",
+        "yml": "_yaml-dark",
+        "css": "_code_css-fill-dark",
+        "esx": "_code_js-fill-dark",
+        "js": "_code_js-fill-dark",
+        "cjs": "_code_js-fill-dark",
+        "mjs": "_code_js-fill-dark",
+        "js.map": "_code_js_map-fill-dark",
+        "mjs.map": "_code_js_map-fill-dark",
+        "ts": "_code_ts-fill-dark",
+        "d.ts": "_code_ts-dark",
+        "spec.ts": "_code_ts-dark",
+        "numbers": "_spreadsheet-dark",
+        "gnumeric": "_spreadsheet-dark",
+        "xls": "_spreadsheet-dark",
+        "xlsm": "_spreadsheet-dark",
+        "xlsx": "_spreadsheet-dark",
+        "csv": "csv-dark",
+        "tsv": "tsv-dark"
     },
     "languageIds": {
         "json": "data_object-dark",
@@ -50,7 +104,13 @@
         "bat": "_file_shellscript-dark",
         "powershell": "_file_shellscript-dark",
         "shellscript": "_file_shellscript-dark",
-        "javascript": "_code_js-dark"
+        "c": "_code_c-dark",
+        "cpp": "_c_plus_plus-dark",
+        "objective-cpp": "_c_plus_plus-dark",
+        "yaml": "_yaml-dark",
+        "css": "_code_css-fill-dark",
+        "javascript": "_code_js-fill-dark",
+        "typescript": "_code_ts-fill-dark"
     },
     "light": {
         "file": "draft-light",
@@ -90,10 +150,64 @@
             "sh": "_file_shellscript-light",
             "tcsh": "_file_shellscript-light",
             "zsh": "_file_shellscript-light",
-            "esx": "_code_js-light",
-            "js": "_code_js-light",
-            "cjs": "_code_js-light",
-            "mjs": "_code_js-light"
+            "ami": "image-light",
+            "apx": "image-light",
+            "bmp": "image-light",
+            "bpg": "image-light",
+            "brk": "image-light",
+            "cur": "image-light",
+            "dds": "image-light",
+            "dng": "image-light",
+            "exr": "image-light",
+            "fpx": "image-light",
+            "gbr": "image-light",
+            "gif": "image-light",
+            "ico": "image-light",
+            "img": "image-light",
+            "jb2": "image-light",
+            "jbig2": "image-light",
+            "jng": "image-light",
+            "jpeg": "image-light",
+            "jpg": "image-light",
+            "jxr": "image-light",
+            "pbm": "image-light",
+            "pgf": "image-light",
+            "pic": "image-light",
+            "png": "image-light",
+            "raw": "image-light",
+            "tif": "image-light",
+            "tiff": "image-light",
+            "webp": "image-light",
+            "c": "_code_c-light",
+            "h": "_code_c-light",
+            "cpp": "_c_plus_plus-light",
+            "c++": "_c_plus_plus-light",
+            "cc": "_c_plus_plus-light",
+            "cxx": "_c_plus_plus-light",
+            "mm": "_c_plus_plus-light",
+            "hh": "_c_plus_plus-light",
+            "hpp": "_c_plus_plus-light",
+            "h++": "_c_plus_plus-light",
+            "hxx": "_c_plus_plus-light",
+            "yaml": "_yaml-light",
+            "yml": "_yaml-light",
+            "css": "_code_css-fill-light",
+            "esx": "_code_js-fill-light",
+            "js": "_code_js-fill-light",
+            "cjs": "_code_js-fill-light",
+            "mjs": "_code_js-fill-light",
+            "js.map": "_code_js_map-fill-light",
+            "mjs.map": "_code_js_map-fill-light",
+            "ts": "_code_ts-fill-light",
+            "d.ts": "_code_ts-light",
+            "spec.ts": "_code_ts-light",
+            "numbers": "_spreadsheet-light",
+            "gnumeric": "_spreadsheet-light",
+            "xls": "_spreadsheet-light",
+            "xlsm": "_spreadsheet-light",
+            "xlsx": "_spreadsheet-light",
+            "csv": "csv-light",
+            "tsv": "tsv-light"
         },
         "languageIds": {
             "json": "data_object-light",
@@ -103,7 +217,13 @@
             "bat": "_file_shellscript-light",
             "powershell": "_file_shellscript-light",
             "shellscript": "_file_shellscript-light",
-            "javascript": "_code_js-light"
+            "c": "_code_c-light",
+            "cpp": "_c_plus_plus-light",
+            "objective-cpp": "_c_plus_plus-light",
+            "yaml": "_yaml-light",
+            "css": "_code_css-fill-light",
+            "javascript": "_code_js-fill-light",
+            "typescript": "_code_ts-fill-light"
         }
     },
     "iconDefinitions": {
@@ -128,8 +248,41 @@
         "_file_shellscript-light": {
             "iconPath": "./svgs/light/_file_shellscript-darkblue.svg"
         },
-        "_code_js-light": {
-            "iconPath": "./svgs/light/_code_js-yellow.svg"
+        "image-light": {
+            "iconPath": "./svgs/light/image-green.svg"
+        },
+        "_code_c-light": {
+            "iconPath": "./svgs/light/_code_c-darkblue.svg"
+        },
+        "_c_plus_plus-light": {
+            "iconPath": "./svgs/light/_c_plus_plus-purple.svg"
+        },
+        "_yaml-light": {
+            "iconPath": "./svgs/light/_yaml-yellow.svg"
+        },
+        "_code_css-fill-light": {
+            "iconPath": "./svgs/light/_code_css-fill-purple.svg"
+        },
+        "_code_js-fill-light": {
+            "iconPath": "./svgs/light/_code_js-fill-yellow.svg"
+        },
+        "_code_js_map-fill-light": {
+            "iconPath": "./svgs/light/_code_js_map-fill-yellow.svg"
+        },
+        "_code_ts-fill-light": {
+            "iconPath": "./svgs/light/_code_ts-fill-darkblue.svg"
+        },
+        "_code_ts-light": {
+            "iconPath": "./svgs/light/_code_ts-darkblue.svg"
+        },
+        "_spreadsheet-light": {
+            "iconPath": "./svgs/light/_spreadsheet-green.svg"
+        },
+        "csv-light": {
+            "iconPath": "./svgs/light/csv-green.svg"
+        },
+        "tsv-light": {
+            "iconPath": "./svgs/light/tsv-green.svg"
         },
         "draft-dark": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
@@ -152,8 +305,41 @@
         "_file_shellscript-dark": {
             "iconPath": "./svgs/dark/_file_shellscript-darkblue.svg"
         },
-        "_code_js-dark": {
-            "iconPath": "./svgs/dark/_code_js-yellow.svg"
+        "image-dark": {
+            "iconPath": "./svgs/dark/image-green.svg"
+        },
+        "_code_c-dark": {
+            "iconPath": "./svgs/dark/_code_c-darkblue.svg"
+        },
+        "_c_plus_plus-dark": {
+            "iconPath": "./svgs/dark/_c_plus_plus-purple.svg"
+        },
+        "_yaml-dark": {
+            "iconPath": "./svgs/dark/_yaml-yellow.svg"
+        },
+        "_code_css-fill-dark": {
+            "iconPath": "./svgs/dark/_code_css-fill-purple.svg"
+        },
+        "_code_js-fill-dark": {
+            "iconPath": "./svgs/dark/_code_js-fill-yellow.svg"
+        },
+        "_code_js_map-fill-dark": {
+            "iconPath": "./svgs/dark/_code_js_map-fill-yellow.svg"
+        },
+        "_code_ts-fill-dark": {
+            "iconPath": "./svgs/dark/_code_ts-fill-darkblue.svg"
+        },
+        "_code_ts-dark": {
+            "iconPath": "./svgs/dark/_code_ts-darkblue.svg"
+        },
+        "_spreadsheet-dark": {
+            "iconPath": "./svgs/dark/_spreadsheet-green.svg"
+        },
+        "csv-dark": {
+            "iconPath": "./svgs/dark/csv-green.svg"
+        },
+        "tsv-dark": {
+            "iconPath": "./svgs/dark/tsv-green.svg"
         }
     }
 }

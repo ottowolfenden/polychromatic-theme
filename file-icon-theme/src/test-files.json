@@ -589,6 +589,8 @@
         "slurm",
         "kv",
         "sbatch",
-        "lockb"
+        "lockb",
+        "csv",
+        "tsv"
     ]
 }

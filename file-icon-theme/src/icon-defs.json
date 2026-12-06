@@ -54,11 +54,105 @@
         }
     },
     {
-        "svg": "_code_js",
+        "svg": "image",
+        "colour": "green",
+        "purpose": {
+            "fileExtensions": [
+                "ami",
+                "apx",
+                "bmp",
+                "bpg",
+                "brk",
+                "cur",
+                "dds",
+                "dng",
+                "exr",
+                "fpx",
+                "gbr",
+                "gif",
+                "ico",
+                "img",
+                "jb2",
+                "jbig2",
+                "jng",
+                "jpeg",
+                "jpg",
+                "jxr",
+                "pbm",
+                "pgf",
+                "pic",
+                "png",
+                "raw",
+                "tif",
+                "tiff",
+                "webp"
+            ]
+        }
+    },
+    {
+        "svg": "_code_c",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["c", "h"], "languageIds": ["c"] }
+    },
+    {
+        "svg": "_c_plus_plus",
+        "colour": "darkblue",
+        "purpose": {
+            "fileExtensions": ["cpp", "c++", "cc", "cxx", "mm"],
+            "languageIds": ["cpp", "objective-cpp"]
+        }
+    },
+    {
+        "svg": "_c_plus_plus",
+        "colour": "purple",
+        "purpose": { "fileExtensions": ["hh", "hpp", "h++", "hxx"] }
+    },
+    {
+        "svg": "_yaml",
+        "colour": "yellow",
+        "purpose": { "fileExtensions": ["yaml", "yml"], "languageIds": ["yaml"] }
+    },
+    {
+        "svg": "_code_css-fill",
+        "colour": "purple",
+        "purpose": { "fileExtensions": ["css"], "languageIds": ["css"] }
+    },
+    {
+        "svg": "_code_js-fill",
         "colour": "yellow",
         "purpose": {
             "fileExtensions": ["esx", "js", "cjs", "mjs"],
             "languageIds": ["javascript"]
         }
+    },
+    {
+        "svg": "_code_js_map-fill",
+        "colour": "yellow",
+        "purpose": { "fileExtensions": ["js.map", "mjs.map"] }
+    },
+    {
+        "svg": "_code_ts-fill",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["ts"], "languageIds": ["typescript"] }
+    },
+    {
+        "svg": "_code_ts",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["d.ts", "spec.ts"] }
+    },
+    {
+        "svg": "_spreadsheet",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["numbers", "gnumeric", "xls", "xlsm", "xlsx"] }
+    },
+    {
+        "svg": "csv",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["csv"] }
+    },
+    {
+        "svg": "tsv",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["tsv"] }
     }
 ]
