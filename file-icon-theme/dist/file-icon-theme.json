@@ -20,12 +20,37 @@
         "ejs": "_code_html-dark",
         "html": "_code_html-dark",
         "lit": "_code_html-dark",
-        "htm": "_code_html-dark"
+        "htm": "_code_html-dark",
+        "markdown.rendered": "markdown-dark",
+        "markdown": "markdown-dark",
+        "md.rendered": "markdown-dark",
+        "md": "markdown-dark",
+        "rst": "markdown-dark",
+        "awk": "_file_shellscript-dark",
+        "bash": "_file_shellscript-dark",
+        "bat": "_file_shellscript-dark",
+        "cmd": "_file_shellscript-dark",
+        "csh": "_file_shellscript-dark",
+        "fish": "_file_shellscript-dark",
+        "ksh": "_file_shellscript-dark",
+        "ps1": "_file_shellscript-dark",
+        "sh": "_file_shellscript-dark",
+        "tcsh": "_file_shellscript-dark",
+        "zsh": "_file_shellscript-dark",
+        "esx": "_code_js-dark",
+        "js": "_code_js-dark",
+        "cjs": "_code_js-dark",
+        "mjs": "_code_js-dark"
     },
     "languageIds": {
         "json": "data_object-dark",
         "jsonc": "data_object-dark",
-        "html": "_code_html-dark"
+        "html": "_code_html-dark",
+        "markdown": "markdown-dark",
+        "bat": "_file_shellscript-dark",
+        "powershell": "_file_shellscript-dark",
+        "shellscript": "_file_shellscript-dark",
+        "javascript": "_code_js-dark"
     },
     "light": {
         "file": "draft-light",
@@ -48,12 +73,37 @@
             "ejs": "_code_html-light",
             "html": "_code_html-light",
             "lit": "_code_html-light",
-            "htm": "_code_html-light"
+            "htm": "_code_html-light",
+            "markdown.rendered": "markdown-light",
+            "markdown": "markdown-light",
+            "md.rendered": "markdown-light",
+            "md": "markdown-light",
+            "rst": "markdown-light",
+            "awk": "_file_shellscript-light",
+            "bash": "_file_shellscript-light",
+            "bat": "_file_shellscript-light",
+            "cmd": "_file_shellscript-light",
+            "csh": "_file_shellscript-light",
+            "fish": "_file_shellscript-light",
+            "ksh": "_file_shellscript-light",
+            "ps1": "_file_shellscript-light",
+            "sh": "_file_shellscript-light",
+            "tcsh": "_file_shellscript-light",
+            "zsh": "_file_shellscript-light",
+            "esx": "_code_js-light",
+            "js": "_code_js-light",
+            "cjs": "_code_js-light",
+            "mjs": "_code_js-light"
         },
         "languageIds": {
             "json": "data_object-light",
             "jsonc": "data_object-light",
-            "html": "_code_html-light"
+            "html": "_code_html-light",
+            "markdown": "markdown-light",
+            "bat": "_file_shellscript-light",
+            "powershell": "_file_shellscript-light",
+            "shellscript": "_file_shellscript-light",
+            "javascript": "_code_js-light"
         }
     },
     "iconDefinitions": {
@@ -72,6 +122,15 @@
         "_code_html-light": {
             "iconPath": "./svgs/light/_code_html-orange.svg"
         },
+        "markdown-light": {
+            "iconPath": "./svgs/light/markdown-orange.svg"
+        },
+        "_file_shellscript-light": {
+            "iconPath": "./svgs/light/_file_shellscript-darkblue.svg"
+        },
+        "_code_js-light": {
+            "iconPath": "./svgs/light/_code_js-yellow.svg"
+        },
         "draft-dark": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -86,6 +145,15 @@
         },
         "_code_html-dark": {
             "iconPath": "./svgs/dark/_code_html-orange.svg"
+        },
+        "markdown-dark": {
+            "iconPath": "./svgs/dark/markdown-orange.svg"
+        },
+        "_file_shellscript-dark": {
+            "iconPath": "./svgs/dark/_file_shellscript-darkblue.svg"
+        },
+        "_code_js-dark": {
+            "iconPath": "./svgs/dark/_code_js-yellow.svg"
         }
     }
 }

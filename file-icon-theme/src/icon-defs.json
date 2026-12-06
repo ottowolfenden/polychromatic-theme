@@ -24,5 +24,41 @@
             "fileExtensions": ["ascx", "asp", "aspx", "ejs", "html", "lit", "htm"],
             "languageIds": ["html"]
         }
+    },
+    {
+        "svg": "markdown",
+        "colour": "orange",
+        "purpose": {
+            "fileExtensions": ["markdown.rendered", "markdown", "md.rendered", "md", "rst"],
+            "languageIds": ["markdown"]
+        }
+    },
+    {
+        "svg": "_file_shellscript",
+        "colour": "darkblue",
+        "purpose": {
+            "fileExtensions": [
+                "awk",
+                "bash",
+                "bat",
+                "cmd",
+                "csh",
+                "fish",
+                "ksh",
+                "ps1",
+                "sh",
+                "tcsh",
+                "zsh"
+            ],
+            "languageIds": ["bat", "powershell", "shellscript"]
+        }
+    },
+    {
+        "svg": "_code_js",
+        "colour": "yellow",
+        "purpose": {
+            "fileExtensions": ["esx", "js", "cjs", "mjs"],
+            "languageIds": ["javascript"]
+        }
     }
 ]
