@@ -1,6 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { DOMParser, XMLSerializer } from "@xmldom/xmldom";
-import defs from "./icons.json" with { type: "json" };
+import defs from "./icon-defs.json" with { type: "json" };
 import colours from "../../colours.json" with { type: "json" };
 
 const accentedFolderIconsInMono = true;

@@ -1,5 +1,5 @@
 import { writeFile } from "node:fs/promises";
-import defs from "./icons.json" with { type: "json" };
+import defs from "./icon-defs.json" with { type: "json" };
 
 const [colourIconDefs, monoIconDefs] = ["", "-mono"].map(type =>
     Object.fromEntries(

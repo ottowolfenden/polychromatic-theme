@@ -16,5 +16,13 @@
             "fileExtensions": ["json", "jsonc", "json5"],
             "languageIds": ["json", "jsonc"]
         }
+    },
+    {
+        "svg": "_code_html",
+        "colour": "orange",
+        "purpose": {
+            "fileExtensions": ["ascx", "asp", "aspx", "ejs", "html", "lit", "htm"],
+            "languageIds": ["html"]
+        }
     }
 ]
