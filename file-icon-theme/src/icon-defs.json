@@ -55,7 +55,7 @@
     },
     {
         "svg": "image",
-        "colour": "green",
+        "colour": "pink",
         "purpose": {
             "fileExtensions": [
                 "ami",
