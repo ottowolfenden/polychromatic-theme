@@ -340,7 +340,8 @@
         "udf": "album-dark-grey",
         "vcd": "album-dark-grey",
         "zso": "album-dark-grey",
-        "patch": "_git_box-dark-pink"
+        "patch": "_git_box-dark-pink",
+        "rs": "_code_rust-dark-orange"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -372,7 +373,8 @@
         "git-rebase": "_git_box-dark-pink",
         "git": "_git_box-dark-pink",
         "ignore": "visibility_off-dark-grey",
-        "dotenv": "tune-dark-grey"
+        "dotenv": "tune-dark-grey",
+        "rust": "_code_rust-dark-orange"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -715,7 +717,8 @@
             "udf": "album-light-grey",
             "vcd": "album-light-grey",
             "zso": "album-light-grey",
-            "patch": "_git_box-light-pink"
+            "patch": "_git_box-light-pink",
+            "rs": "_code_rust-light-orange"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -747,7 +750,8 @@
             "git-rebase": "_git_box-light-pink",
             "git": "_git_box-light-pink",
             "ignore": "visibility_off-light-grey",
-            "dotenv": "tune-light-grey"
+            "dotenv": "tune-light-grey",
+            "rust": "_code_rust-light-orange"
         }
     },
     "iconDefinitions": {
@@ -958,6 +962,9 @@
         "tune-light-grey": {
             "iconPath": "./svgs/light-mono/tune-grey.svg"
         },
+        "_code_rust-light-orange": {
+            "iconPath": "./svgs/light-mono/_code_rust-orange.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
         },
@@ -1164,6 +1171,9 @@
         },
         "tune-dark-grey": {
             "iconPath": "./svgs/dark-mono/tune-grey.svg"
+        },
+        "_code_rust-dark-orange": {
+            "iconPath": "./svgs/dark-mono/_code_rust-orange.svg"
         }
     }
 }

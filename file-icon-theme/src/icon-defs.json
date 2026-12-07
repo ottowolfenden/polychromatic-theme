@@ -600,5 +600,10 @@
                 ".env.local"
             ]
         }
+    },
+    {
+        "svg": "_code_rust",
+        "colour": "orange",
+        "purpose": { "languageIds": ["rust"], "fileExtensions": ["rs"] }
     }
 ]
