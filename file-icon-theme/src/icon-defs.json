@@ -4,7 +4,7 @@
     { "svg": "folder_open", "colour": "lightblue", "purpose": "folderExpanded" },
     {
         "svg": "data_object",
-        "colour": "darkblue",
+        "colour": "lightblue",
         "purpose": {
             "fileNames": [
                 ".prettierrc",
@@ -34,8 +34,8 @@
         }
     },
     {
-        "svg": "_file_shellscript",
-        "colour": "darkblue",
+        "svg": "terminal",
+        "colour": "lightblue",
         "purpose": {
             "fileExtensions": [
                 "awk",
@@ -144,14 +144,9 @@
         "purpose": { "fileExtensions": ["numbers", "gnumeric", "xls", "xlsm", "xlsx"] }
     },
     {
-        "svg": "csv",
+        "svg": "table",
         "colour": "green",
-        "purpose": { "fileExtensions": ["csv"] }
-    },
-    {
-        "svg": "tsv",
-        "colour": "green",
-        "purpose": { "fileExtensions": ["tsv"] }
+        "purpose": { "fileExtensions": ["tsv", "csv"] }
     },
     {
         "svg": "database",

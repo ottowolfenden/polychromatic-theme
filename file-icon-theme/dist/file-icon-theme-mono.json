@@ -4,11 +4,11 @@
     "folder": "folder-dark-fg2",
     "folderExpanded": "folder_open-dark-lightblue",
     "fileNames": {
-        ".prettierrc": "data_object-dark-darkblue",
-        ".jscsrc": "data_object-dark-darkblue",
-        ".jshintrc": "data_object-dark-darkblue",
-        "composer.lock": "data_object-dark-darkblue",
-        ".jsbeautifyrc": "data_object-dark-darkblue",
+        ".prettierrc": "data_object-dark-lightblue",
+        ".jscsrc": "data_object-dark-lightblue",
+        ".jshintrc": "data_object-dark-lightblue",
+        "composer.lock": "data_object-dark-lightblue",
+        ".jsbeautifyrc": "data_object-dark-lightblue",
         "license": "copyright-dark-yellow",
         "license.md": "copyright-dark-yellow",
         "license.md.rendered": "copyright-dark-yellow",
@@ -59,11 +59,11 @@
         ".env.local": "tune-dark-grey"
     },
     "fileExtensions": {
-        "json": "data_object-dark-darkblue",
-        "jsonc": "data_object-dark-darkblue",
-        "json5": "data_object-dark-darkblue",
-        "json1": "data_object-dark-darkblue",
-        "ndjson": "data_object-dark-darkblue",
+        "json": "data_object-dark-lightblue",
+        "jsonc": "data_object-dark-lightblue",
+        "json5": "data_object-dark-lightblue",
+        "json1": "data_object-dark-lightblue",
+        "ndjson": "data_object-dark-lightblue",
         "ascx": "_code_html-dark-orange",
         "asp": "_code_html-dark-orange",
         "aspx": "_code_html-dark-orange",
@@ -76,17 +76,17 @@
         "md.rendered": "markdown-dark-orange",
         "md": "markdown-dark-orange",
         "rst": "markdown-dark-orange",
-        "awk": "_file_shellscript-dark-darkblue",
-        "bash": "_file_shellscript-dark-darkblue",
-        "bat": "_file_shellscript-dark-darkblue",
-        "cmd": "_file_shellscript-dark-darkblue",
-        "csh": "_file_shellscript-dark-darkblue",
-        "fish": "_file_shellscript-dark-darkblue",
-        "ksh": "_file_shellscript-dark-darkblue",
-        "ps1": "_file_shellscript-dark-darkblue",
-        "sh": "_file_shellscript-dark-darkblue",
-        "tcsh": "_file_shellscript-dark-darkblue",
-        "zsh": "_file_shellscript-dark-darkblue",
+        "awk": "terminal-dark-lightblue",
+        "bash": "terminal-dark-lightblue",
+        "bat": "terminal-dark-lightblue",
+        "cmd": "terminal-dark-lightblue",
+        "csh": "terminal-dark-lightblue",
+        "fish": "terminal-dark-lightblue",
+        "ksh": "terminal-dark-lightblue",
+        "ps1": "terminal-dark-lightblue",
+        "sh": "terminal-dark-lightblue",
+        "tcsh": "terminal-dark-lightblue",
+        "zsh": "terminal-dark-lightblue",
         "ami": "image-dark-green",
         "apx": "image-dark-green",
         "bmp": "image-dark-green",
@@ -141,8 +141,8 @@
         "xls": "_spreadsheet-dark-green",
         "xlsm": "_spreadsheet-dark-green",
         "xlsx": "_spreadsheet-dark-green",
-        "csv": "csv-dark-green",
-        "tsv": "tsv-dark-green",
+        "tsv": "table-dark-green",
+        "csv": "table-dark-green",
         "sql": "database-dark-yellow",
         "sqlite": "database-dark-yellow",
         "accdb": "database-dark-yellow",
@@ -343,13 +343,13 @@
         "patch": "_git_box-dark-pink"
     },
     "languageIds": {
-        "json": "data_object-dark-darkblue",
-        "jsonc": "data_object-dark-darkblue",
+        "json": "data_object-dark-lightblue",
+        "jsonc": "data_object-dark-lightblue",
         "html": "_code_html-dark-orange",
         "markdown": "markdown-dark-orange",
-        "bat": "_file_shellscript-dark-darkblue",
-        "powershell": "_file_shellscript-dark-darkblue",
-        "shellscript": "_file_shellscript-dark-darkblue",
+        "bat": "terminal-dark-lightblue",
+        "powershell": "terminal-dark-lightblue",
+        "shellscript": "terminal-dark-lightblue",
         "c": "_code_c-dark-darkblue",
         "cpp": "_c_plus_plus-dark-darkblue",
         "objective-cpp": "_c_plus_plus-dark-darkblue",
@@ -379,11 +379,11 @@
         "folder": "folder-light-fg2",
         "folderExpanded": "folder_open-light-lightblue",
         "fileNames": {
-            ".prettierrc": "data_object-light-darkblue",
-            ".jscsrc": "data_object-light-darkblue",
-            ".jshintrc": "data_object-light-darkblue",
-            "composer.lock": "data_object-light-darkblue",
-            ".jsbeautifyrc": "data_object-light-darkblue",
+            ".prettierrc": "data_object-light-lightblue",
+            ".jscsrc": "data_object-light-lightblue",
+            ".jshintrc": "data_object-light-lightblue",
+            "composer.lock": "data_object-light-lightblue",
+            ".jsbeautifyrc": "data_object-light-lightblue",
             "license": "copyright-light-yellow",
             "license.md": "copyright-light-yellow",
             "license.md.rendered": "copyright-light-yellow",
@@ -434,11 +434,11 @@
             ".env.local": "tune-light-grey"
         },
         "fileExtensions": {
-            "json": "data_object-light-darkblue",
-            "jsonc": "data_object-light-darkblue",
-            "json5": "data_object-light-darkblue",
-            "json1": "data_object-light-darkblue",
-            "ndjson": "data_object-light-darkblue",
+            "json": "data_object-light-lightblue",
+            "jsonc": "data_object-light-lightblue",
+            "json5": "data_object-light-lightblue",
+            "json1": "data_object-light-lightblue",
+            "ndjson": "data_object-light-lightblue",
             "ascx": "_code_html-light-orange",
             "asp": "_code_html-light-orange",
             "aspx": "_code_html-light-orange",
@@ -451,17 +451,17 @@
             "md.rendered": "markdown-light-orange",
             "md": "markdown-light-orange",
             "rst": "markdown-light-orange",
-            "awk": "_file_shellscript-light-darkblue",
-            "bash": "_file_shellscript-light-darkblue",
-            "bat": "_file_shellscript-light-darkblue",
-            "cmd": "_file_shellscript-light-darkblue",
-            "csh": "_file_shellscript-light-darkblue",
-            "fish": "_file_shellscript-light-darkblue",
-            "ksh": "_file_shellscript-light-darkblue",
-            "ps1": "_file_shellscript-light-darkblue",
-            "sh": "_file_shellscript-light-darkblue",
-            "tcsh": "_file_shellscript-light-darkblue",
-            "zsh": "_file_shellscript-light-darkblue",
+            "awk": "terminal-light-lightblue",
+            "bash": "terminal-light-lightblue",
+            "bat": "terminal-light-lightblue",
+            "cmd": "terminal-light-lightblue",
+            "csh": "terminal-light-lightblue",
+            "fish": "terminal-light-lightblue",
+            "ksh": "terminal-light-lightblue",
+            "ps1": "terminal-light-lightblue",
+            "sh": "terminal-light-lightblue",
+            "tcsh": "terminal-light-lightblue",
+            "zsh": "terminal-light-lightblue",
             "ami": "image-light-green",
             "apx": "image-light-green",
             "bmp": "image-light-green",
@@ -516,8 +516,8 @@
             "xls": "_spreadsheet-light-green",
             "xlsm": "_spreadsheet-light-green",
             "xlsx": "_spreadsheet-light-green",
-            "csv": "csv-light-green",
-            "tsv": "tsv-light-green",
+            "tsv": "table-light-green",
+            "csv": "table-light-green",
             "sql": "database-light-yellow",
             "sqlite": "database-light-yellow",
             "accdb": "database-light-yellow",
@@ -718,13 +718,13 @@
             "patch": "_git_box-light-pink"
         },
         "languageIds": {
-            "json": "data_object-light-darkblue",
-            "jsonc": "data_object-light-darkblue",
+            "json": "data_object-light-lightblue",
+            "jsonc": "data_object-light-lightblue",
             "html": "_code_html-light-orange",
             "markdown": "markdown-light-orange",
-            "bat": "_file_shellscript-light-darkblue",
-            "powershell": "_file_shellscript-light-darkblue",
-            "shellscript": "_file_shellscript-light-darkblue",
+            "bat": "terminal-light-lightblue",
+            "powershell": "terminal-light-lightblue",
+            "shellscript": "terminal-light-lightblue",
             "c": "_code_c-light-darkblue",
             "cpp": "_c_plus_plus-light-darkblue",
             "objective-cpp": "_c_plus_plus-light-darkblue",
@@ -760,8 +760,8 @@
         "folder_open-light-lightblue": {
             "iconPath": "./svgs/light-mono/folder_open-lightblue.svg"
         },
-        "data_object-light-darkblue": {
-            "iconPath": "./svgs/light-mono/data_object-darkblue.svg"
+        "data_object-light-lightblue": {
+            "iconPath": "./svgs/light-mono/data_object-lightblue.svg"
         },
         "_code_html-light-orange": {
             "iconPath": "./svgs/light-mono/_code_html-orange.svg"
@@ -769,8 +769,8 @@
         "markdown-light-orange": {
             "iconPath": "./svgs/light-mono/markdown-orange.svg"
         },
-        "_file_shellscript-light-darkblue": {
-            "iconPath": "./svgs/light-mono/_file_shellscript-darkblue.svg"
+        "terminal-light-lightblue": {
+            "iconPath": "./svgs/light-mono/terminal-lightblue.svg"
         },
         "image-light-green": {
             "iconPath": "./svgs/light-mono/image-green.svg"
@@ -805,11 +805,8 @@
         "_spreadsheet-light-green": {
             "iconPath": "./svgs/light-mono/_spreadsheet-green.svg"
         },
-        "csv-light-green": {
-            "iconPath": "./svgs/light-mono/csv-green.svg"
-        },
-        "tsv-light-green": {
-            "iconPath": "./svgs/light-mono/tsv-green.svg"
+        "table-light-green": {
+            "iconPath": "./svgs/light-mono/table-green.svg"
         },
         "database-light-yellow": {
             "iconPath": "./svgs/light-mono/database-yellow.svg"
@@ -970,8 +967,8 @@
         "folder_open-dark-lightblue": {
             "iconPath": "./svgs/dark-mono/folder_open-lightblue.svg"
         },
-        "data_object-dark-darkblue": {
-            "iconPath": "./svgs/dark-mono/data_object-darkblue.svg"
+        "data_object-dark-lightblue": {
+            "iconPath": "./svgs/dark-mono/data_object-lightblue.svg"
         },
         "_code_html-dark-orange": {
             "iconPath": "./svgs/dark-mono/_code_html-orange.svg"
@@ -979,8 +976,8 @@
         "markdown-dark-orange": {
             "iconPath": "./svgs/dark-mono/markdown-orange.svg"
         },
-        "_file_shellscript-dark-darkblue": {
-            "iconPath": "./svgs/dark-mono/_file_shellscript-darkblue.svg"
+        "terminal-dark-lightblue": {
+            "iconPath": "./svgs/dark-mono/terminal-lightblue.svg"
         },
         "image-dark-green": {
             "iconPath": "./svgs/dark-mono/image-green.svg"
@@ -1015,11 +1012,8 @@
         "_spreadsheet-dark-green": {
             "iconPath": "./svgs/dark-mono/_spreadsheet-green.svg"
         },
-        "csv-dark-green": {
-            "iconPath": "./svgs/dark-mono/csv-green.svg"
-        },
-        "tsv-dark-green": {
-            "iconPath": "./svgs/dark-mono/tsv-green.svg"
+        "table-dark-green": {
+            "iconPath": "./svgs/dark-mono/table-green.svg"
         },
         "database-dark-yellow": {
             "iconPath": "./svgs/dark-mono/database-yellow.svg"
