@@ -280,7 +280,7 @@
     },
     {
         "svg": "folder_zip",
-        "colour": "fg2",
+        "colour": "grey",
         "purpose": {
             "fileExtensions": [
                 "7z",
@@ -552,7 +552,7 @@
         "purpose": { "fileNames": [".browserslistrc"] }
     },
     {
-        "svg": "_git_branch",
+        "svg": "_git_box",
         "colour": "pink",
         "purpose": {
             "fileExtensions": ["patch"],
@@ -562,7 +562,9 @@
                 ".gitattributes",
                 ".gitmodules",
                 ".gitkeep",
-                "git-history"
+                "git-history",
+                ".gitignore-sync",
+                ".gitignore"
             ]
         }
     },
@@ -580,14 +582,27 @@
                 ".npmignore",
                 ".jshintignore-sync",
                 ".jshintignore",
-                ".gitignore-sync",
-                ".gitignore",
                 ".eslintignore-sync",
                 ".eslintignore",
                 ".buildignore-sync",
                 ".buildignore",
                 "test.vscodeignore",
                 "test.dockerignore"
+            ]
+        }
+    },
+    {
+        "svg": "tune",
+        "colour": "grey",
+        "purpose": {
+            "languageIds": ["dotenv"],
+            "fileNames": [
+                ".env",
+                ".env.development",
+                ".env.testing",
+                ".env.staging",
+                ".env.production",
+                ".env.local"
             ]
         }
     }

@@ -30,11 +30,13 @@
         "androidmanifest.xml": "android-dark-green",
         ".mailmap": "mail-dark-darkblue",
         ".browserslistrc": "language-dark-orange",
-        ".gitconfig": "_git_branch-dark-pink",
-        ".gitattributes": "_git_branch-dark-pink",
-        ".gitmodules": "_git_branch-dark-pink",
-        ".gitkeep": "_git_branch-dark-pink",
-        "git-history": "_git_branch-dark-pink",
+        ".gitconfig": "_git_box-dark-pink",
+        ".gitattributes": "_git_box-dark-pink",
+        ".gitmodules": "_git_box-dark-pink",
+        ".gitkeep": "_git_box-dark-pink",
+        "git-history": "_git_box-dark-pink",
+        ".gitignore-sync": "_git_box-dark-pink",
+        ".gitignore": "_git_box-dark-pink",
         ".stylelintignore-sync": "visibility_off-dark-grey",
         ".stylelintignore": "visibility_off-dark-grey",
         ".prettierignore-sync": "visibility_off-dark-grey",
@@ -43,14 +45,18 @@
         ".npmignore": "visibility_off-dark-grey",
         ".jshintignore-sync": "visibility_off-dark-grey",
         ".jshintignore": "visibility_off-dark-grey",
-        ".gitignore-sync": "visibility_off-dark-grey",
-        ".gitignore": "visibility_off-dark-grey",
         ".eslintignore-sync": "visibility_off-dark-grey",
         ".eslintignore": "visibility_off-dark-grey",
         ".buildignore-sync": "visibility_off-dark-grey",
         ".buildignore": "visibility_off-dark-grey",
         "test.vscodeignore": "visibility_off-dark-grey",
-        "test.dockerignore": "visibility_off-dark-grey"
+        "test.dockerignore": "visibility_off-dark-grey",
+        ".env": "tune-dark-grey",
+        ".env.development": "tune-dark-grey",
+        ".env.testing": "tune-dark-grey",
+        ".env.staging": "tune-dark-grey",
+        ".env.production": "tune-dark-grey",
+        ".env.local": "tune-dark-grey"
     },
     "fileExtensions": {
         "json": "data_object-dark-darkblue",
@@ -200,19 +206,19 @@
         "java": "_code_java-fill-dark-orange",
         "jsp": "_code_java-fill-dark-orange",
         "jar": "_code_java_box-dark-orange",
-        "7z": "folder_zip-dark-fg2",
-        "vsix": "folder_zip-dark-fg2",
-        "7zip": "folder_zip-dark-fg2",
-        "bzip2": "folder_zip-dark-fg2",
-        "gz": "folder_zip-dark-fg2",
-        "gzip": "folder_zip-dark-fg2",
-        "pzip": "folder_zip-dark-fg2",
-        "rar": "folder_zip-dark-fg2",
-        "tar": "folder_zip-dark-fg2",
-        "tgz": "folder_zip-dark-fg2",
-        "wim": "folder_zip-dark-fg2",
-        "xz": "folder_zip-dark-fg2",
-        "zip": "folder_zip-dark-fg2",
+        "7z": "folder_zip-dark-grey",
+        "vsix": "folder_zip-dark-grey",
+        "7zip": "folder_zip-dark-grey",
+        "bzip2": "folder_zip-dark-grey",
+        "gz": "folder_zip-dark-grey",
+        "gzip": "folder_zip-dark-grey",
+        "pzip": "folder_zip-dark-grey",
+        "rar": "folder_zip-dark-grey",
+        "tar": "folder_zip-dark-grey",
+        "tgz": "folder_zip-dark-grey",
+        "wim": "folder_zip-dark-grey",
+        "xz": "folder_zip-dark-grey",
+        "zip": "folder_zip-dark-grey",
         "xaml": "_code_xaml-fill-dark-darkblue",
         "txt": "article-dark-grey",
         "url": "link-dark-darkblue",
@@ -334,7 +340,7 @@
         "udf": "album-dark-grey",
         "vcd": "album-dark-grey",
         "zso": "album-dark-grey",
-        "patch": "_git_branch-dark-pink"
+        "patch": "_git_box-dark-pink"
     },
     "languageIds": {
         "json": "data_object-dark-darkblue",
@@ -362,10 +368,11 @@
         "xml": "code_xml-dark-orange",
         "xsl": "code_xml-dark-orange",
         "diff": "_file_diff-dark-pink",
-        "git-commit": "_git_branch-dark-pink",
-        "git-rebase": "_git_branch-dark-pink",
-        "git": "_git_branch-dark-pink",
-        "ignore": "visibility_off-dark-grey"
+        "git-commit": "_git_box-dark-pink",
+        "git-rebase": "_git_box-dark-pink",
+        "git": "_git_box-dark-pink",
+        "ignore": "visibility_off-dark-grey",
+        "dotenv": "tune-dark-grey"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -398,11 +405,13 @@
             "androidmanifest.xml": "android-light-green",
             ".mailmap": "mail-light-darkblue",
             ".browserslistrc": "language-light-orange",
-            ".gitconfig": "_git_branch-light-pink",
-            ".gitattributes": "_git_branch-light-pink",
-            ".gitmodules": "_git_branch-light-pink",
-            ".gitkeep": "_git_branch-light-pink",
-            "git-history": "_git_branch-light-pink",
+            ".gitconfig": "_git_box-light-pink",
+            ".gitattributes": "_git_box-light-pink",
+            ".gitmodules": "_git_box-light-pink",
+            ".gitkeep": "_git_box-light-pink",
+            "git-history": "_git_box-light-pink",
+            ".gitignore-sync": "_git_box-light-pink",
+            ".gitignore": "_git_box-light-pink",
             ".stylelintignore-sync": "visibility_off-light-grey",
             ".stylelintignore": "visibility_off-light-grey",
             ".prettierignore-sync": "visibility_off-light-grey",
@@ -411,14 +420,18 @@
             ".npmignore": "visibility_off-light-grey",
             ".jshintignore-sync": "visibility_off-light-grey",
             ".jshintignore": "visibility_off-light-grey",
-            ".gitignore-sync": "visibility_off-light-grey",
-            ".gitignore": "visibility_off-light-grey",
             ".eslintignore-sync": "visibility_off-light-grey",
             ".eslintignore": "visibility_off-light-grey",
             ".buildignore-sync": "visibility_off-light-grey",
             ".buildignore": "visibility_off-light-grey",
             "test.vscodeignore": "visibility_off-light-grey",
-            "test.dockerignore": "visibility_off-light-grey"
+            "test.dockerignore": "visibility_off-light-grey",
+            ".env": "tune-light-grey",
+            ".env.development": "tune-light-grey",
+            ".env.testing": "tune-light-grey",
+            ".env.staging": "tune-light-grey",
+            ".env.production": "tune-light-grey",
+            ".env.local": "tune-light-grey"
         },
         "fileExtensions": {
             "json": "data_object-light-darkblue",
@@ -568,19 +581,19 @@
             "java": "_code_java-fill-light-orange",
             "jsp": "_code_java-fill-light-orange",
             "jar": "_code_java_box-light-orange",
-            "7z": "folder_zip-light-fg2",
-            "vsix": "folder_zip-light-fg2",
-            "7zip": "folder_zip-light-fg2",
-            "bzip2": "folder_zip-light-fg2",
-            "gz": "folder_zip-light-fg2",
-            "gzip": "folder_zip-light-fg2",
-            "pzip": "folder_zip-light-fg2",
-            "rar": "folder_zip-light-fg2",
-            "tar": "folder_zip-light-fg2",
-            "tgz": "folder_zip-light-fg2",
-            "wim": "folder_zip-light-fg2",
-            "xz": "folder_zip-light-fg2",
-            "zip": "folder_zip-light-fg2",
+            "7z": "folder_zip-light-grey",
+            "vsix": "folder_zip-light-grey",
+            "7zip": "folder_zip-light-grey",
+            "bzip2": "folder_zip-light-grey",
+            "gz": "folder_zip-light-grey",
+            "gzip": "folder_zip-light-grey",
+            "pzip": "folder_zip-light-grey",
+            "rar": "folder_zip-light-grey",
+            "tar": "folder_zip-light-grey",
+            "tgz": "folder_zip-light-grey",
+            "wim": "folder_zip-light-grey",
+            "xz": "folder_zip-light-grey",
+            "zip": "folder_zip-light-grey",
             "xaml": "_code_xaml-fill-light-darkblue",
             "txt": "article-light-grey",
             "url": "link-light-darkblue",
@@ -702,7 +715,7 @@
             "udf": "album-light-grey",
             "vcd": "album-light-grey",
             "zso": "album-light-grey",
-            "patch": "_git_branch-light-pink"
+            "patch": "_git_box-light-pink"
         },
         "languageIds": {
             "json": "data_object-light-darkblue",
@@ -730,10 +743,11 @@
             "xml": "code_xml-light-orange",
             "xsl": "code_xml-light-orange",
             "diff": "_file_diff-light-pink",
-            "git-commit": "_git_branch-light-pink",
-            "git-rebase": "_git_branch-light-pink",
-            "git": "_git_branch-light-pink",
-            "ignore": "visibility_off-light-grey"
+            "git-commit": "_git_box-light-pink",
+            "git-rebase": "_git_box-light-pink",
+            "git": "_git_box-light-pink",
+            "ignore": "visibility_off-light-grey",
+            "dotenv": "tune-light-grey"
         }
     },
     "iconDefinitions": {
@@ -845,8 +859,8 @@
         "_code_java_box-light-orange": {
             "iconPath": "./svgs/light-mono/_code_java_box-orange.svg"
         },
-        "folder_zip-light-fg2": {
-            "iconPath": "./svgs/light-mono/folder_zip-fg2.svg"
+        "folder_zip-light-grey": {
+            "iconPath": "./svgs/light-mono/folder_zip-grey.svg"
         },
         "_code_xaml-fill-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_xaml-fill-darkblue.svg"
@@ -938,11 +952,14 @@
         "language-light-orange": {
             "iconPath": "./svgs/light-mono/language-orange.svg"
         },
-        "_git_branch-light-pink": {
-            "iconPath": "./svgs/light-mono/_git_branch-pink.svg"
+        "_git_box-light-pink": {
+            "iconPath": "./svgs/light-mono/_git_box-pink.svg"
         },
         "visibility_off-light-grey": {
             "iconPath": "./svgs/light-mono/visibility_off-grey.svg"
+        },
+        "tune-light-grey": {
+            "iconPath": "./svgs/light-mono/tune-grey.svg"
         },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
@@ -1052,8 +1069,8 @@
         "_code_java_box-dark-orange": {
             "iconPath": "./svgs/dark-mono/_code_java_box-orange.svg"
         },
-        "folder_zip-dark-fg2": {
-            "iconPath": "./svgs/dark-mono/folder_zip-fg2.svg"
+        "folder_zip-dark-grey": {
+            "iconPath": "./svgs/dark-mono/folder_zip-grey.svg"
         },
         "_code_xaml-fill-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_xaml-fill-darkblue.svg"
@@ -1145,11 +1162,14 @@
         "language-dark-orange": {
             "iconPath": "./svgs/dark-mono/language-orange.svg"
         },
-        "_git_branch-dark-pink": {
-            "iconPath": "./svgs/dark-mono/_git_branch-pink.svg"
+        "_git_box-dark-pink": {
+            "iconPath": "./svgs/dark-mono/_git_box-pink.svg"
         },
         "visibility_off-dark-grey": {
             "iconPath": "./svgs/dark-mono/visibility_off-grey.svg"
+        },
+        "tune-dark-grey": {
+            "iconPath": "./svgs/dark-mono/tune-grey.svg"
         }
     }
 }
