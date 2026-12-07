@@ -363,7 +363,7 @@
     },
     {
         "svg": "info",
-        "colour": "orange",
+        "colour": "yellow",
         "purpose": { "fileNames": ["README", "readme.md", "readme.md.rendered"] }
     },
     {

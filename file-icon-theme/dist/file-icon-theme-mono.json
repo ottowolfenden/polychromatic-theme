@@ -21,9 +21,9 @@
         "credits.txt": "attribution-dark-yellow",
         "credits.md": "attribution-dark-yellow",
         "credits.md.rendered": "attribution-dark-yellow",
-        "README": "info-dark-orange",
-        "readme.md": "info-dark-orange",
-        "readme.md.rendered": "info-dark-orange",
+        "README": "info-dark-yellow",
+        "readme.md": "info-dark-yellow",
+        "readme.md.rendered": "info-dark-yellow",
         ".editorconfig": "settings_applications-dark-grey",
         ".firebaserc": "settings_applications-dark-grey",
         ".htaccess": "code_xml-dark-orange",
@@ -398,9 +398,9 @@
             "credits.txt": "attribution-light-yellow",
             "credits.md": "attribution-light-yellow",
             "credits.md.rendered": "attribution-light-yellow",
-            "README": "info-light-orange",
-            "readme.md": "info-light-orange",
-            "readme.md.rendered": "info-light-orange",
+            "README": "info-light-yellow",
+            "readme.md": "info-light-yellow",
+            "readme.md.rendered": "info-light-yellow",
             ".editorconfig": "settings_applications-light-grey",
             ".firebaserc": "settings_applications-light-grey",
             ".htaccess": "code_xml-light-orange",
@@ -887,8 +887,8 @@
         "music_note-light-pink": {
             "iconPath": "./svgs/light-mono/music_note-pink.svg"
         },
-        "info-light-orange": {
-            "iconPath": "./svgs/light-mono/info-orange.svg"
+        "info-light-yellow": {
+            "iconPath": "./svgs/light-mono/info-yellow.svg"
         },
         "_tex-light-green": {
             "iconPath": "./svgs/light-mono/_tex-green.svg"
@@ -1097,8 +1097,8 @@
         "music_note-dark-pink": {
             "iconPath": "./svgs/dark-mono/music_note-pink.svg"
         },
-        "info-dark-orange": {
-            "iconPath": "./svgs/dark-mono/info-orange.svg"
+        "info-dark-yellow": {
+            "iconPath": "./svgs/dark-mono/info-yellow.svg"
         },
         "_tex-dark-green": {
             "iconPath": "./svgs/dark-mono/_tex-green.svg"
