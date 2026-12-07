@@ -54,6 +54,12 @@
                 "label": "Polychromatic Product Icon Theme",
                 "path": "./product-icon-theme/dist/product-icon-theme.json"
             }
+        ],
+        "commands": [
+            {
+                "command": "polychromaticTheme.applySettings",
+                "title": "Polychromatic Theme: Apply Theme Settings"
+            }
         ]
     },
     "devDependencies": {

@@ -32,6 +32,12 @@ Or download the VSIX file from [Releases](https://github.com/ottowolfenden/polyc
 
 <!-- end githubonly -->
 
+## Applying the theme
+
+On first install, the theme should be set automatically, but if this fails, launch the command palette with <kbd>Ctrl</kbd>+<kbd>Shift</kbd><kbd>P</kbd> and search for "Polychromatic Theme: Apply Theme Settings".
+
+Or click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme" to set each theme individually. There is a light and dark colour theme, a colour and monochrome file icon theme and one product icon theme available.
+
 ## Screenshots
 <img src="screenshots/dark.webp" alt="dark theme">
 <img src="screenshots/light.webp" alt="light theme">

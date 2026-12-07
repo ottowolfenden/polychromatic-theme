@@ -9,13 +9,27 @@ const settings = {
     "workbench.shadows": false
 };
 
+const applySettings = async () => {
+    const config = vscode.workspace.getConfiguration();
+    await Promise.all(
+        Object.entries(settings).map(([key, val]) =>
+            config.update(key, val, vscode.ConfigurationTarget.Global)
+        )
+    );
+    vscode.window.showInformationMessage(
+        `Polychromatic theme set as the colour theme, file icon theme and product icon theme. To apply again later, run "Polychromatic Theme: Apply Theme Settings"`
+    );
+};
+
 module.exports = {
-    activate: async () => {
-        const config = vscode.workspace.getConfiguration();
-        await Promise.all(
-            Object.entries(settings).map(([key, val]) =>
-                config.update(key, val, vscode.ConfigurationTarget.Global)
-            )
+    activate: async ctx => {
+        const installedBefore = ctx.globalState.get("installedBefore");
+        if (!installedBefore) {
+            await applySettings();
+            await ctx.globalState.update("installedBefore", true);
+        }
+        ctx.subscriptions.push(
+            vscode.commands.registerCommand("polychromaticTheme.applySettings", applySettings)
         );
     }
 };
