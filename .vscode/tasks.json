@@ -26,7 +26,7 @@
             "label": "Update source fonts and SVGs",
             "type": "process",
             "command": "bash",
-            "args": ["-c", "npm run update"],
+            "args": ["-c", "npm run update -- ${input:fetch}"],
             "problemMatcher": []
         }
     ],
@@ -43,6 +43,21 @@
                 "options": [
                     { "label": "File icon theme", "value": "file" },
                     { "label": "Product icon theme", "value": "product" }
+                ],
+                "default": ""
+            }
+        },
+        {
+            "id": "fetch",
+            "type": "command",
+            "command": "extension.commandvariable.pickStringRemember",
+            "args": {
+                "description": "",
+                "key": "fetch",
+                "multiPick": true,
+                "separator": " ",
+                "options": [
+                    { "label": "Fetch base Material Symbols SVGs", "value": "--fetch-base" }
                 ],
                 "default": ""
             }

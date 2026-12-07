@@ -7,21 +7,27 @@ mkdir -p src/svgs
 tmp=$(mktemp)
 mse="https://github.com/ottowolfenden/material-symbols-extended/raw/refs/heads/main"
 
-(curl -fsSL "$mse/svg-material-symbols-extended.zip" -o "$tmp") &
-(curl -fsSL "$mse/NOTICE" -o "../NOTICE") &
 (
-    npx @material-design-icons/scripts download svg \
-        --symbols \
-        --weight 400 \
-        --size 24 \
-        --to src/svgs
+    curl -fsSL "$mse/svg-material-symbols-extended.zip" -o "$tmp"
+    printf 'fetched material symbols extended svgs\n'    
 ) &
+(
+    curl -fsSL "$mse/NOTICE" -o "../NOTICE"
+    printf 'fetched notice file\n'
+) &
+[[ "$1" == "--fetch-base" ]] &&
+    (
+        npx @material-design-icons/scripts download svg \
+            --symbols \
+            --weight 400 \
+            --size 24 \
+            --to src/svgs
+        rm -rf src/svgs/{rounded,sharp}
+        mv src/svgs/outlined/* src/svgs/
+        rmdir src/svgs/outlined
+    ) &
 
 wait
-
-rm -rf src/svgs/{rounded,sharp}
-mv src/svgs/outlined/* src/svgs/
-rmdir src/svgs/outlined
 
 unzip -qo "$tmp" -d src/tmp
 
