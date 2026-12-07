@@ -4,3 +4,5 @@
 .gitignore
 scripts
 assets/title*.png
+colours.json
+old.json
