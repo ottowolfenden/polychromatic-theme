@@ -2,10 +2,31 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Build",
+            "label": "Build themes",
             "type": "process",
             "command": "bash",
             "args": ["-c", "npm run build ${input:build}"],
+            "problemMatcher": []
+        },
+        {
+            "label": "Package to VSIX",
+            "type": "process",
+            "command": "bash",
+            "args": ["-c", "npm run package"],
+            "problemMatcher": []
+        },
+        {
+            "label": "Publish release",
+            "type": "process",
+            "command": "bash",
+            "args": ["-c", "npm run release"],
+            "problemMatcher": []
+        },
+        {
+            "label": "Update source fonts and SVGs",
+            "type": "process",
+            "command": "bash",
+            "args": ["-c", "npm run update"],
             "problemMatcher": []
         }
     ],
