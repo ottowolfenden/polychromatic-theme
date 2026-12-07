@@ -24,8 +24,10 @@
         "README": "info-dark-yellow",
         "readme.md": "info-dark-yellow",
         "readme.md.rendered": "info-dark-yellow",
+        "qmldir": "_code_qml-dark-green",
         ".editorconfig": "settings_applications-dark-grey",
         ".firebaserc": "settings_applications-dark-grey",
+        ".shellcheckrc": "settings_applications-dark-grey",
         ".htaccess": "code_xml-dark-orange",
         "androidmanifest.xml": "android-dark-green",
         ".mailmap": "mail-dark-darkblue",
@@ -51,12 +53,12 @@
         ".buildignore": "visibility_off-dark-grey",
         "test.vscodeignore": "visibility_off-dark-grey",
         "test.dockerignore": "visibility_off-dark-grey",
-        ".env": "tune-dark-grey",
-        ".env.development": "tune-dark-grey",
-        ".env.testing": "tune-dark-grey",
-        ".env.staging": "tune-dark-grey",
-        ".env.production": "tune-dark-grey",
-        ".env.local": "tune-dark-grey"
+        ".env": "page_info-dark-grey",
+        ".env.development": "page_info-dark-grey",
+        ".env.testing": "page_info-dark-grey",
+        ".env.staging": "page_info-dark-grey",
+        ".env.production": "page_info-dark-grey",
+        ".env.local": "page_info-dark-grey"
     },
     "fileExtensions": {
         "json": "data_object-dark-lightblue",
@@ -198,8 +200,8 @@
         "docx": "description-dark-darkblue",
         "rtf": "description-dark-darkblue",
         "go": "_code_go-dark-darkblue",
-        "svg": "_vector_box-dark-green",
-        "eps": "_vector_box-dark-green",
+        "svg": "_vector_box-dark-pink",
+        "eps": "_vector_box-dark-pink",
         "cs": "_code_csharp-fill-dark-purple",
         "csx": "_code_csharp-fill-dark-purple",
         "hs": "_code_hs-dark-purple",
@@ -255,10 +257,13 @@
         "rb": "diamond-dark-red",
         "conf": "settings_applications-dark-grey",
         "config": "settings_applications-dark-grey",
+        "cfg": "settings_applications-dark-grey",
         "prefs": "settings_applications-dark-grey",
         "properties": "settings_applications-dark-grey",
         "props": "settings_applications-dark-grey",
         "settings": "settings_applications-dark-grey",
+        "ini": "settings_applications-dark-grey",
+        "list": "settings_applications-dark-grey",
         "appx": "deployed_code-dark-grey",
         "app": "deployed_code-dark-grey",
         "dmg": "deployed_code-dark-grey",
@@ -286,12 +291,12 @@
         "xsd": "code_xml-dark-orange",
         "xsl": "code_xml-dark-orange",
         "xslt": "code_xml-dark-orange",
-        "ani": "arrow_selector_tool-dark-green",
-        "cur": "arrow_selector_tool-dark-green",
-        "smes": "arrow_selector_tool-dark-green",
-        "cursor": "arrow_selector_tool-dark-green",
-        "gif": "gif_box-dark-green",
-        "gifv": "gif_box-dark-green",
+        "ani": "arrow_selector_tool-dark-pink",
+        "cur": "arrow_selector_tool-dark-pink",
+        "smes": "arrow_selector_tool-dark-pink",
+        "cursor": "arrow_selector_tool-dark-pink",
+        "gif": "gif_box-dark-pink",
+        "gifv": "gif_box-dark-pink",
         "apk": "apk_document-dark-green",
         "aab": "apk_document-dark-green",
         "todo": "check_circle-dark-orange",
@@ -341,7 +346,9 @@
         "vcd": "album-dark-grey",
         "zso": "album-dark-grey",
         "patch": "_git_box-dark-pink",
-        "rs": "_code_rust-dark-orange"
+        "rs": "_code_rust-dark-orange",
+        "jl": "workspaces-fill-dark-pink",
+        "desktop": "desktop_windows-dark-grey"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -364,7 +371,7 @@
         "java": "_code_java-fill-dark-orange",
         "plaintext": "article-dark-grey",
         "lua": "_code_lua-dark-darkblue",
-        "qml": "_code_qml-fill-dark-green",
+        "qml": "_code_qml-dark-green",
         "ruby": "diamond-dark-red",
         "xml": "code_xml-dark-orange",
         "xsl": "code_xml-dark-orange",
@@ -373,8 +380,9 @@
         "git-rebase": "_git_box-dark-pink",
         "git": "_git_box-dark-pink",
         "ignore": "visibility_off-dark-grey",
-        "dotenv": "tune-dark-grey",
-        "rust": "_code_rust-dark-orange"
+        "dotenv": "page_info-dark-grey",
+        "rust": "_code_rust-dark-orange",
+        "julia": "workspaces-fill-dark-pink"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -401,8 +409,10 @@
             "README": "info-light-yellow",
             "readme.md": "info-light-yellow",
             "readme.md.rendered": "info-light-yellow",
+            "qmldir": "_code_qml-light-green",
             ".editorconfig": "settings_applications-light-grey",
             ".firebaserc": "settings_applications-light-grey",
+            ".shellcheckrc": "settings_applications-light-grey",
             ".htaccess": "code_xml-light-orange",
             "androidmanifest.xml": "android-light-green",
             ".mailmap": "mail-light-darkblue",
@@ -428,12 +438,12 @@
             ".buildignore": "visibility_off-light-grey",
             "test.vscodeignore": "visibility_off-light-grey",
             "test.dockerignore": "visibility_off-light-grey",
-            ".env": "tune-light-grey",
-            ".env.development": "tune-light-grey",
-            ".env.testing": "tune-light-grey",
-            ".env.staging": "tune-light-grey",
-            ".env.production": "tune-light-grey",
-            ".env.local": "tune-light-grey"
+            ".env": "page_info-light-grey",
+            ".env.development": "page_info-light-grey",
+            ".env.testing": "page_info-light-grey",
+            ".env.staging": "page_info-light-grey",
+            ".env.production": "page_info-light-grey",
+            ".env.local": "page_info-light-grey"
         },
         "fileExtensions": {
             "json": "data_object-light-lightblue",
@@ -575,8 +585,8 @@
             "docx": "description-light-darkblue",
             "rtf": "description-light-darkblue",
             "go": "_code_go-light-darkblue",
-            "svg": "_vector_box-light-green",
-            "eps": "_vector_box-light-green",
+            "svg": "_vector_box-light-pink",
+            "eps": "_vector_box-light-pink",
             "cs": "_code_csharp-fill-light-purple",
             "csx": "_code_csharp-fill-light-purple",
             "hs": "_code_hs-light-purple",
@@ -632,10 +642,13 @@
             "rb": "diamond-light-red",
             "conf": "settings_applications-light-grey",
             "config": "settings_applications-light-grey",
+            "cfg": "settings_applications-light-grey",
             "prefs": "settings_applications-light-grey",
             "properties": "settings_applications-light-grey",
             "props": "settings_applications-light-grey",
             "settings": "settings_applications-light-grey",
+            "ini": "settings_applications-light-grey",
+            "list": "settings_applications-light-grey",
             "appx": "deployed_code-light-grey",
             "app": "deployed_code-light-grey",
             "dmg": "deployed_code-light-grey",
@@ -663,12 +676,12 @@
             "xsd": "code_xml-light-orange",
             "xsl": "code_xml-light-orange",
             "xslt": "code_xml-light-orange",
-            "ani": "arrow_selector_tool-light-green",
-            "cur": "arrow_selector_tool-light-green",
-            "smes": "arrow_selector_tool-light-green",
-            "cursor": "arrow_selector_tool-light-green",
-            "gif": "gif_box-light-green",
-            "gifv": "gif_box-light-green",
+            "ani": "arrow_selector_tool-light-pink",
+            "cur": "arrow_selector_tool-light-pink",
+            "smes": "arrow_selector_tool-light-pink",
+            "cursor": "arrow_selector_tool-light-pink",
+            "gif": "gif_box-light-pink",
+            "gifv": "gif_box-light-pink",
             "apk": "apk_document-light-green",
             "aab": "apk_document-light-green",
             "todo": "check_circle-light-orange",
@@ -718,7 +731,9 @@
             "vcd": "album-light-grey",
             "zso": "album-light-grey",
             "patch": "_git_box-light-pink",
-            "rs": "_code_rust-light-orange"
+            "rs": "_code_rust-light-orange",
+            "jl": "workspaces-fill-light-pink",
+            "desktop": "desktop_windows-light-grey"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -741,7 +756,7 @@
             "java": "_code_java-fill-light-orange",
             "plaintext": "article-light-grey",
             "lua": "_code_lua-light-darkblue",
-            "qml": "_code_qml-fill-light-green",
+            "qml": "_code_qml-light-green",
             "ruby": "diamond-light-red",
             "xml": "code_xml-light-orange",
             "xsl": "code_xml-light-orange",
@@ -750,8 +765,9 @@
             "git-rebase": "_git_box-light-pink",
             "git": "_git_box-light-pink",
             "ignore": "visibility_off-light-grey",
-            "dotenv": "tune-light-grey",
-            "rust": "_code_rust-light-orange"
+            "dotenv": "page_info-light-grey",
+            "rust": "_code_rust-light-orange",
+            "julia": "workspaces-fill-light-pink"
         }
     },
     "iconDefinitions": {
@@ -845,8 +861,8 @@
         "_code_go-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_go-darkblue.svg"
         },
-        "_vector_box-light-green": {
-            "iconPath": "./svgs/light-mono/_vector_box-green.svg"
+        "_vector_box-light-pink": {
+            "iconPath": "./svgs/light-mono/_vector_box-pink.svg"
         },
         "_code_csharp-fill-light-purple": {
             "iconPath": "./svgs/light-mono/_code_csharp-fill-purple.svg"
@@ -899,6 +915,9 @@
         "_code_qml-fill-light-green": {
             "iconPath": "./svgs/light-mono/_code_qml-fill-green.svg"
         },
+        "_code_qml-light-green": {
+            "iconPath": "./svgs/light-mono/_code_qml-green.svg"
+        },
         "_book_code-light-orange": {
             "iconPath": "./svgs/light-mono/_book_code-orange.svg"
         },
@@ -920,11 +939,11 @@
         "_file_diff-light-pink": {
             "iconPath": "./svgs/light-mono/_file_diff-pink.svg"
         },
-        "arrow_selector_tool-light-green": {
-            "iconPath": "./svgs/light-mono/arrow_selector_tool-green.svg"
+        "arrow_selector_tool-light-pink": {
+            "iconPath": "./svgs/light-mono/arrow_selector_tool-pink.svg"
         },
-        "gif_box-light-green": {
-            "iconPath": "./svgs/light-mono/gif_box-green.svg"
+        "gif_box-light-pink": {
+            "iconPath": "./svgs/light-mono/gif_box-pink.svg"
         },
         "apk_document-light-green": {
             "iconPath": "./svgs/light-mono/apk_document-green.svg"
@@ -959,11 +978,17 @@
         "visibility_off-light-grey": {
             "iconPath": "./svgs/light-mono/visibility_off-grey.svg"
         },
-        "tune-light-grey": {
-            "iconPath": "./svgs/light-mono/tune-grey.svg"
+        "page_info-light-grey": {
+            "iconPath": "./svgs/light-mono/page_info-grey.svg"
         },
         "_code_rust-light-orange": {
             "iconPath": "./svgs/light-mono/_code_rust-orange.svg"
+        },
+        "workspaces-fill-light-pink": {
+            "iconPath": "./svgs/light-mono/workspaces-fill-pink.svg"
+        },
+        "desktop_windows-light-grey": {
+            "iconPath": "./svgs/light-mono/desktop_windows-grey.svg"
         },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
@@ -1055,8 +1080,8 @@
         "_code_go-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_go-darkblue.svg"
         },
-        "_vector_box-dark-green": {
-            "iconPath": "./svgs/dark-mono/_vector_box-green.svg"
+        "_vector_box-dark-pink": {
+            "iconPath": "./svgs/dark-mono/_vector_box-pink.svg"
         },
         "_code_csharp-fill-dark-purple": {
             "iconPath": "./svgs/dark-mono/_code_csharp-fill-purple.svg"
@@ -1109,6 +1134,9 @@
         "_code_qml-fill-dark-green": {
             "iconPath": "./svgs/dark-mono/_code_qml-fill-green.svg"
         },
+        "_code_qml-dark-green": {
+            "iconPath": "./svgs/dark-mono/_code_qml-green.svg"
+        },
         "_book_code-dark-orange": {
             "iconPath": "./svgs/dark-mono/_book_code-orange.svg"
         },
@@ -1130,11 +1158,11 @@
         "_file_diff-dark-pink": {
             "iconPath": "./svgs/dark-mono/_file_diff-pink.svg"
         },
-        "arrow_selector_tool-dark-green": {
-            "iconPath": "./svgs/dark-mono/arrow_selector_tool-green.svg"
+        "arrow_selector_tool-dark-pink": {
+            "iconPath": "./svgs/dark-mono/arrow_selector_tool-pink.svg"
         },
-        "gif_box-dark-green": {
-            "iconPath": "./svgs/dark-mono/gif_box-green.svg"
+        "gif_box-dark-pink": {
+            "iconPath": "./svgs/dark-mono/gif_box-pink.svg"
         },
         "apk_document-dark-green": {
             "iconPath": "./svgs/dark-mono/apk_document-green.svg"
@@ -1169,11 +1197,17 @@
         "visibility_off-dark-grey": {
             "iconPath": "./svgs/dark-mono/visibility_off-grey.svg"
         },
-        "tune-dark-grey": {
-            "iconPath": "./svgs/dark-mono/tune-grey.svg"
+        "page_info-dark-grey": {
+            "iconPath": "./svgs/dark-mono/page_info-grey.svg"
         },
         "_code_rust-dark-orange": {
             "iconPath": "./svgs/dark-mono/_code_rust-orange.svg"
+        },
+        "workspaces-fill-dark-pink": {
+            "iconPath": "./svgs/dark-mono/workspaces-fill-pink.svg"
+        },
+        "desktop_windows-dark-grey": {
+            "iconPath": "./svgs/dark-mono/desktop_windows-grey.svg"
         }
     }
 }

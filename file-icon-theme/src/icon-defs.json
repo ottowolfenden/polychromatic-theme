@@ -250,7 +250,7 @@
     },
     {
         "svg": "_vector_box",
-        "colour": "green",
+        "colour": "pink",
         "purpose": { "fileExtensions": ["svg", "eps"] }
     },
     {
@@ -382,6 +382,11 @@
         "purpose": { "fileExtensions": ["qml"], "languageIds": ["qml"] }
     },
     {
+        "svg": "_code_qml",
+        "colour": "green",
+        "purpose": { "fileNames": ["qmldir"], "languageIds": ["qml"] }
+    },
+    {
         "svg": "_book_code",
         "colour": "orange",
         "purpose": { "fileExtensions": ["ipynb", "qmd", "rmd", "nb", "mlx", "livemd", "knb"] }
@@ -395,8 +400,18 @@
         "svg": "settings_applications",
         "colour": "grey",
         "purpose": {
-            "fileExtensions": ["conf", "config", "prefs", "properties", "props", "settings"],
-            "fileNames": [".editorconfig", ".firebaserc"]
+            "fileExtensions": [
+                "conf",
+                "config",
+                "cfg",
+                "prefs",
+                "properties",
+                "props",
+                "settings",
+                "ini",
+                "list"
+            ],
+            "fileNames": [".editorconfig", ".firebaserc", ".shellcheckrc"]
         }
     },
     {
@@ -456,12 +471,12 @@
     },
     {
         "svg": "arrow_selector_tool",
-        "colour": "green",
+        "colour": "pink",
         "purpose": { "fileExtensions": ["ani", "cur", "smes", "cursor"] }
     },
     {
         "svg": "gif_box",
-        "colour": "green",
+        "colour": "pink",
         "purpose": { "fileExtensions": ["gif", "gifv"] }
     },
     {
@@ -587,7 +602,7 @@
         }
     },
     {
-        "svg": "tune",
+        "svg": "page_info",
         "colour": "grey",
         "purpose": {
             "languageIds": ["dotenv"],
@@ -605,5 +620,15 @@
         "svg": "_code_rust",
         "colour": "orange",
         "purpose": { "languageIds": ["rust"], "fileExtensions": ["rs"] }
+    },
+    {
+        "svg": "workspaces-fill",
+        "colour": "pink",
+        "purpose": { "languageIds": ["julia"], "fileExtensions": ["jl"] }
+    },
+    {
+        "svg": "desktop_windows",
+        "colour": "grey",
+        "purpose": { "fileExtensions": ["desktop"] }
     }
 ]
