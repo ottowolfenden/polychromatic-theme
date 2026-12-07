@@ -20,5 +20,6 @@ sed -i '/<!-- end githubonly -->/i -->' "$readme"
 npx @vscode/vsce package
 npx @vscode/vsce package --target web
 
-[[ $(ls -1 polychromatic-theme-*.vsix | wc -l) != 2 ]]
-    rm -f "${oldvsixs[@]}"
+[[ $(ls -1 polychromatic-theme-*.vsix | wc -l) != 2 ]] &&
+    rm -f "${oldvsixs[@]}" ||
+    true
