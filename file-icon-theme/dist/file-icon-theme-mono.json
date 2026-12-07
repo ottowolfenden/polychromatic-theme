@@ -1,1142 +1,1154 @@
 {
     "hidesExplorerArrows": true,
-    "file": "draft-dark",
-    "folder": "folder-dark",
-    "folderExpanded": "folder_open-dark",
+    "file": "draft-dark-fg2",
+    "folder": "folder-dark-fg2",
+    "folderExpanded": "folder_open-dark-lightblue",
     "fileNames": {
-        ".prettierrc": "data_object-dark",
-        ".jscsrc": "data_object-dark",
-        ".jshintrc": "data_object-dark",
-        "composer.lock": "data_object-dark",
-        ".jsbeautifyrc": "data_object-dark",
-        "license": "copyright-dark",
-        "license.md": "copyright-dark",
-        "license.md.rendered": "copyright-dark",
-        "license.txt": "copyright-dark",
-        "copying": "copyright-dark",
-        "copying.md": "copyright-dark",
-        "copying.md.rendered": "copyright-dark",
-        "copying.txt": "copyright-dark",
-        "CREDITS": "attribution-dark",
-        "credits.txt": "attribution-dark",
-        "credits.md": "attribution-dark",
-        "credits.md.rendered": "attribution-dark",
-        "README": "info-dark",
-        "readme.md": "info-dark",
-        "readme.md.rendered": "info-dark",
-        ".editorconfig": "settings_applications-dark",
-        ".firebaserc": "settings_applications-dark",
-        ".htaccess": "code_xml-dark",
-        "androidmanifest.xml": "android-dark",
-        ".mailmap": "mail-dark",
-        ".browserslistrc": "language-dark",
-        ".gitconfig": "_git_branch-dark",
-        ".gitattributes": "_git_branch-dark",
-        ".gitmodules": "_git_branch-dark",
-        ".gitkeep": "_git_branch-dark",
-        "git-history": "_git_branch-dark",
-        ".stylelintignore-sync": "visibility_off-dark",
-        ".stylelintignore": "visibility_off-dark",
-        ".prettierignore-sync": "visibility_off-dark",
-        ".prettierignore": "visibility_off-dark",
-        ".npmignore-sync": "visibility_off-dark",
-        ".npmignore": "visibility_off-dark",
-        ".jshintignore-sync": "visibility_off-dark",
-        ".jshintignore": "visibility_off-dark",
-        ".gitignore-sync": "visibility_off-dark",
-        ".gitignore": "visibility_off-dark",
-        ".eslintignore-sync": "visibility_off-dark",
-        ".eslintignore": "visibility_off-dark",
-        ".buildignore-sync": "visibility_off-dark",
-        ".buildignore": "visibility_off-dark",
-        "test.vscodeignore": "visibility_off-dark",
-        "test.dockerignore": "visibility_off-dark"
+        ".prettierrc": "data_object-dark-darkblue",
+        ".jscsrc": "data_object-dark-darkblue",
+        ".jshintrc": "data_object-dark-darkblue",
+        "composer.lock": "data_object-dark-darkblue",
+        ".jsbeautifyrc": "data_object-dark-darkblue",
+        "license": "copyright-dark-yellow",
+        "license.md": "copyright-dark-yellow",
+        "license.md.rendered": "copyright-dark-yellow",
+        "license.txt": "copyright-dark-yellow",
+        "copying": "copyright-dark-yellow",
+        "copying.md": "copyright-dark-yellow",
+        "copying.md.rendered": "copyright-dark-yellow",
+        "copying.txt": "copyright-dark-yellow",
+        "CREDITS": "attribution-dark-yellow",
+        "credits.txt": "attribution-dark-yellow",
+        "credits.md": "attribution-dark-yellow",
+        "credits.md.rendered": "attribution-dark-yellow",
+        "README": "info-dark-orange",
+        "readme.md": "info-dark-orange",
+        "readme.md.rendered": "info-dark-orange",
+        ".editorconfig": "settings_applications-dark-grey",
+        ".firebaserc": "settings_applications-dark-grey",
+        ".htaccess": "code_xml-dark-orange",
+        "androidmanifest.xml": "android-dark-green",
+        ".mailmap": "mail-dark-darkblue",
+        ".browserslistrc": "language-dark-orange",
+        ".gitconfig": "_git_branch-dark-pink",
+        ".gitattributes": "_git_branch-dark-pink",
+        ".gitmodules": "_git_branch-dark-pink",
+        ".gitkeep": "_git_branch-dark-pink",
+        "git-history": "_git_branch-dark-pink",
+        ".stylelintignore-sync": "visibility_off-dark-grey",
+        ".stylelintignore": "visibility_off-dark-grey",
+        ".prettierignore-sync": "visibility_off-dark-grey",
+        ".prettierignore": "visibility_off-dark-grey",
+        ".npmignore-sync": "visibility_off-dark-grey",
+        ".npmignore": "visibility_off-dark-grey",
+        ".jshintignore-sync": "visibility_off-dark-grey",
+        ".jshintignore": "visibility_off-dark-grey",
+        ".gitignore-sync": "visibility_off-dark-grey",
+        ".gitignore": "visibility_off-dark-grey",
+        ".eslintignore-sync": "visibility_off-dark-grey",
+        ".eslintignore": "visibility_off-dark-grey",
+        ".buildignore-sync": "visibility_off-dark-grey",
+        ".buildignore": "visibility_off-dark-grey",
+        "test.vscodeignore": "visibility_off-dark-grey",
+        "test.dockerignore": "visibility_off-dark-grey"
     },
     "fileExtensions": {
-        "json": "data_object-dark",
-        "jsonc": "data_object-dark",
-        "json5": "data_object-dark",
-        "json1": "data_object-dark",
-        "ndjson": "data_object-dark",
-        "ascx": "_code_html-dark",
-        "asp": "_code_html-dark",
-        "aspx": "_code_html-dark",
-        "ejs": "_code_html-dark",
-        "html": "_code_html-dark",
-        "lit": "_code_html-dark",
-        "htm": "_code_html-dark",
-        "markdown.rendered": "markdown-dark",
-        "markdown": "markdown-dark",
-        "md.rendered": "markdown-dark",
-        "md": "markdown-dark",
-        "rst": "markdown-dark",
-        "awk": "_file_shellscript-dark",
-        "bash": "_file_shellscript-dark",
-        "bat": "_file_shellscript-dark",
-        "cmd": "_file_shellscript-dark",
-        "csh": "_file_shellscript-dark",
-        "fish": "_file_shellscript-dark",
-        "ksh": "_file_shellscript-dark",
-        "ps1": "_file_shellscript-dark",
-        "sh": "_file_shellscript-dark",
-        "tcsh": "_file_shellscript-dark",
-        "zsh": "_file_shellscript-dark",
-        "ami": "image-dark",
-        "apx": "image-dark",
-        "bmp": "image-dark",
-        "bpg": "image-dark",
-        "brk": "image-dark",
-        "dds": "image-dark",
-        "dng": "image-dark",
-        "exr": "image-dark",
-        "fpx": "image-dark",
-        "gbr": "image-dark",
-        "ico": "image-dark",
-        "img": "image-dark",
-        "jb2": "image-dark",
-        "jbig2": "image-dark",
-        "jng": "image-dark",
-        "jpeg": "image-dark",
-        "jpg": "image-dark",
-        "jxr": "image-dark",
-        "pbm": "image-dark",
-        "pgf": "image-dark",
-        "pic": "image-dark",
-        "png": "image-dark",
-        "raw": "image-dark",
-        "tif": "image-dark",
-        "tiff": "image-dark",
-        "webp": "image-dark",
-        "c": "_code_c-dark",
-        "h": "_code_c-dark",
-        "cpp": "_c_plus_plus-dark",
-        "c++": "_c_plus_plus-dark",
-        "cc": "_c_plus_plus-dark",
-        "cxx": "_c_plus_plus-dark",
-        "mm": "_c_plus_plus-dark",
-        "hh": "_c_plus_plus-dark",
-        "hpp": "_c_plus_plus-dark",
-        "h++": "_c_plus_plus-dark",
-        "hxx": "_c_plus_plus-dark",
-        "yaml": "_yaml-dark",
-        "yml": "_yaml-dark",
-        "css": "_code_css-fill-dark",
-        "esx": "_code_js-fill-dark",
-        "js": "_code_js-fill-dark",
-        "cjs": "_code_js-fill-dark",
-        "mjs": "_code_js-fill-dark",
-        "js.map": "_code_js_map-fill-dark",
-        "mjs.map": "_code_js_map-fill-dark",
-        "ts": "_code_ts-fill-dark",
-        "d.ts": "_code_ts-dark",
-        "spec.ts": "_code_ts-dark",
-        "numbers": "_spreadsheet-dark",
-        "gnumeric": "_spreadsheet-dark",
-        "xls": "_spreadsheet-dark",
-        "xlsm": "_spreadsheet-dark",
-        "xlsx": "_spreadsheet-dark",
-        "csv": "csv-dark",
-        "tsv": "tsv-dark",
-        "sql": "database-dark",
-        "sqlite": "database-dark",
-        "accdb": "database-dark",
-        "db": "database-dark",
-        "mdb": "database-dark",
-        "pdb": "database-dark",
-        "vb": "_code_vb-dark",
-        "toml": "_toml-dark",
-        "php": "_code_php-fill-dark",
-        "pdf": "description-dark",
-        "note": "sticky_note_2-dark",
-        "avi": "movie-dark",
-        "flv": "movie-dark",
-        "m2v": "movie-dark",
-        "m4v": "movie-dark",
-        "mkv": "movie-dark",
-        "mov": "movie-dark",
-        "mp2": "movie-dark",
-        "mp4": "movie-dark",
-        "mpe": "movie-dark",
-        "mpeg": "movie-dark",
-        "mpg": "movie-dark",
-        "mpv": "movie-dark",
-        "ogg": "movie-dark",
-        "ogv": "movie-dark",
-        "qt": "movie-dark",
-        "rm": "movie-dark",
-        "rmvb": "movie-dark",
-        "vob": "movie-dark",
-        "webm": "movie-dark",
-        "wmv": "movie-dark",
-        "yuv": "movie-dark",
-        "bmap": "slab_serif-dark",
-        "eot": "slab_serif-dark",
-        "fnt": "slab_serif-dark",
-        "font": "slab_serif-dark",
-        "fonts": "slab_serif-dark",
-        "mrf": "slab_serif-dark",
-        "ntf": "slab_serif-dark",
-        "odttf": "slab_serif-dark",
-        "otf": "slab_serif-dark",
-        "sui": "slab_serif-dark",
-        "suit": "slab_serif-dark",
-        "ttc": "slab_serif-dark",
-        "ttf": "slab_serif-dark",
-        "woff": "slab_serif-dark",
-        "woff2": "slab_serif-dark",
-        "asc": "key-dark",
-        "key": "key-dark",
-        "pem": "key-dark",
-        "pub": "key-dark",
-        "doc": "description-dark",
-        "docx": "description-dark",
-        "rtf": "description-dark",
-        "go": "_code_go-dark",
-        "svg": "_vector_box-dark",
-        "eps": "_vector_box-dark",
-        "cs": "_code_csharp-fill-dark",
-        "csx": "_code_csharp-fill-dark",
-        "hs": "_code_hs-dark",
-        "java": "_code_java-fill-dark",
-        "jsp": "_code_java-fill-dark",
-        "jar": "_code_java_box-dark",
-        "7z": "folder_zip-dark",
-        "vsix": "folder_zip-dark",
-        "7zip": "folder_zip-dark",
-        "bzip2": "folder_zip-dark",
-        "gz": "folder_zip-dark",
-        "gzip": "folder_zip-dark",
-        "pzip": "folder_zip-dark",
-        "rar": "folder_zip-dark",
-        "tar": "folder_zip-dark",
-        "tgz": "folder_zip-dark",
-        "wim": "folder_zip-dark",
-        "xz": "folder_zip-dark",
-        "zip": "folder_zip-dark",
-        "xaml": "_code_xaml-fill-dark",
-        "txt": "article-dark",
-        "url": "link-dark",
-        "pot": "_presentation-dark",
-        "potm": "_presentation-dark",
-        "potx": "_presentation-dark",
-        "ppa": "_presentation-dark",
-        "ppam": "_presentation-dark",
-        "pps": "_presentation-dark",
-        "ppsm": "_presentation-dark",
-        "ppsx": "_presentation-dark",
-        "ppt": "_presentation-dark",
-        "pptm": "_presentation-dark",
-        "pptx": "_presentation-dark",
-        "lua": "_code_lua-dark",
-        "aiff": "music_note-dark",
-        "flac": "music_note-dark",
-        "m4a": "music_note-dark",
-        "mp3": "music_note-dark",
-        "wma": "music_note-dark",
-        "sty": "_tex-dark",
-        "tex": "_tex-dark",
-        "kt": "_code_kotlin-fill-dark",
-        "qml": "_code_qml-fill-dark",
-        "ipynb": "_book_code-dark",
-        "qmd": "_book_code-dark",
-        "rmd": "_book_code-dark",
-        "nb": "_book_code-dark",
-        "mlx": "_book_code-dark",
-        "livemd": "_book_code-dark",
-        "knb": "_book_code-dark",
-        "erb": "diamond-dark",
-        "lock": "diamond-dark",
-        "rb": "diamond-dark",
-        "conf": "settings_applications-dark",
-        "config": "settings_applications-dark",
-        "prefs": "settings_applications-dark",
-        "properties": "settings_applications-dark",
-        "props": "settings_applications-dark",
-        "settings": "settings_applications-dark",
-        "appx": "deployed_code-dark",
-        "app": "deployed_code-dark",
-        "dmg": "deployed_code-dark",
-        "deb": "deployed_code-dark",
-        "hpkg": "deployed_code-dark",
-        "ipg": "deployed_code-dark",
-        "msi": "deployed_code-dark",
-        "rpm": "deployed_code-dark",
-        "sis": "deployed_code-dark",
-        "sisx": "deployed_code-dark",
-        "xap": "deployed_code-dark",
-        "appimage": "deployed_code-dark",
-        "dll": "deployed_code-dark",
-        "exe": "deployed_code-dark",
-        "dtd": "code_xml-dark",
-        "iml": "code_xml-dark",
-        "manifest": "code_xml-dark",
-        "mxml": "code_xml-dark",
-        "plist": "code_xml-dark",
-        "project": "code_xml-dark",
-        "resx": "code_xml-dark",
-        "tmLanguage": "code_xml-dark",
-        "xml": "code_xml-dark",
-        "xquery": "code_xml-dark",
-        "xsd": "code_xml-dark",
-        "xsl": "code_xml-dark",
-        "xslt": "code_xml-dark",
-        "ani": "arrow_selector_tool-dark",
-        "cur": "arrow_selector_tool-dark",
-        "smes": "arrow_selector_tool-dark",
-        "cursor": "arrow_selector_tool-dark",
-        "gif": "gif_box-dark",
-        "gifv": "gif_box-dark",
-        "apk": "apk_document-dark",
-        "aab": "apk_document-dark",
-        "todo": "check_circle-dark",
-        "do": "check_circle-dark",
-        "ass": "subtitles-dark",
-        "ssa": "subtitles-dark",
-        "smi": "subtitles-dark",
-        "srt": "subtitles-dark",
-        "mhtml": "web-dark",
-        "maff": "web-dark",
-        "webarchive": "web-dark",
-        "eml": "mail-dark",
-        "msg": "mail-dark",
-        "mbox": "mail-dark",
-        "ics": "mail-dark",
-        "!ut": "downloading-dark",
-        "crdownload": "downloading-dark",
-        "opdownload": "downloading-dark",
-        "part": "downloading-dark",
-        "partial": "downloading-dark",
-        "stl": "_file_3d-dark",
-        "fbx": "_file_3d-dark",
-        "glb": "_file_3d-dark",
-        "gltf": "_file_3d-dark",
-        "blend": "_file_3d-dark",
-        "3mf": "_file_3d-dark",
-        "step": "_file_3d-dark",
-        "stp": "_file_3d-dark",
-        "iges": "_file_3d-dark",
-        "igs": "_file_3d-dark",
-        "usda": "_file_3d-dark",
-        "usdc": "_file_3d-dark",
-        "iso": "album-dark",
-        "rom": "album-dark",
-        "bin": "album-dark",
-        "vhd": "album-dark",
-        "vhdx": "album-dark",
-        "qcow2": "album-dark",
-        "vmdk": "album-dark",
-        "nrg": "album-dark",
-        "mdf": "album-dark",
-        "mds": "album-dark",
-        "cue": "album-dark",
-        "chd": "album-dark",
-        "esd": "album-dark",
-        "udf": "album-dark",
-        "vcd": "album-dark",
-        "zso": "album-dark",
-        "patch": "_git_branch-dark"
+        "json": "data_object-dark-darkblue",
+        "jsonc": "data_object-dark-darkblue",
+        "json5": "data_object-dark-darkblue",
+        "json1": "data_object-dark-darkblue",
+        "ndjson": "data_object-dark-darkblue",
+        "ascx": "_code_html-dark-orange",
+        "asp": "_code_html-dark-orange",
+        "aspx": "_code_html-dark-orange",
+        "ejs": "_code_html-dark-orange",
+        "html": "_code_html-dark-orange",
+        "lit": "_code_html-dark-orange",
+        "htm": "_code_html-dark-orange",
+        "markdown.rendered": "markdown-dark-orange",
+        "markdown": "markdown-dark-orange",
+        "md.rendered": "markdown-dark-orange",
+        "md": "markdown-dark-orange",
+        "rst": "markdown-dark-orange",
+        "awk": "_file_shellscript-dark-darkblue",
+        "bash": "_file_shellscript-dark-darkblue",
+        "bat": "_file_shellscript-dark-darkblue",
+        "cmd": "_file_shellscript-dark-darkblue",
+        "csh": "_file_shellscript-dark-darkblue",
+        "fish": "_file_shellscript-dark-darkblue",
+        "ksh": "_file_shellscript-dark-darkblue",
+        "ps1": "_file_shellscript-dark-darkblue",
+        "sh": "_file_shellscript-dark-darkblue",
+        "tcsh": "_file_shellscript-dark-darkblue",
+        "zsh": "_file_shellscript-dark-darkblue",
+        "ami": "image-dark-green",
+        "apx": "image-dark-green",
+        "bmp": "image-dark-green",
+        "bpg": "image-dark-green",
+        "brk": "image-dark-green",
+        "dds": "image-dark-green",
+        "dng": "image-dark-green",
+        "exr": "image-dark-green",
+        "fpx": "image-dark-green",
+        "gbr": "image-dark-green",
+        "ico": "image-dark-green",
+        "img": "image-dark-green",
+        "jb2": "image-dark-green",
+        "jbig2": "image-dark-green",
+        "jng": "image-dark-green",
+        "jpeg": "image-dark-green",
+        "jpg": "image-dark-green",
+        "jxr": "image-dark-green",
+        "pbm": "image-dark-green",
+        "pgf": "image-dark-green",
+        "pic": "image-dark-green",
+        "png": "image-dark-green",
+        "raw": "image-dark-green",
+        "tif": "image-dark-green",
+        "tiff": "image-dark-green",
+        "webp": "image-dark-green",
+        "c": "_code_c-dark-darkblue",
+        "h": "_code_c-dark-darkblue",
+        "cpp": "_c_plus_plus-dark-darkblue",
+        "c++": "_c_plus_plus-dark-darkblue",
+        "cc": "_c_plus_plus-dark-darkblue",
+        "cxx": "_c_plus_plus-dark-darkblue",
+        "mm": "_c_plus_plus-dark-darkblue",
+        "hh": "_c_plus_plus-dark-purple",
+        "hpp": "_c_plus_plus-dark-purple",
+        "h++": "_c_plus_plus-dark-purple",
+        "hxx": "_c_plus_plus-dark-purple",
+        "yaml": "_yaml-dark-yellow",
+        "yml": "_yaml-dark-yellow",
+        "css": "_code_css-fill-dark-purple",
+        "esx": "_code_js-fill-dark-yellow",
+        "js": "_code_js-fill-dark-yellow",
+        "cjs": "_code_js-fill-dark-yellow",
+        "mjs": "_code_js-fill-dark-yellow",
+        "js.map": "_code_js_map-fill-dark-yellow",
+        "mjs.map": "_code_js_map-fill-dark-yellow",
+        "ts": "_code_ts-fill-dark-darkblue",
+        "d.ts": "_code_ts-dark-darkblue",
+        "spec.ts": "_code_ts-dark-darkblue",
+        "numbers": "_spreadsheet-dark-green",
+        "gnumeric": "_spreadsheet-dark-green",
+        "xls": "_spreadsheet-dark-green",
+        "xlsm": "_spreadsheet-dark-green",
+        "xlsx": "_spreadsheet-dark-green",
+        "csv": "csv-dark-green",
+        "tsv": "tsv-dark-green",
+        "sql": "database-dark-yellow",
+        "sqlite": "database-dark-yellow",
+        "accdb": "database-dark-yellow",
+        "db": "database-dark-yellow",
+        "mdb": "database-dark-yellow",
+        "pdb": "database-dark-yellow",
+        "vb": "_code_vb-dark-darkblue",
+        "toml": "_toml-dark-red",
+        "php": "_code_php-fill-dark-darkblue",
+        "pdf": "description-dark-red",
+        "note": "sticky_note_2-dark-yellow",
+        "avi": "movie-dark-pink",
+        "flv": "movie-dark-pink",
+        "m2v": "movie-dark-pink",
+        "m4v": "movie-dark-pink",
+        "mkv": "movie-dark-pink",
+        "mov": "movie-dark-pink",
+        "mp2": "movie-dark-pink",
+        "mp4": "movie-dark-pink",
+        "mpe": "movie-dark-pink",
+        "mpeg": "movie-dark-pink",
+        "mpg": "movie-dark-pink",
+        "mpv": "movie-dark-pink",
+        "ogg": "movie-dark-pink",
+        "ogv": "movie-dark-pink",
+        "qt": "movie-dark-pink",
+        "rm": "movie-dark-pink",
+        "rmvb": "movie-dark-pink",
+        "vob": "movie-dark-pink",
+        "webm": "movie-dark-pink",
+        "wmv": "movie-dark-pink",
+        "yuv": "movie-dark-pink",
+        "bmap": "slab_serif-dark-purple",
+        "eot": "slab_serif-dark-purple",
+        "fnt": "slab_serif-dark-purple",
+        "font": "slab_serif-dark-purple",
+        "fonts": "slab_serif-dark-purple",
+        "mrf": "slab_serif-dark-purple",
+        "ntf": "slab_serif-dark-purple",
+        "odttf": "slab_serif-dark-purple",
+        "otf": "slab_serif-dark-purple",
+        "sui": "slab_serif-dark-purple",
+        "suit": "slab_serif-dark-purple",
+        "ttc": "slab_serif-dark-purple",
+        "ttf": "slab_serif-dark-purple",
+        "woff": "slab_serif-dark-purple",
+        "woff2": "slab_serif-dark-purple",
+        "asc": "key-dark-purple",
+        "key": "key-dark-purple",
+        "pem": "key-dark-purple",
+        "pub": "key-dark-purple",
+        "doc": "description-dark-darkblue",
+        "docx": "description-dark-darkblue",
+        "rtf": "description-dark-darkblue",
+        "go": "_code_go-dark-darkblue",
+        "svg": "_vector_box-dark-green",
+        "eps": "_vector_box-dark-green",
+        "cs": "_code_csharp-fill-dark-purple",
+        "csx": "_code_csharp-fill-dark-purple",
+        "hs": "_code_hs-dark-purple",
+        "java": "_code_java-fill-dark-orange",
+        "jsp": "_code_java-fill-dark-orange",
+        "jar": "_code_java_box-dark-orange",
+        "7z": "folder_zip-dark-fg2",
+        "vsix": "folder_zip-dark-fg2",
+        "7zip": "folder_zip-dark-fg2",
+        "bzip2": "folder_zip-dark-fg2",
+        "gz": "folder_zip-dark-fg2",
+        "gzip": "folder_zip-dark-fg2",
+        "pzip": "folder_zip-dark-fg2",
+        "rar": "folder_zip-dark-fg2",
+        "tar": "folder_zip-dark-fg2",
+        "tgz": "folder_zip-dark-fg2",
+        "wim": "folder_zip-dark-fg2",
+        "xz": "folder_zip-dark-fg2",
+        "zip": "folder_zip-dark-fg2",
+        "xaml": "_code_xaml-fill-dark-darkblue",
+        "txt": "article-dark-grey",
+        "url": "link-dark-darkblue",
+        "pot": "_presentation-dark-orange",
+        "potm": "_presentation-dark-orange",
+        "potx": "_presentation-dark-orange",
+        "ppa": "_presentation-dark-orange",
+        "ppam": "_presentation-dark-orange",
+        "pps": "_presentation-dark-orange",
+        "ppsm": "_presentation-dark-orange",
+        "ppsx": "_presentation-dark-orange",
+        "ppt": "_presentation-dark-orange",
+        "pptm": "_presentation-dark-orange",
+        "pptx": "_presentation-dark-orange",
+        "lua": "_code_lua-dark-darkblue",
+        "aiff": "music_note-dark-pink",
+        "flac": "music_note-dark-pink",
+        "m4a": "music_note-dark-pink",
+        "mp3": "music_note-dark-pink",
+        "wma": "music_note-dark-pink",
+        "sty": "_tex-dark-green",
+        "tex": "_tex-dark-green",
+        "kt": "_code_kotlin-fill-dark-purple",
+        "qml": "_code_qml-fill-dark-green",
+        "ipynb": "_book_code-dark-orange",
+        "qmd": "_book_code-dark-orange",
+        "rmd": "_book_code-dark-orange",
+        "nb": "_book_code-dark-orange",
+        "mlx": "_book_code-dark-orange",
+        "livemd": "_book_code-dark-orange",
+        "knb": "_book_code-dark-orange",
+        "erb": "diamond-dark-red",
+        "lock": "diamond-dark-red",
+        "rb": "diamond-dark-red",
+        "conf": "settings_applications-dark-grey",
+        "config": "settings_applications-dark-grey",
+        "prefs": "settings_applications-dark-grey",
+        "properties": "settings_applications-dark-grey",
+        "props": "settings_applications-dark-grey",
+        "settings": "settings_applications-dark-grey",
+        "appx": "deployed_code-dark-grey",
+        "app": "deployed_code-dark-grey",
+        "dmg": "deployed_code-dark-grey",
+        "deb": "deployed_code-dark-grey",
+        "hpkg": "deployed_code-dark-grey",
+        "ipg": "deployed_code-dark-grey",
+        "msi": "deployed_code-dark-grey",
+        "rpm": "deployed_code-dark-grey",
+        "sis": "deployed_code-dark-grey",
+        "sisx": "deployed_code-dark-grey",
+        "xap": "deployed_code-dark-grey",
+        "appimage": "deployed_code-dark-grey",
+        "dll": "deployed_code-dark-grey",
+        "exe": "deployed_code-dark-grey",
+        "dtd": "code_xml-dark-orange",
+        "iml": "code_xml-dark-orange",
+        "manifest": "code_xml-dark-orange",
+        "mxml": "code_xml-dark-orange",
+        "plist": "code_xml-dark-orange",
+        "project": "code_xml-dark-orange",
+        "resx": "code_xml-dark-orange",
+        "tmLanguage": "code_xml-dark-orange",
+        "xml": "code_xml-dark-orange",
+        "xquery": "code_xml-dark-orange",
+        "xsd": "code_xml-dark-orange",
+        "xsl": "code_xml-dark-orange",
+        "xslt": "code_xml-dark-orange",
+        "ani": "arrow_selector_tool-dark-green",
+        "cur": "arrow_selector_tool-dark-green",
+        "smes": "arrow_selector_tool-dark-green",
+        "cursor": "arrow_selector_tool-dark-green",
+        "gif": "gif_box-dark-green",
+        "gifv": "gif_box-dark-green",
+        "apk": "apk_document-dark-green",
+        "aab": "apk_document-dark-green",
+        "todo": "check_circle-dark-orange",
+        "do": "check_circle-dark-orange",
+        "ass": "subtitles-dark-grey",
+        "ssa": "subtitles-dark-grey",
+        "smi": "subtitles-dark-grey",
+        "srt": "subtitles-dark-grey",
+        "mhtml": "web-dark-orange",
+        "maff": "web-dark-orange",
+        "webarchive": "web-dark-orange",
+        "eml": "mail-dark-darkblue",
+        "msg": "mail-dark-darkblue",
+        "mbox": "mail-dark-darkblue",
+        "ics": "mail-dark-darkblue",
+        "!ut": "downloading-dark-fg2",
+        "crdownload": "downloading-dark-fg2",
+        "opdownload": "downloading-dark-fg2",
+        "part": "downloading-dark-fg2",
+        "partial": "downloading-dark-fg2",
+        "stl": "_file_3d-dark-yellow",
+        "fbx": "_file_3d-dark-yellow",
+        "glb": "_file_3d-dark-yellow",
+        "gltf": "_file_3d-dark-yellow",
+        "blend": "_file_3d-dark-yellow",
+        "3mf": "_file_3d-dark-yellow",
+        "step": "_file_3d-dark-yellow",
+        "stp": "_file_3d-dark-yellow",
+        "iges": "_file_3d-dark-yellow",
+        "igs": "_file_3d-dark-yellow",
+        "usda": "_file_3d-dark-yellow",
+        "usdc": "_file_3d-dark-yellow",
+        "iso": "album-dark-grey",
+        "rom": "album-dark-grey",
+        "bin": "album-dark-grey",
+        "vhd": "album-dark-grey",
+        "vhdx": "album-dark-grey",
+        "qcow2": "album-dark-grey",
+        "vmdk": "album-dark-grey",
+        "nrg": "album-dark-grey",
+        "mdf": "album-dark-grey",
+        "mds": "album-dark-grey",
+        "cue": "album-dark-grey",
+        "chd": "album-dark-grey",
+        "esd": "album-dark-grey",
+        "udf": "album-dark-grey",
+        "vcd": "album-dark-grey",
+        "zso": "album-dark-grey",
+        "patch": "_git_branch-dark-pink"
     },
     "languageIds": {
-        "json": "data_object-dark",
-        "jsonc": "data_object-dark",
-        "html": "_code_html-dark",
-        "markdown": "markdown-dark",
-        "bat": "_file_shellscript-dark",
-        "powershell": "_file_shellscript-dark",
-        "shellscript": "_file_shellscript-dark",
-        "c": "_code_c-dark",
-        "cpp": "_c_plus_plus-dark",
-        "objective-cpp": "_c_plus_plus-dark",
-        "yaml": "_yaml-dark",
-        "css": "_code_css-fill-dark",
-        "javascript": "_code_js-fill-dark",
-        "typescript": "_code_ts-fill-dark",
-        "php": "_code_php-fill-dark",
-        "go": "_code_go-dark",
-        "csharp": "_code_csharp-fill-dark",
-        "java": "_code_java-fill-dark",
-        "plaintext": "article-dark",
-        "lua": "_code_lua-dark",
-        "qml": "_code_qml-fill-dark",
-        "ruby": "diamond-dark",
-        "xml": "code_xml-dark",
-        "xsl": "code_xml-dark",
-        "diff": "_file_diff-dark",
-        "git-commit": "_git_branch-dark",
-        "git-rebase": "_git_branch-dark",
-        "git": "_git_branch-dark",
-        "ignore": "visibility_off-dark"
+        "json": "data_object-dark-darkblue",
+        "jsonc": "data_object-dark-darkblue",
+        "html": "_code_html-dark-orange",
+        "markdown": "markdown-dark-orange",
+        "bat": "_file_shellscript-dark-darkblue",
+        "powershell": "_file_shellscript-dark-darkblue",
+        "shellscript": "_file_shellscript-dark-darkblue",
+        "c": "_code_c-dark-darkblue",
+        "cpp": "_c_plus_plus-dark-darkblue",
+        "objective-cpp": "_c_plus_plus-dark-darkblue",
+        "yaml": "_yaml-dark-yellow",
+        "css": "_code_css-fill-dark-purple",
+        "javascript": "_code_js-fill-dark-yellow",
+        "typescript": "_code_ts-fill-dark-darkblue",
+        "php": "_code_php-fill-dark-darkblue",
+        "go": "_code_go-dark-darkblue",
+        "csharp": "_code_csharp-fill-dark-purple",
+        "java": "_code_java-fill-dark-orange",
+        "plaintext": "article-dark-grey",
+        "lua": "_code_lua-dark-darkblue",
+        "qml": "_code_qml-fill-dark-green",
+        "ruby": "diamond-dark-red",
+        "xml": "code_xml-dark-orange",
+        "xsl": "code_xml-dark-orange",
+        "diff": "_file_diff-dark-pink",
+        "git-commit": "_git_branch-dark-pink",
+        "git-rebase": "_git_branch-dark-pink",
+        "git": "_git_branch-dark-pink",
+        "ignore": "visibility_off-dark-grey"
     },
     "light": {
-        "file": "draft-light",
-        "folder": "folder-light",
-        "folderExpanded": "folder_open-light",
+        "file": "draft-light-fg2",
+        "folder": "folder-light-fg2",
+        "folderExpanded": "folder_open-light-lightblue",
         "fileNames": {
-            ".prettierrc": "data_object-light",
-            ".jscsrc": "data_object-light",
-            ".jshintrc": "data_object-light",
-            "composer.lock": "data_object-light",
-            ".jsbeautifyrc": "data_object-light",
-            "license": "copyright-light",
-            "license.md": "copyright-light",
-            "license.md.rendered": "copyright-light",
-            "license.txt": "copyright-light",
-            "copying": "copyright-light",
-            "copying.md": "copyright-light",
-            "copying.md.rendered": "copyright-light",
-            "copying.txt": "copyright-light",
-            "CREDITS": "attribution-light",
-            "credits.txt": "attribution-light",
-            "credits.md": "attribution-light",
-            "credits.md.rendered": "attribution-light",
-            "README": "info-light",
-            "readme.md": "info-light",
-            "readme.md.rendered": "info-light",
-            ".editorconfig": "settings_applications-light",
-            ".firebaserc": "settings_applications-light",
-            ".htaccess": "code_xml-light",
-            "androidmanifest.xml": "android-light",
-            ".mailmap": "mail-light",
-            ".browserslistrc": "language-light",
-            ".gitconfig": "_git_branch-light",
-            ".gitattributes": "_git_branch-light",
-            ".gitmodules": "_git_branch-light",
-            ".gitkeep": "_git_branch-light",
-            "git-history": "_git_branch-light",
-            ".stylelintignore-sync": "visibility_off-light",
-            ".stylelintignore": "visibility_off-light",
-            ".prettierignore-sync": "visibility_off-light",
-            ".prettierignore": "visibility_off-light",
-            ".npmignore-sync": "visibility_off-light",
-            ".npmignore": "visibility_off-light",
-            ".jshintignore-sync": "visibility_off-light",
-            ".jshintignore": "visibility_off-light",
-            ".gitignore-sync": "visibility_off-light",
-            ".gitignore": "visibility_off-light",
-            ".eslintignore-sync": "visibility_off-light",
-            ".eslintignore": "visibility_off-light",
-            ".buildignore-sync": "visibility_off-light",
-            ".buildignore": "visibility_off-light",
-            "test.vscodeignore": "visibility_off-light",
-            "test.dockerignore": "visibility_off-light"
+            ".prettierrc": "data_object-light-darkblue",
+            ".jscsrc": "data_object-light-darkblue",
+            ".jshintrc": "data_object-light-darkblue",
+            "composer.lock": "data_object-light-darkblue",
+            ".jsbeautifyrc": "data_object-light-darkblue",
+            "license": "copyright-light-yellow",
+            "license.md": "copyright-light-yellow",
+            "license.md.rendered": "copyright-light-yellow",
+            "license.txt": "copyright-light-yellow",
+            "copying": "copyright-light-yellow",
+            "copying.md": "copyright-light-yellow",
+            "copying.md.rendered": "copyright-light-yellow",
+            "copying.txt": "copyright-light-yellow",
+            "CREDITS": "attribution-light-yellow",
+            "credits.txt": "attribution-light-yellow",
+            "credits.md": "attribution-light-yellow",
+            "credits.md.rendered": "attribution-light-yellow",
+            "README": "info-light-orange",
+            "readme.md": "info-light-orange",
+            "readme.md.rendered": "info-light-orange",
+            ".editorconfig": "settings_applications-light-grey",
+            ".firebaserc": "settings_applications-light-grey",
+            ".htaccess": "code_xml-light-orange",
+            "androidmanifest.xml": "android-light-green",
+            ".mailmap": "mail-light-darkblue",
+            ".browserslistrc": "language-light-orange",
+            ".gitconfig": "_git_branch-light-pink",
+            ".gitattributes": "_git_branch-light-pink",
+            ".gitmodules": "_git_branch-light-pink",
+            ".gitkeep": "_git_branch-light-pink",
+            "git-history": "_git_branch-light-pink",
+            ".stylelintignore-sync": "visibility_off-light-grey",
+            ".stylelintignore": "visibility_off-light-grey",
+            ".prettierignore-sync": "visibility_off-light-grey",
+            ".prettierignore": "visibility_off-light-grey",
+            ".npmignore-sync": "visibility_off-light-grey",
+            ".npmignore": "visibility_off-light-grey",
+            ".jshintignore-sync": "visibility_off-light-grey",
+            ".jshintignore": "visibility_off-light-grey",
+            ".gitignore-sync": "visibility_off-light-grey",
+            ".gitignore": "visibility_off-light-grey",
+            ".eslintignore-sync": "visibility_off-light-grey",
+            ".eslintignore": "visibility_off-light-grey",
+            ".buildignore-sync": "visibility_off-light-grey",
+            ".buildignore": "visibility_off-light-grey",
+            "test.vscodeignore": "visibility_off-light-grey",
+            "test.dockerignore": "visibility_off-light-grey"
         },
         "fileExtensions": {
-            "json": "data_object-light",
-            "jsonc": "data_object-light",
-            "json5": "data_object-light",
-            "json1": "data_object-light",
-            "ndjson": "data_object-light",
-            "ascx": "_code_html-light",
-            "asp": "_code_html-light",
-            "aspx": "_code_html-light",
-            "ejs": "_code_html-light",
-            "html": "_code_html-light",
-            "lit": "_code_html-light",
-            "htm": "_code_html-light",
-            "markdown.rendered": "markdown-light",
-            "markdown": "markdown-light",
-            "md.rendered": "markdown-light",
-            "md": "markdown-light",
-            "rst": "markdown-light",
-            "awk": "_file_shellscript-light",
-            "bash": "_file_shellscript-light",
-            "bat": "_file_shellscript-light",
-            "cmd": "_file_shellscript-light",
-            "csh": "_file_shellscript-light",
-            "fish": "_file_shellscript-light",
-            "ksh": "_file_shellscript-light",
-            "ps1": "_file_shellscript-light",
-            "sh": "_file_shellscript-light",
-            "tcsh": "_file_shellscript-light",
-            "zsh": "_file_shellscript-light",
-            "ami": "image-light",
-            "apx": "image-light",
-            "bmp": "image-light",
-            "bpg": "image-light",
-            "brk": "image-light",
-            "dds": "image-light",
-            "dng": "image-light",
-            "exr": "image-light",
-            "fpx": "image-light",
-            "gbr": "image-light",
-            "ico": "image-light",
-            "img": "image-light",
-            "jb2": "image-light",
-            "jbig2": "image-light",
-            "jng": "image-light",
-            "jpeg": "image-light",
-            "jpg": "image-light",
-            "jxr": "image-light",
-            "pbm": "image-light",
-            "pgf": "image-light",
-            "pic": "image-light",
-            "png": "image-light",
-            "raw": "image-light",
-            "tif": "image-light",
-            "tiff": "image-light",
-            "webp": "image-light",
-            "c": "_code_c-light",
-            "h": "_code_c-light",
-            "cpp": "_c_plus_plus-light",
-            "c++": "_c_plus_plus-light",
-            "cc": "_c_plus_plus-light",
-            "cxx": "_c_plus_plus-light",
-            "mm": "_c_plus_plus-light",
-            "hh": "_c_plus_plus-light",
-            "hpp": "_c_plus_plus-light",
-            "h++": "_c_plus_plus-light",
-            "hxx": "_c_plus_plus-light",
-            "yaml": "_yaml-light",
-            "yml": "_yaml-light",
-            "css": "_code_css-fill-light",
-            "esx": "_code_js-fill-light",
-            "js": "_code_js-fill-light",
-            "cjs": "_code_js-fill-light",
-            "mjs": "_code_js-fill-light",
-            "js.map": "_code_js_map-fill-light",
-            "mjs.map": "_code_js_map-fill-light",
-            "ts": "_code_ts-fill-light",
-            "d.ts": "_code_ts-light",
-            "spec.ts": "_code_ts-light",
-            "numbers": "_spreadsheet-light",
-            "gnumeric": "_spreadsheet-light",
-            "xls": "_spreadsheet-light",
-            "xlsm": "_spreadsheet-light",
-            "xlsx": "_spreadsheet-light",
-            "csv": "csv-light",
-            "tsv": "tsv-light",
-            "sql": "database-light",
-            "sqlite": "database-light",
-            "accdb": "database-light",
-            "db": "database-light",
-            "mdb": "database-light",
-            "pdb": "database-light",
-            "vb": "_code_vb-light",
-            "toml": "_toml-light",
-            "php": "_code_php-fill-light",
-            "pdf": "description-light",
-            "note": "sticky_note_2-light",
-            "avi": "movie-light",
-            "flv": "movie-light",
-            "m2v": "movie-light",
-            "m4v": "movie-light",
-            "mkv": "movie-light",
-            "mov": "movie-light",
-            "mp2": "movie-light",
-            "mp4": "movie-light",
-            "mpe": "movie-light",
-            "mpeg": "movie-light",
-            "mpg": "movie-light",
-            "mpv": "movie-light",
-            "ogg": "movie-light",
-            "ogv": "movie-light",
-            "qt": "movie-light",
-            "rm": "movie-light",
-            "rmvb": "movie-light",
-            "vob": "movie-light",
-            "webm": "movie-light",
-            "wmv": "movie-light",
-            "yuv": "movie-light",
-            "bmap": "slab_serif-light",
-            "eot": "slab_serif-light",
-            "fnt": "slab_serif-light",
-            "font": "slab_serif-light",
-            "fonts": "slab_serif-light",
-            "mrf": "slab_serif-light",
-            "ntf": "slab_serif-light",
-            "odttf": "slab_serif-light",
-            "otf": "slab_serif-light",
-            "sui": "slab_serif-light",
-            "suit": "slab_serif-light",
-            "ttc": "slab_serif-light",
-            "ttf": "slab_serif-light",
-            "woff": "slab_serif-light",
-            "woff2": "slab_serif-light",
-            "asc": "key-light",
-            "key": "key-light",
-            "pem": "key-light",
-            "pub": "key-light",
-            "doc": "description-light",
-            "docx": "description-light",
-            "rtf": "description-light",
-            "go": "_code_go-light",
-            "svg": "_vector_box-light",
-            "eps": "_vector_box-light",
-            "cs": "_code_csharp-fill-light",
-            "csx": "_code_csharp-fill-light",
-            "hs": "_code_hs-light",
-            "java": "_code_java-fill-light",
-            "jsp": "_code_java-fill-light",
-            "jar": "_code_java_box-light",
-            "7z": "folder_zip-light",
-            "vsix": "folder_zip-light",
-            "7zip": "folder_zip-light",
-            "bzip2": "folder_zip-light",
-            "gz": "folder_zip-light",
-            "gzip": "folder_zip-light",
-            "pzip": "folder_zip-light",
-            "rar": "folder_zip-light",
-            "tar": "folder_zip-light",
-            "tgz": "folder_zip-light",
-            "wim": "folder_zip-light",
-            "xz": "folder_zip-light",
-            "zip": "folder_zip-light",
-            "xaml": "_code_xaml-fill-light",
-            "txt": "article-light",
-            "url": "link-light",
-            "pot": "_presentation-light",
-            "potm": "_presentation-light",
-            "potx": "_presentation-light",
-            "ppa": "_presentation-light",
-            "ppam": "_presentation-light",
-            "pps": "_presentation-light",
-            "ppsm": "_presentation-light",
-            "ppsx": "_presentation-light",
-            "ppt": "_presentation-light",
-            "pptm": "_presentation-light",
-            "pptx": "_presentation-light",
-            "lua": "_code_lua-light",
-            "aiff": "music_note-light",
-            "flac": "music_note-light",
-            "m4a": "music_note-light",
-            "mp3": "music_note-light",
-            "wma": "music_note-light",
-            "sty": "_tex-light",
-            "tex": "_tex-light",
-            "kt": "_code_kotlin-fill-light",
-            "qml": "_code_qml-fill-light",
-            "ipynb": "_book_code-light",
-            "qmd": "_book_code-light",
-            "rmd": "_book_code-light",
-            "nb": "_book_code-light",
-            "mlx": "_book_code-light",
-            "livemd": "_book_code-light",
-            "knb": "_book_code-light",
-            "erb": "diamond-light",
-            "lock": "diamond-light",
-            "rb": "diamond-light",
-            "conf": "settings_applications-light",
-            "config": "settings_applications-light",
-            "prefs": "settings_applications-light",
-            "properties": "settings_applications-light",
-            "props": "settings_applications-light",
-            "settings": "settings_applications-light",
-            "appx": "deployed_code-light",
-            "app": "deployed_code-light",
-            "dmg": "deployed_code-light",
-            "deb": "deployed_code-light",
-            "hpkg": "deployed_code-light",
-            "ipg": "deployed_code-light",
-            "msi": "deployed_code-light",
-            "rpm": "deployed_code-light",
-            "sis": "deployed_code-light",
-            "sisx": "deployed_code-light",
-            "xap": "deployed_code-light",
-            "appimage": "deployed_code-light",
-            "dll": "deployed_code-light",
-            "exe": "deployed_code-light",
-            "dtd": "code_xml-light",
-            "iml": "code_xml-light",
-            "manifest": "code_xml-light",
-            "mxml": "code_xml-light",
-            "plist": "code_xml-light",
-            "project": "code_xml-light",
-            "resx": "code_xml-light",
-            "tmLanguage": "code_xml-light",
-            "xml": "code_xml-light",
-            "xquery": "code_xml-light",
-            "xsd": "code_xml-light",
-            "xsl": "code_xml-light",
-            "xslt": "code_xml-light",
-            "ani": "arrow_selector_tool-light",
-            "cur": "arrow_selector_tool-light",
-            "smes": "arrow_selector_tool-light",
-            "cursor": "arrow_selector_tool-light",
-            "gif": "gif_box-light",
-            "gifv": "gif_box-light",
-            "apk": "apk_document-light",
-            "aab": "apk_document-light",
-            "todo": "check_circle-light",
-            "do": "check_circle-light",
-            "ass": "subtitles-light",
-            "ssa": "subtitles-light",
-            "smi": "subtitles-light",
-            "srt": "subtitles-light",
-            "mhtml": "web-light",
-            "maff": "web-light",
-            "webarchive": "web-light",
-            "eml": "mail-light",
-            "msg": "mail-light",
-            "mbox": "mail-light",
-            "ics": "mail-light",
-            "!ut": "downloading-light",
-            "crdownload": "downloading-light",
-            "opdownload": "downloading-light",
-            "part": "downloading-light",
-            "partial": "downloading-light",
-            "stl": "_file_3d-light",
-            "fbx": "_file_3d-light",
-            "glb": "_file_3d-light",
-            "gltf": "_file_3d-light",
-            "blend": "_file_3d-light",
-            "3mf": "_file_3d-light",
-            "step": "_file_3d-light",
-            "stp": "_file_3d-light",
-            "iges": "_file_3d-light",
-            "igs": "_file_3d-light",
-            "usda": "_file_3d-light",
-            "usdc": "_file_3d-light",
-            "iso": "album-light",
-            "rom": "album-light",
-            "bin": "album-light",
-            "vhd": "album-light",
-            "vhdx": "album-light",
-            "qcow2": "album-light",
-            "vmdk": "album-light",
-            "nrg": "album-light",
-            "mdf": "album-light",
-            "mds": "album-light",
-            "cue": "album-light",
-            "chd": "album-light",
-            "esd": "album-light",
-            "udf": "album-light",
-            "vcd": "album-light",
-            "zso": "album-light",
-            "patch": "_git_branch-light"
+            "json": "data_object-light-darkblue",
+            "jsonc": "data_object-light-darkblue",
+            "json5": "data_object-light-darkblue",
+            "json1": "data_object-light-darkblue",
+            "ndjson": "data_object-light-darkblue",
+            "ascx": "_code_html-light-orange",
+            "asp": "_code_html-light-orange",
+            "aspx": "_code_html-light-orange",
+            "ejs": "_code_html-light-orange",
+            "html": "_code_html-light-orange",
+            "lit": "_code_html-light-orange",
+            "htm": "_code_html-light-orange",
+            "markdown.rendered": "markdown-light-orange",
+            "markdown": "markdown-light-orange",
+            "md.rendered": "markdown-light-orange",
+            "md": "markdown-light-orange",
+            "rst": "markdown-light-orange",
+            "awk": "_file_shellscript-light-darkblue",
+            "bash": "_file_shellscript-light-darkblue",
+            "bat": "_file_shellscript-light-darkblue",
+            "cmd": "_file_shellscript-light-darkblue",
+            "csh": "_file_shellscript-light-darkblue",
+            "fish": "_file_shellscript-light-darkblue",
+            "ksh": "_file_shellscript-light-darkblue",
+            "ps1": "_file_shellscript-light-darkblue",
+            "sh": "_file_shellscript-light-darkblue",
+            "tcsh": "_file_shellscript-light-darkblue",
+            "zsh": "_file_shellscript-light-darkblue",
+            "ami": "image-light-green",
+            "apx": "image-light-green",
+            "bmp": "image-light-green",
+            "bpg": "image-light-green",
+            "brk": "image-light-green",
+            "dds": "image-light-green",
+            "dng": "image-light-green",
+            "exr": "image-light-green",
+            "fpx": "image-light-green",
+            "gbr": "image-light-green",
+            "ico": "image-light-green",
+            "img": "image-light-green",
+            "jb2": "image-light-green",
+            "jbig2": "image-light-green",
+            "jng": "image-light-green",
+            "jpeg": "image-light-green",
+            "jpg": "image-light-green",
+            "jxr": "image-light-green",
+            "pbm": "image-light-green",
+            "pgf": "image-light-green",
+            "pic": "image-light-green",
+            "png": "image-light-green",
+            "raw": "image-light-green",
+            "tif": "image-light-green",
+            "tiff": "image-light-green",
+            "webp": "image-light-green",
+            "c": "_code_c-light-darkblue",
+            "h": "_code_c-light-darkblue",
+            "cpp": "_c_plus_plus-light-darkblue",
+            "c++": "_c_plus_plus-light-darkblue",
+            "cc": "_c_plus_plus-light-darkblue",
+            "cxx": "_c_plus_plus-light-darkblue",
+            "mm": "_c_plus_plus-light-darkblue",
+            "hh": "_c_plus_plus-light-purple",
+            "hpp": "_c_plus_plus-light-purple",
+            "h++": "_c_plus_plus-light-purple",
+            "hxx": "_c_plus_plus-light-purple",
+            "yaml": "_yaml-light-yellow",
+            "yml": "_yaml-light-yellow",
+            "css": "_code_css-fill-light-purple",
+            "esx": "_code_js-fill-light-yellow",
+            "js": "_code_js-fill-light-yellow",
+            "cjs": "_code_js-fill-light-yellow",
+            "mjs": "_code_js-fill-light-yellow",
+            "js.map": "_code_js_map-fill-light-yellow",
+            "mjs.map": "_code_js_map-fill-light-yellow",
+            "ts": "_code_ts-fill-light-darkblue",
+            "d.ts": "_code_ts-light-darkblue",
+            "spec.ts": "_code_ts-light-darkblue",
+            "numbers": "_spreadsheet-light-green",
+            "gnumeric": "_spreadsheet-light-green",
+            "xls": "_spreadsheet-light-green",
+            "xlsm": "_spreadsheet-light-green",
+            "xlsx": "_spreadsheet-light-green",
+            "csv": "csv-light-green",
+            "tsv": "tsv-light-green",
+            "sql": "database-light-yellow",
+            "sqlite": "database-light-yellow",
+            "accdb": "database-light-yellow",
+            "db": "database-light-yellow",
+            "mdb": "database-light-yellow",
+            "pdb": "database-light-yellow",
+            "vb": "_code_vb-light-darkblue",
+            "toml": "_toml-light-red",
+            "php": "_code_php-fill-light-darkblue",
+            "pdf": "description-light-red",
+            "note": "sticky_note_2-light-yellow",
+            "avi": "movie-light-pink",
+            "flv": "movie-light-pink",
+            "m2v": "movie-light-pink",
+            "m4v": "movie-light-pink",
+            "mkv": "movie-light-pink",
+            "mov": "movie-light-pink",
+            "mp2": "movie-light-pink",
+            "mp4": "movie-light-pink",
+            "mpe": "movie-light-pink",
+            "mpeg": "movie-light-pink",
+            "mpg": "movie-light-pink",
+            "mpv": "movie-light-pink",
+            "ogg": "movie-light-pink",
+            "ogv": "movie-light-pink",
+            "qt": "movie-light-pink",
+            "rm": "movie-light-pink",
+            "rmvb": "movie-light-pink",
+            "vob": "movie-light-pink",
+            "webm": "movie-light-pink",
+            "wmv": "movie-light-pink",
+            "yuv": "movie-light-pink",
+            "bmap": "slab_serif-light-purple",
+            "eot": "slab_serif-light-purple",
+            "fnt": "slab_serif-light-purple",
+            "font": "slab_serif-light-purple",
+            "fonts": "slab_serif-light-purple",
+            "mrf": "slab_serif-light-purple",
+            "ntf": "slab_serif-light-purple",
+            "odttf": "slab_serif-light-purple",
+            "otf": "slab_serif-light-purple",
+            "sui": "slab_serif-light-purple",
+            "suit": "slab_serif-light-purple",
+            "ttc": "slab_serif-light-purple",
+            "ttf": "slab_serif-light-purple",
+            "woff": "slab_serif-light-purple",
+            "woff2": "slab_serif-light-purple",
+            "asc": "key-light-purple",
+            "key": "key-light-purple",
+            "pem": "key-light-purple",
+            "pub": "key-light-purple",
+            "doc": "description-light-darkblue",
+            "docx": "description-light-darkblue",
+            "rtf": "description-light-darkblue",
+            "go": "_code_go-light-darkblue",
+            "svg": "_vector_box-light-green",
+            "eps": "_vector_box-light-green",
+            "cs": "_code_csharp-fill-light-purple",
+            "csx": "_code_csharp-fill-light-purple",
+            "hs": "_code_hs-light-purple",
+            "java": "_code_java-fill-light-orange",
+            "jsp": "_code_java-fill-light-orange",
+            "jar": "_code_java_box-light-orange",
+            "7z": "folder_zip-light-fg2",
+            "vsix": "folder_zip-light-fg2",
+            "7zip": "folder_zip-light-fg2",
+            "bzip2": "folder_zip-light-fg2",
+            "gz": "folder_zip-light-fg2",
+            "gzip": "folder_zip-light-fg2",
+            "pzip": "folder_zip-light-fg2",
+            "rar": "folder_zip-light-fg2",
+            "tar": "folder_zip-light-fg2",
+            "tgz": "folder_zip-light-fg2",
+            "wim": "folder_zip-light-fg2",
+            "xz": "folder_zip-light-fg2",
+            "zip": "folder_zip-light-fg2",
+            "xaml": "_code_xaml-fill-light-darkblue",
+            "txt": "article-light-grey",
+            "url": "link-light-darkblue",
+            "pot": "_presentation-light-orange",
+            "potm": "_presentation-light-orange",
+            "potx": "_presentation-light-orange",
+            "ppa": "_presentation-light-orange",
+            "ppam": "_presentation-light-orange",
+            "pps": "_presentation-light-orange",
+            "ppsm": "_presentation-light-orange",
+            "ppsx": "_presentation-light-orange",
+            "ppt": "_presentation-light-orange",
+            "pptm": "_presentation-light-orange",
+            "pptx": "_presentation-light-orange",
+            "lua": "_code_lua-light-darkblue",
+            "aiff": "music_note-light-pink",
+            "flac": "music_note-light-pink",
+            "m4a": "music_note-light-pink",
+            "mp3": "music_note-light-pink",
+            "wma": "music_note-light-pink",
+            "sty": "_tex-light-green",
+            "tex": "_tex-light-green",
+            "kt": "_code_kotlin-fill-light-purple",
+            "qml": "_code_qml-fill-light-green",
+            "ipynb": "_book_code-light-orange",
+            "qmd": "_book_code-light-orange",
+            "rmd": "_book_code-light-orange",
+            "nb": "_book_code-light-orange",
+            "mlx": "_book_code-light-orange",
+            "livemd": "_book_code-light-orange",
+            "knb": "_book_code-light-orange",
+            "erb": "diamond-light-red",
+            "lock": "diamond-light-red",
+            "rb": "diamond-light-red",
+            "conf": "settings_applications-light-grey",
+            "config": "settings_applications-light-grey",
+            "prefs": "settings_applications-light-grey",
+            "properties": "settings_applications-light-grey",
+            "props": "settings_applications-light-grey",
+            "settings": "settings_applications-light-grey",
+            "appx": "deployed_code-light-grey",
+            "app": "deployed_code-light-grey",
+            "dmg": "deployed_code-light-grey",
+            "deb": "deployed_code-light-grey",
+            "hpkg": "deployed_code-light-grey",
+            "ipg": "deployed_code-light-grey",
+            "msi": "deployed_code-light-grey",
+            "rpm": "deployed_code-light-grey",
+            "sis": "deployed_code-light-grey",
+            "sisx": "deployed_code-light-grey",
+            "xap": "deployed_code-light-grey",
+            "appimage": "deployed_code-light-grey",
+            "dll": "deployed_code-light-grey",
+            "exe": "deployed_code-light-grey",
+            "dtd": "code_xml-light-orange",
+            "iml": "code_xml-light-orange",
+            "manifest": "code_xml-light-orange",
+            "mxml": "code_xml-light-orange",
+            "plist": "code_xml-light-orange",
+            "project": "code_xml-light-orange",
+            "resx": "code_xml-light-orange",
+            "tmLanguage": "code_xml-light-orange",
+            "xml": "code_xml-light-orange",
+            "xquery": "code_xml-light-orange",
+            "xsd": "code_xml-light-orange",
+            "xsl": "code_xml-light-orange",
+            "xslt": "code_xml-light-orange",
+            "ani": "arrow_selector_tool-light-green",
+            "cur": "arrow_selector_tool-light-green",
+            "smes": "arrow_selector_tool-light-green",
+            "cursor": "arrow_selector_tool-light-green",
+            "gif": "gif_box-light-green",
+            "gifv": "gif_box-light-green",
+            "apk": "apk_document-light-green",
+            "aab": "apk_document-light-green",
+            "todo": "check_circle-light-orange",
+            "do": "check_circle-light-orange",
+            "ass": "subtitles-light-grey",
+            "ssa": "subtitles-light-grey",
+            "smi": "subtitles-light-grey",
+            "srt": "subtitles-light-grey",
+            "mhtml": "web-light-orange",
+            "maff": "web-light-orange",
+            "webarchive": "web-light-orange",
+            "eml": "mail-light-darkblue",
+            "msg": "mail-light-darkblue",
+            "mbox": "mail-light-darkblue",
+            "ics": "mail-light-darkblue",
+            "!ut": "downloading-light-fg2",
+            "crdownload": "downloading-light-fg2",
+            "opdownload": "downloading-light-fg2",
+            "part": "downloading-light-fg2",
+            "partial": "downloading-light-fg2",
+            "stl": "_file_3d-light-yellow",
+            "fbx": "_file_3d-light-yellow",
+            "glb": "_file_3d-light-yellow",
+            "gltf": "_file_3d-light-yellow",
+            "blend": "_file_3d-light-yellow",
+            "3mf": "_file_3d-light-yellow",
+            "step": "_file_3d-light-yellow",
+            "stp": "_file_3d-light-yellow",
+            "iges": "_file_3d-light-yellow",
+            "igs": "_file_3d-light-yellow",
+            "usda": "_file_3d-light-yellow",
+            "usdc": "_file_3d-light-yellow",
+            "iso": "album-light-grey",
+            "rom": "album-light-grey",
+            "bin": "album-light-grey",
+            "vhd": "album-light-grey",
+            "vhdx": "album-light-grey",
+            "qcow2": "album-light-grey",
+            "vmdk": "album-light-grey",
+            "nrg": "album-light-grey",
+            "mdf": "album-light-grey",
+            "mds": "album-light-grey",
+            "cue": "album-light-grey",
+            "chd": "album-light-grey",
+            "esd": "album-light-grey",
+            "udf": "album-light-grey",
+            "vcd": "album-light-grey",
+            "zso": "album-light-grey",
+            "patch": "_git_branch-light-pink"
         },
         "languageIds": {
-            "json": "data_object-light",
-            "jsonc": "data_object-light",
-            "html": "_code_html-light",
-            "markdown": "markdown-light",
-            "bat": "_file_shellscript-light",
-            "powershell": "_file_shellscript-light",
-            "shellscript": "_file_shellscript-light",
-            "c": "_code_c-light",
-            "cpp": "_c_plus_plus-light",
-            "objective-cpp": "_c_plus_plus-light",
-            "yaml": "_yaml-light",
-            "css": "_code_css-fill-light",
-            "javascript": "_code_js-fill-light",
-            "typescript": "_code_ts-fill-light",
-            "php": "_code_php-fill-light",
-            "go": "_code_go-light",
-            "csharp": "_code_csharp-fill-light",
-            "java": "_code_java-fill-light",
-            "plaintext": "article-light",
-            "lua": "_code_lua-light",
-            "qml": "_code_qml-fill-light",
-            "ruby": "diamond-light",
-            "xml": "code_xml-light",
-            "xsl": "code_xml-light",
-            "diff": "_file_diff-light",
-            "git-commit": "_git_branch-light",
-            "git-rebase": "_git_branch-light",
-            "git": "_git_branch-light",
-            "ignore": "visibility_off-light"
+            "json": "data_object-light-darkblue",
+            "jsonc": "data_object-light-darkblue",
+            "html": "_code_html-light-orange",
+            "markdown": "markdown-light-orange",
+            "bat": "_file_shellscript-light-darkblue",
+            "powershell": "_file_shellscript-light-darkblue",
+            "shellscript": "_file_shellscript-light-darkblue",
+            "c": "_code_c-light-darkblue",
+            "cpp": "_c_plus_plus-light-darkblue",
+            "objective-cpp": "_c_plus_plus-light-darkblue",
+            "yaml": "_yaml-light-yellow",
+            "css": "_code_css-fill-light-purple",
+            "javascript": "_code_js-fill-light-yellow",
+            "typescript": "_code_ts-fill-light-darkblue",
+            "php": "_code_php-fill-light-darkblue",
+            "go": "_code_go-light-darkblue",
+            "csharp": "_code_csharp-fill-light-purple",
+            "java": "_code_java-fill-light-orange",
+            "plaintext": "article-light-grey",
+            "lua": "_code_lua-light-darkblue",
+            "qml": "_code_qml-fill-light-green",
+            "ruby": "diamond-light-red",
+            "xml": "code_xml-light-orange",
+            "xsl": "code_xml-light-orange",
+            "diff": "_file_diff-light-pink",
+            "git-commit": "_git_branch-light-pink",
+            "git-rebase": "_git_branch-light-pink",
+            "git": "_git_branch-light-pink",
+            "ignore": "visibility_off-light-grey"
         }
     },
     "iconDefinitions": {
-        "draft-light": {
+        "draft-light-fg2": {
             "iconPath": "./svgs/light-mono/draft-fg2.svg"
         },
-        "folder-light": {
+        "folder-light-fg2": {
             "iconPath": "./svgs/light-mono/folder-fg2.svg"
         },
-        "folder_open-light": {
+        "folder_open-light-lightblue": {
             "iconPath": "./svgs/light-mono/folder_open-lightblue.svg"
         },
-        "data_object-light": {
+        "data_object-light-darkblue": {
             "iconPath": "./svgs/light-mono/data_object-darkblue.svg"
         },
-        "_code_html-light": {
+        "_code_html-light-orange": {
             "iconPath": "./svgs/light-mono/_code_html-orange.svg"
         },
-        "markdown-light": {
+        "markdown-light-orange": {
             "iconPath": "./svgs/light-mono/markdown-orange.svg"
         },
-        "_file_shellscript-light": {
+        "_file_shellscript-light-darkblue": {
             "iconPath": "./svgs/light-mono/_file_shellscript-darkblue.svg"
         },
-        "image-light": {
+        "image-light-green": {
             "iconPath": "./svgs/light-mono/image-green.svg"
         },
-        "_code_c-light": {
+        "_code_c-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_c-darkblue.svg"
         },
-        "_c_plus_plus-light": {
+        "_c_plus_plus-light-darkblue": {
+            "iconPath": "./svgs/light-mono/_c_plus_plus-darkblue.svg"
+        },
+        "_c_plus_plus-light-purple": {
             "iconPath": "./svgs/light-mono/_c_plus_plus-purple.svg"
         },
-        "_yaml-light": {
+        "_yaml-light-yellow": {
             "iconPath": "./svgs/light-mono/_yaml-yellow.svg"
         },
-        "_code_css-fill-light": {
+        "_code_css-fill-light-purple": {
             "iconPath": "./svgs/light-mono/_code_css-fill-purple.svg"
         },
-        "_code_js-fill-light": {
+        "_code_js-fill-light-yellow": {
             "iconPath": "./svgs/light-mono/_code_js-fill-yellow.svg"
         },
-        "_code_js_map-fill-light": {
+        "_code_js_map-fill-light-yellow": {
             "iconPath": "./svgs/light-mono/_code_js_map-fill-yellow.svg"
         },
-        "_code_ts-fill-light": {
+        "_code_ts-fill-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_ts-fill-darkblue.svg"
         },
-        "_code_ts-light": {
+        "_code_ts-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_ts-darkblue.svg"
         },
-        "_spreadsheet-light": {
+        "_spreadsheet-light-green": {
             "iconPath": "./svgs/light-mono/_spreadsheet-green.svg"
         },
-        "csv-light": {
+        "csv-light-green": {
             "iconPath": "./svgs/light-mono/csv-green.svg"
         },
-        "tsv-light": {
+        "tsv-light-green": {
             "iconPath": "./svgs/light-mono/tsv-green.svg"
         },
-        "database-light": {
+        "database-light-yellow": {
             "iconPath": "./svgs/light-mono/database-yellow.svg"
         },
-        "_code_vb-light": {
+        "_code_vb-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_vb-darkblue.svg"
         },
-        "_toml-light": {
+        "_toml-light-red": {
             "iconPath": "./svgs/light-mono/_toml-red.svg"
         },
-        "_code_php-fill-light": {
+        "_code_php-fill-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_php-fill-darkblue.svg"
         },
-        "description-light": {
-            "iconPath": "./svgs/light-mono/description-darkblue.svg"
+        "description-light-red": {
+            "iconPath": "./svgs/light-mono/description-red.svg"
         },
-        "sticky_note_2-light": {
+        "sticky_note_2-light-yellow": {
             "iconPath": "./svgs/light-mono/sticky_note_2-yellow.svg"
         },
-        "movie-light": {
+        "movie-light-pink": {
             "iconPath": "./svgs/light-mono/movie-pink.svg"
         },
-        "slab_serif-light": {
+        "slab_serif-light-purple": {
             "iconPath": "./svgs/light-mono/slab_serif-purple.svg"
         },
-        "key-light": {
+        "key-light-purple": {
             "iconPath": "./svgs/light-mono/key-purple.svg"
         },
-        "_code_go-light": {
+        "description-light-darkblue": {
+            "iconPath": "./svgs/light-mono/description-darkblue.svg"
+        },
+        "_code_go-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_go-darkblue.svg"
         },
-        "_vector_box-light": {
+        "_vector_box-light-green": {
             "iconPath": "./svgs/light-mono/_vector_box-green.svg"
         },
-        "_code_csharp-fill-light": {
+        "_code_csharp-fill-light-purple": {
             "iconPath": "./svgs/light-mono/_code_csharp-fill-purple.svg"
         },
-        "_code_hs-light": {
+        "_code_hs-light-purple": {
             "iconPath": "./svgs/light-mono/_code_hs-purple.svg"
         },
-        "_code_java-fill-light": {
+        "_code_java-fill-light-orange": {
             "iconPath": "./svgs/light-mono/_code_java-fill-orange.svg"
         },
-        "_code_java_box-light": {
+        "_code_java_box-light-orange": {
             "iconPath": "./svgs/light-mono/_code_java_box-orange.svg"
         },
-        "folder_zip-light": {
+        "folder_zip-light-fg2": {
             "iconPath": "./svgs/light-mono/folder_zip-fg2.svg"
         },
-        "_code_xaml-fill-light": {
+        "_code_xaml-fill-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_xaml-fill-darkblue.svg"
         },
-        "article-light": {
+        "article-light-grey": {
             "iconPath": "./svgs/light-mono/article-grey.svg"
         },
-        "copyright-light": {
+        "copyright-light-yellow": {
             "iconPath": "./svgs/light-mono/copyright-yellow.svg"
         },
-        "attribution-light": {
+        "attribution-light-yellow": {
             "iconPath": "./svgs/light-mono/attribution-yellow.svg"
         },
-        "link-light": {
+        "link-light-darkblue": {
             "iconPath": "./svgs/light-mono/link-darkblue.svg"
         },
-        "_presentation-light": {
+        "_presentation-light-orange": {
             "iconPath": "./svgs/light-mono/_presentation-orange.svg"
         },
-        "_code_lua-light": {
+        "_code_lua-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_lua-darkblue.svg"
         },
-        "music_note-light": {
+        "music_note-light-pink": {
             "iconPath": "./svgs/light-mono/music_note-pink.svg"
         },
-        "info-light": {
+        "info-light-orange": {
             "iconPath": "./svgs/light-mono/info-orange.svg"
         },
-        "_tex-light": {
+        "_tex-light-green": {
             "iconPath": "./svgs/light-mono/_tex-green.svg"
         },
-        "_code_kotlin-fill-light": {
+        "_code_kotlin-fill-light-purple": {
             "iconPath": "./svgs/light-mono/_code_kotlin-fill-purple.svg"
         },
-        "_code_qml-fill-light": {
+        "_code_qml-fill-light-green": {
             "iconPath": "./svgs/light-mono/_code_qml-fill-green.svg"
         },
-        "_book_code-light": {
+        "_book_code-light-orange": {
             "iconPath": "./svgs/light-mono/_book_code-orange.svg"
         },
-        "diamond-light": {
+        "diamond-light-red": {
             "iconPath": "./svgs/light-mono/diamond-red.svg"
         },
-        "settings_applications-light": {
+        "settings_applications-light-grey": {
             "iconPath": "./svgs/light-mono/settings_applications-grey.svg"
         },
-        "deployed_code-light": {
+        "deployed_code-light-grey": {
             "iconPath": "./svgs/light-mono/deployed_code-grey.svg"
         },
-        "code_xml-light": {
+        "code_xml-light-orange": {
             "iconPath": "./svgs/light-mono/code_xml-orange.svg"
         },
-        "android-light": {
+        "android-light-green": {
             "iconPath": "./svgs/light-mono/android-green.svg"
         },
-        "_file_diff-light": {
+        "_file_diff-light-pink": {
             "iconPath": "./svgs/light-mono/_file_diff-pink.svg"
         },
-        "arrow_selector_tool-light": {
+        "arrow_selector_tool-light-green": {
             "iconPath": "./svgs/light-mono/arrow_selector_tool-green.svg"
         },
-        "gif_box-light": {
+        "gif_box-light-green": {
             "iconPath": "./svgs/light-mono/gif_box-green.svg"
         },
-        "apk_document-light": {
+        "apk_document-light-green": {
             "iconPath": "./svgs/light-mono/apk_document-green.svg"
         },
-        "check_circle-light": {
+        "check_circle-light-orange": {
             "iconPath": "./svgs/light-mono/check_circle-orange.svg"
         },
-        "subtitles-light": {
+        "subtitles-light-grey": {
             "iconPath": "./svgs/light-mono/subtitles-grey.svg"
         },
-        "web-light": {
+        "web-light-orange": {
             "iconPath": "./svgs/light-mono/web-orange.svg"
         },
-        "mail-light": {
+        "mail-light-darkblue": {
             "iconPath": "./svgs/light-mono/mail-darkblue.svg"
         },
-        "downloading-light": {
+        "downloading-light-fg2": {
             "iconPath": "./svgs/light-mono/downloading-fg2.svg"
         },
-        "_file_3d-light": {
+        "_file_3d-light-yellow": {
             "iconPath": "./svgs/light-mono/_file_3d-yellow.svg"
         },
-        "album-light": {
+        "album-light-grey": {
             "iconPath": "./svgs/light-mono/album-grey.svg"
         },
-        "language-light": {
+        "language-light-orange": {
             "iconPath": "./svgs/light-mono/language-orange.svg"
         },
-        "_git_branch-light": {
+        "_git_branch-light-pink": {
             "iconPath": "./svgs/light-mono/_git_branch-pink.svg"
         },
-        "visibility_off-light": {
+        "visibility_off-light-grey": {
             "iconPath": "./svgs/light-mono/visibility_off-grey.svg"
         },
-        "draft-dark": {
+        "draft-dark-fg2": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
         },
-        "folder-dark": {
+        "folder-dark-fg2": {
             "iconPath": "./svgs/dark-mono/folder-fg2.svg"
         },
-        "folder_open-dark": {
+        "folder_open-dark-lightblue": {
             "iconPath": "./svgs/dark-mono/folder_open-lightblue.svg"
         },
-        "data_object-dark": {
+        "data_object-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/data_object-darkblue.svg"
         },
-        "_code_html-dark": {
+        "_code_html-dark-orange": {
             "iconPath": "./svgs/dark-mono/_code_html-orange.svg"
         },
-        "markdown-dark": {
+        "markdown-dark-orange": {
             "iconPath": "./svgs/dark-mono/markdown-orange.svg"
         },
-        "_file_shellscript-dark": {
+        "_file_shellscript-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_file_shellscript-darkblue.svg"
         },
-        "image-dark": {
+        "image-dark-green": {
             "iconPath": "./svgs/dark-mono/image-green.svg"
         },
-        "_code_c-dark": {
+        "_code_c-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_c-darkblue.svg"
         },
-        "_c_plus_plus-dark": {
+        "_c_plus_plus-dark-darkblue": {
+            "iconPath": "./svgs/dark-mono/_c_plus_plus-darkblue.svg"
+        },
+        "_c_plus_plus-dark-purple": {
             "iconPath": "./svgs/dark-mono/_c_plus_plus-purple.svg"
         },
-        "_yaml-dark": {
+        "_yaml-dark-yellow": {
             "iconPath": "./svgs/dark-mono/_yaml-yellow.svg"
         },
-        "_code_css-fill-dark": {
+        "_code_css-fill-dark-purple": {
             "iconPath": "./svgs/dark-mono/_code_css-fill-purple.svg"
         },
-        "_code_js-fill-dark": {
+        "_code_js-fill-dark-yellow": {
             "iconPath": "./svgs/dark-mono/_code_js-fill-yellow.svg"
         },
-        "_code_js_map-fill-dark": {
+        "_code_js_map-fill-dark-yellow": {
             "iconPath": "./svgs/dark-mono/_code_js_map-fill-yellow.svg"
         },
-        "_code_ts-fill-dark": {
+        "_code_ts-fill-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_ts-fill-darkblue.svg"
         },
-        "_code_ts-dark": {
+        "_code_ts-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_ts-darkblue.svg"
         },
-        "_spreadsheet-dark": {
+        "_spreadsheet-dark-green": {
             "iconPath": "./svgs/dark-mono/_spreadsheet-green.svg"
         },
-        "csv-dark": {
+        "csv-dark-green": {
             "iconPath": "./svgs/dark-mono/csv-green.svg"
         },
-        "tsv-dark": {
+        "tsv-dark-green": {
             "iconPath": "./svgs/dark-mono/tsv-green.svg"
         },
-        "database-dark": {
+        "database-dark-yellow": {
             "iconPath": "./svgs/dark-mono/database-yellow.svg"
         },
-        "_code_vb-dark": {
+        "_code_vb-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_vb-darkblue.svg"
         },
-        "_toml-dark": {
+        "_toml-dark-red": {
             "iconPath": "./svgs/dark-mono/_toml-red.svg"
         },
-        "_code_php-fill-dark": {
+        "_code_php-fill-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_php-fill-darkblue.svg"
         },
-        "description-dark": {
-            "iconPath": "./svgs/dark-mono/description-darkblue.svg"
+        "description-dark-red": {
+            "iconPath": "./svgs/dark-mono/description-red.svg"
         },
-        "sticky_note_2-dark": {
+        "sticky_note_2-dark-yellow": {
             "iconPath": "./svgs/dark-mono/sticky_note_2-yellow.svg"
         },
-        "movie-dark": {
+        "movie-dark-pink": {
             "iconPath": "./svgs/dark-mono/movie-pink.svg"
         },
-        "slab_serif-dark": {
+        "slab_serif-dark-purple": {
             "iconPath": "./svgs/dark-mono/slab_serif-purple.svg"
         },
-        "key-dark": {
+        "key-dark-purple": {
             "iconPath": "./svgs/dark-mono/key-purple.svg"
         },
-        "_code_go-dark": {
+        "description-dark-darkblue": {
+            "iconPath": "./svgs/dark-mono/description-darkblue.svg"
+        },
+        "_code_go-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_go-darkblue.svg"
         },
-        "_vector_box-dark": {
+        "_vector_box-dark-green": {
             "iconPath": "./svgs/dark-mono/_vector_box-green.svg"
         },
-        "_code_csharp-fill-dark": {
+        "_code_csharp-fill-dark-purple": {
             "iconPath": "./svgs/dark-mono/_code_csharp-fill-purple.svg"
         },
-        "_code_hs-dark": {
+        "_code_hs-dark-purple": {
             "iconPath": "./svgs/dark-mono/_code_hs-purple.svg"
         },
-        "_code_java-fill-dark": {
+        "_code_java-fill-dark-orange": {
             "iconPath": "./svgs/dark-mono/_code_java-fill-orange.svg"
         },
-        "_code_java_box-dark": {
+        "_code_java_box-dark-orange": {
             "iconPath": "./svgs/dark-mono/_code_java_box-orange.svg"
         },
-        "folder_zip-dark": {
+        "folder_zip-dark-fg2": {
             "iconPath": "./svgs/dark-mono/folder_zip-fg2.svg"
         },
-        "_code_xaml-fill-dark": {
+        "_code_xaml-fill-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_xaml-fill-darkblue.svg"
         },
-        "article-dark": {
+        "article-dark-grey": {
             "iconPath": "./svgs/dark-mono/article-grey.svg"
         },
-        "copyright-dark": {
+        "copyright-dark-yellow": {
             "iconPath": "./svgs/dark-mono/copyright-yellow.svg"
         },
-        "attribution-dark": {
+        "attribution-dark-yellow": {
             "iconPath": "./svgs/dark-mono/attribution-yellow.svg"
         },
-        "link-dark": {
+        "link-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/link-darkblue.svg"
         },
-        "_presentation-dark": {
+        "_presentation-dark-orange": {
             "iconPath": "./svgs/dark-mono/_presentation-orange.svg"
         },
-        "_code_lua-dark": {
+        "_code_lua-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_lua-darkblue.svg"
         },
-        "music_note-dark": {
+        "music_note-dark-pink": {
             "iconPath": "./svgs/dark-mono/music_note-pink.svg"
         },
-        "info-dark": {
+        "info-dark-orange": {
             "iconPath": "./svgs/dark-mono/info-orange.svg"
         },
-        "_tex-dark": {
+        "_tex-dark-green": {
             "iconPath": "./svgs/dark-mono/_tex-green.svg"
         },
-        "_code_kotlin-fill-dark": {
+        "_code_kotlin-fill-dark-purple": {
             "iconPath": "./svgs/dark-mono/_code_kotlin-fill-purple.svg"
         },
-        "_code_qml-fill-dark": {
+        "_code_qml-fill-dark-green": {
             "iconPath": "./svgs/dark-mono/_code_qml-fill-green.svg"
         },
-        "_book_code-dark": {
+        "_book_code-dark-orange": {
             "iconPath": "./svgs/dark-mono/_book_code-orange.svg"
         },
-        "diamond-dark": {
+        "diamond-dark-red": {
             "iconPath": "./svgs/dark-mono/diamond-red.svg"
         },
-        "settings_applications-dark": {
+        "settings_applications-dark-grey": {
             "iconPath": "./svgs/dark-mono/settings_applications-grey.svg"
         },
-        "deployed_code-dark": {
+        "deployed_code-dark-grey": {
             "iconPath": "./svgs/dark-mono/deployed_code-grey.svg"
         },
-        "code_xml-dark": {
+        "code_xml-dark-orange": {
             "iconPath": "./svgs/dark-mono/code_xml-orange.svg"
         },
-        "android-dark": {
+        "android-dark-green": {
             "iconPath": "./svgs/dark-mono/android-green.svg"
         },
-        "_file_diff-dark": {
+        "_file_diff-dark-pink": {
             "iconPath": "./svgs/dark-mono/_file_diff-pink.svg"
         },
-        "arrow_selector_tool-dark": {
+        "arrow_selector_tool-dark-green": {
             "iconPath": "./svgs/dark-mono/arrow_selector_tool-green.svg"
         },
-        "gif_box-dark": {
+        "gif_box-dark-green": {
             "iconPath": "./svgs/dark-mono/gif_box-green.svg"
         },
-        "apk_document-dark": {
+        "apk_document-dark-green": {
             "iconPath": "./svgs/dark-mono/apk_document-green.svg"
         },
-        "check_circle-dark": {
+        "check_circle-dark-orange": {
             "iconPath": "./svgs/dark-mono/check_circle-orange.svg"
         },
-        "subtitles-dark": {
+        "subtitles-dark-grey": {
             "iconPath": "./svgs/dark-mono/subtitles-grey.svg"
         },
-        "web-dark": {
+        "web-dark-orange": {
             "iconPath": "./svgs/dark-mono/web-orange.svg"
         },
-        "mail-dark": {
+        "mail-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/mail-darkblue.svg"
         },
-        "downloading-dark": {
+        "downloading-dark-fg2": {
             "iconPath": "./svgs/dark-mono/downloading-fg2.svg"
         },
-        "_file_3d-dark": {
+        "_file_3d-dark-yellow": {
             "iconPath": "./svgs/dark-mono/_file_3d-yellow.svg"
         },
-        "album-dark": {
+        "album-dark-grey": {
             "iconPath": "./svgs/dark-mono/album-grey.svg"
         },
-        "language-dark": {
+        "language-dark-orange": {
             "iconPath": "./svgs/dark-mono/language-orange.svg"
         },
-        "_git_branch-dark": {
+        "_git_branch-dark-pink": {
             "iconPath": "./svgs/dark-mono/_git_branch-pink.svg"
         },
-        "visibility_off-dark": {
+        "visibility_off-dark-grey": {
             "iconPath": "./svgs/dark-mono/visibility_off-grey.svg"
         }
     }

@@ -1,11 +1,13 @@
 import { writeFile } from "node:fs/promises";
 import defs from "./icon-defs.json" with { type: "json" };
 
+const getIconId = (def, mode) => `${def.svg}-${mode}-${def.colour}`;
+
 const [colourIconDefs, monoIconDefs] = ["", "-mono"].map(type =>
     Object.fromEntries(
         ["light", "dark"].flatMap(mode =>
             defs.map(d => [
-                `${d.svg}-${mode}`,
+                getIconId(d, mode),
                 { iconPath: `./svgs/${mode}${type}/${d.svg}-${d.colour}.svg` }
             ])
         )
@@ -14,10 +16,11 @@ const [colourIconDefs, monoIconDefs] = ["", "-mono"].map(type =>
 
 const [lightMapping, darkMapping] = ["light", "dark"].map(mode => ({
     ...Object.fromEntries(
-        ["file", "folder", "folderExpanded"].map(k => [
-            k,
-            `${defs.find(d => d.purpose == k).svg}-${mode}`
-        ])
+        ["file", "folder", "folderExpanded"].map(k => {
+            const def = defs.find(d => d.purpose == k);
+            if (!def) throw new Error(`${k} missing`);
+            return [k, getIconId(def, mode)];
+        })
     ),
     ...Object.fromEntries(
         ["fileNames", "fileExtensions", "languageIds"].map(k => [
@@ -26,7 +29,7 @@ const [lightMapping, darkMapping] = ["light", "dark"].map(mode => ({
                 defs.flatMap(d =>
                     (Array.isArray(d.purpose[k]) ? d.purpose[k] : []).map(f => [
                         f,
-                        `${d.svg}-${mode}`
+                        getIconId(d, mode)
                     ])
                 )
             )
