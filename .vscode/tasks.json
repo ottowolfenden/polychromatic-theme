@@ -19,7 +19,7 @@
             "label": "Publish release",
             "type": "process",
             "command": "bash",
-            "args": ["-c", "npm run release"],
+            "args": ["-c", "npm run release -- ${input:release}"],
             "problemMatcher": []
         },
         {
@@ -58,6 +58,22 @@
                 "separator": " ",
                 "options": [
                     { "label": "Fetch base Material Symbols SVGs", "value": "--fetch-base" }
+                ],
+                "default": ""
+            }
+        },
+        {
+            "id": "release",
+            "type": "command",
+            "command": "extension.commandvariable.pickStringRemember",
+            "args": {
+                "description": "",
+                "key": "release",
+                "separator": " ",
+                "options": [
+                    { "label": "Patch", "value": "patch" },
+                    { "label": "Minor", "value": "minor" },
+                    { "label": "Major", "value": "major" }
                 ],
                 "default": ""
             }
