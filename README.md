@@ -39,13 +39,12 @@ On first install, the theme should be set automatically, but if this fails, laun
 Or click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme" to set each theme individually. There is a light and dark colour theme, a colour and monochrome file icon theme and one product icon theme available.
 
 ## Screenshots
-<img src="screenshots/dark.webp" alt="dark theme">
-<img src="screenshots/light.webp" alt="light theme">
+The screenshots below are examples of the theme applied (scaled up so they are easier to view).
 
-## Future Improvements
-
-- The current file icon theme currently has a mix of material symbols icons from [Material Theme Icons](https://github.com/kd3n1z/vsc-material-theme-icons). In future all the file icons will be from [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended). There will be a monochrome file icon theme and colour file icon theme (generated with scripts using SVGs directly from [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended)). Only two themes will be needed as the schema allows for light and dark icons to be defined in the same file.
-- The colour theme is currently difficult to maintain as every change must be applied to both, so in future there will be a solution that allows one theme definition to apply to both, and also the ability to override in each theme.
+<img src="screenshots/1-dark.webp" alt="search html in dark theme">
+<img src="screenshots/1-light.webp" alt="search html in light theme">
+<img src="screenshots/2-dark.webp" alt="explorer typescript dark theme">
+<img src="screenshots/2-light.webp" alt="explorer typescript light theme">
 
 ## Credit
 - Colour scheme for dark theme originally from [Material Theme](https://github.com/t3dotgg/vsc-material-but-i-wont-sue-you) (specifically Material Theme Darker).
