@@ -264,6 +264,11 @@
         "purpose": { "fileExtensions": ["hs"], "languageIds": "haskell" }
     },
     {
+        "svg": "_code_hs",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["cabal"] }
+    },
+    {
         "svg": "_code_java-fill",
         "colour": "orange",
         "purpose": { "fileExtensions": ["java", "jsp"], "languageIds": ["java"] }
@@ -397,6 +402,11 @@
         "purpose": { "fileExtensions": ["erb", "lock", "rb"], "languageIds": ["ruby"] }
     },
     {
+        "svg": "diamond-fill",
+        "colour": "red",
+        "purpose": { "fileExtensions": ["rails"] }
+    },
+    {
         "svg": "settings_applications",
         "colour": "grey",
         "purpose": {
@@ -411,7 +421,16 @@
                 "ini",
                 "list"
             ],
-            "fileNames": [".editorconfig", ".firebaserc", ".shellcheckrc"]
+            "fileNames": [
+                ".editorconfig",
+                ".firebaserc",
+                ".shellcheckrc",
+                ".npmrc",
+                ".nvmrc",
+                ".stylelintrc",
+                ".yarnrc",
+                "postcssrc"
+            ]
         }
     },
     {
@@ -630,5 +649,40 @@
         "svg": "desktop_windows",
         "colour": "grey",
         "purpose": { "fileExtensions": ["desktop"] }
+    },
+    {
+        "svg": "_atom",
+        "colour": "yellow",
+        "purpose": { "fileExtensions": ["jsx"], "languageIds": ["javascriptreact"] }
+    },
+    {
+        "svg": "_atom",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["tsx"], "languageIds": ["typescriptreact"] }
+    },
+    {
+        "svg": "_code_python",
+        "colour": "lightblue",
+        "purpose": { "fileExtensions": ["py"], "languageIds": ["python"] }
+    },
+    {
+        "svg": "_code_asm",
+        "colour": "darkblue",
+        "purpose": {
+            "fileExtensions": [
+                "a51",
+                "aea",
+                "agc",
+                "ags",
+                "argus",
+                "asm",
+                "binsource",
+                "inc",
+                "mitigus",
+                "ms",
+                "nasm",
+                "s"
+            ]
+        }
     }
 ]

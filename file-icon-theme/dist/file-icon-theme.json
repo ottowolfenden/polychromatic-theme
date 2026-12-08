@@ -28,6 +28,11 @@
         ".editorconfig": "settings_applications-dark-grey",
         ".firebaserc": "settings_applications-dark-grey",
         ".shellcheckrc": "settings_applications-dark-grey",
+        ".npmrc": "settings_applications-dark-grey",
+        ".nvmrc": "settings_applications-dark-grey",
+        ".stylelintrc": "settings_applications-dark-grey",
+        ".yarnrc": "settings_applications-dark-grey",
+        "postcssrc": "settings_applications-dark-grey",
         ".htaccess": "code_xml-dark-orange",
         "androidmanifest.xml": "android-dark-green",
         ".mailmap": "mail-dark-darkblue",
@@ -205,6 +210,7 @@
         "cs": "_code_csharp-fill-dark-purple",
         "csx": "_code_csharp-fill-dark-purple",
         "hs": "_code_hs-dark-purple",
+        "cabal": "_code_hs-dark-darkblue",
         "java": "_code_java-fill-dark-orange",
         "jsp": "_code_java-fill-dark-orange",
         "jar": "_code_java_box-dark-orange",
@@ -255,6 +261,7 @@
         "erb": "diamond-dark-red",
         "lock": "diamond-dark-red",
         "rb": "diamond-dark-red",
+        "rails": "diamond-fill-dark-red",
         "conf": "settings_applications-dark-grey",
         "config": "settings_applications-dark-grey",
         "cfg": "settings_applications-dark-grey",
@@ -348,7 +355,22 @@
         "patch": "_git_box-dark-pink",
         "rs": "_code_rust-dark-orange",
         "jl": "workspaces-fill-dark-pink",
-        "desktop": "desktop_windows-dark-grey"
+        "desktop": "desktop_windows-dark-grey",
+        "jsx": "_atom-dark-yellow",
+        "tsx": "_atom-dark-darkblue",
+        "py": "_code_python-dark-lightblue",
+        "a51": "_code_asm-dark-darkblue",
+        "aea": "_code_asm-dark-darkblue",
+        "agc": "_code_asm-dark-darkblue",
+        "ags": "_code_asm-dark-darkblue",
+        "argus": "_code_asm-dark-darkblue",
+        "asm": "_code_asm-dark-darkblue",
+        "binsource": "_code_asm-dark-darkblue",
+        "inc": "_code_asm-dark-darkblue",
+        "mitigus": "_code_asm-dark-darkblue",
+        "ms": "_code_asm-dark-darkblue",
+        "nasm": "_code_asm-dark-darkblue",
+        "s": "_code_asm-dark-darkblue"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -382,7 +404,10 @@
         "ignore": "visibility_off-dark-grey",
         "dotenv": "page_info-dark-grey",
         "rust": "_code_rust-dark-orange",
-        "julia": "workspaces-fill-dark-pink"
+        "julia": "workspaces-fill-dark-pink",
+        "javascriptreact": "_atom-dark-yellow",
+        "typescriptreact": "_atom-dark-darkblue",
+        "python": "_code_python-dark-lightblue"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -413,6 +438,11 @@
             ".editorconfig": "settings_applications-light-grey",
             ".firebaserc": "settings_applications-light-grey",
             ".shellcheckrc": "settings_applications-light-grey",
+            ".npmrc": "settings_applications-light-grey",
+            ".nvmrc": "settings_applications-light-grey",
+            ".stylelintrc": "settings_applications-light-grey",
+            ".yarnrc": "settings_applications-light-grey",
+            "postcssrc": "settings_applications-light-grey",
             ".htaccess": "code_xml-light-orange",
             "androidmanifest.xml": "android-light-green",
             ".mailmap": "mail-light-darkblue",
@@ -590,6 +620,7 @@
             "cs": "_code_csharp-fill-light-purple",
             "csx": "_code_csharp-fill-light-purple",
             "hs": "_code_hs-light-purple",
+            "cabal": "_code_hs-light-darkblue",
             "java": "_code_java-fill-light-orange",
             "jsp": "_code_java-fill-light-orange",
             "jar": "_code_java_box-light-orange",
@@ -640,6 +671,7 @@
             "erb": "diamond-light-red",
             "lock": "diamond-light-red",
             "rb": "diamond-light-red",
+            "rails": "diamond-fill-light-red",
             "conf": "settings_applications-light-grey",
             "config": "settings_applications-light-grey",
             "cfg": "settings_applications-light-grey",
@@ -733,7 +765,22 @@
             "patch": "_git_box-light-pink",
             "rs": "_code_rust-light-orange",
             "jl": "workspaces-fill-light-pink",
-            "desktop": "desktop_windows-light-grey"
+            "desktop": "desktop_windows-light-grey",
+            "jsx": "_atom-light-yellow",
+            "tsx": "_atom-light-darkblue",
+            "py": "_code_python-light-lightblue",
+            "a51": "_code_asm-light-darkblue",
+            "aea": "_code_asm-light-darkblue",
+            "agc": "_code_asm-light-darkblue",
+            "ags": "_code_asm-light-darkblue",
+            "argus": "_code_asm-light-darkblue",
+            "asm": "_code_asm-light-darkblue",
+            "binsource": "_code_asm-light-darkblue",
+            "inc": "_code_asm-light-darkblue",
+            "mitigus": "_code_asm-light-darkblue",
+            "ms": "_code_asm-light-darkblue",
+            "nasm": "_code_asm-light-darkblue",
+            "s": "_code_asm-light-darkblue"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -767,7 +814,10 @@
             "ignore": "visibility_off-light-grey",
             "dotenv": "page_info-light-grey",
             "rust": "_code_rust-light-orange",
-            "julia": "workspaces-fill-light-pink"
+            "julia": "workspaces-fill-light-pink",
+            "javascriptreact": "_atom-light-yellow",
+            "typescriptreact": "_atom-light-darkblue",
+            "python": "_code_python-light-lightblue"
         }
     },
     "iconDefinitions": {
@@ -870,6 +920,9 @@
         "_code_hs-light-purple": {
             "iconPath": "./svgs/light/_code_hs-purple.svg"
         },
+        "_code_hs-light-darkblue": {
+            "iconPath": "./svgs/light/_code_hs-darkblue.svg"
+        },
         "_code_java-fill-light-orange": {
             "iconPath": "./svgs/light/_code_java-fill-orange.svg"
         },
@@ -923,6 +976,9 @@
         },
         "diamond-light-red": {
             "iconPath": "./svgs/light/diamond-red.svg"
+        },
+        "diamond-fill-light-red": {
+            "iconPath": "./svgs/light/diamond-fill-red.svg"
         },
         "settings_applications-light-grey": {
             "iconPath": "./svgs/light/settings_applications-grey.svg"
@@ -989,6 +1045,18 @@
         },
         "desktop_windows-light-grey": {
             "iconPath": "./svgs/light/desktop_windows-grey.svg"
+        },
+        "_atom-light-yellow": {
+            "iconPath": "./svgs/light/_atom-yellow.svg"
+        },
+        "_atom-light-darkblue": {
+            "iconPath": "./svgs/light/_atom-darkblue.svg"
+        },
+        "_code_python-light-lightblue": {
+            "iconPath": "./svgs/light/_code_python-lightblue.svg"
+        },
+        "_code_asm-light-darkblue": {
+            "iconPath": "./svgs/light/_code_asm-darkblue.svg"
         },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
@@ -1089,6 +1157,9 @@
         "_code_hs-dark-purple": {
             "iconPath": "./svgs/dark/_code_hs-purple.svg"
         },
+        "_code_hs-dark-darkblue": {
+            "iconPath": "./svgs/dark/_code_hs-darkblue.svg"
+        },
         "_code_java-fill-dark-orange": {
             "iconPath": "./svgs/dark/_code_java-fill-orange.svg"
         },
@@ -1142,6 +1213,9 @@
         },
         "diamond-dark-red": {
             "iconPath": "./svgs/dark/diamond-red.svg"
+        },
+        "diamond-fill-dark-red": {
+            "iconPath": "./svgs/dark/diamond-fill-red.svg"
         },
         "settings_applications-dark-grey": {
             "iconPath": "./svgs/dark/settings_applications-grey.svg"
@@ -1208,6 +1282,18 @@
         },
         "desktop_windows-dark-grey": {
             "iconPath": "./svgs/dark/desktop_windows-grey.svg"
+        },
+        "_atom-dark-yellow": {
+            "iconPath": "./svgs/dark/_atom-yellow.svg"
+        },
+        "_atom-dark-darkblue": {
+            "iconPath": "./svgs/dark/_atom-darkblue.svg"
+        },
+        "_code_python-dark-lightblue": {
+            "iconPath": "./svgs/dark/_code_python-lightblue.svg"
+        },
+        "_code_asm-dark-darkblue": {
+            "iconPath": "./svgs/dark/_code_asm-darkblue.svg"
         }
     }
 }
