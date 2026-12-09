@@ -83,6 +83,7 @@
         "md.rendered": "markdown-dark-orange",
         "md": "markdown-dark-orange",
         "rst": "markdown-dark-orange",
+        "mdx": "markdown-fill-dark-purple",
         "awk": "terminal-dark-lightblue",
         "bash": "terminal-dark-lightblue",
         "bat": "terminal-dark-lightblue",
@@ -160,7 +161,7 @@
         "toml": "_toml-dark-red",
         "php": "_code_php-fill-dark-darkblue",
         "pdf": "description-dark-red",
-        "note": "sticky_note_2-dark-yellow",
+        "note": "sticky_note_2-dark-grey",
         "avi": "movie-dark-pink",
         "flv": "movie-dark-pink",
         "m2v": "movie-dark-pink",
@@ -229,7 +230,7 @@
         "zip": "folder_zip-dark-grey",
         "xaml": "_code_xaml-fill-dark-darkblue",
         "txt": "article-dark-grey",
-        "url": "link-dark-darkblue",
+        "url": "link-dark-grey",
         "pot": "_presentation-dark-orange",
         "potm": "_presentation-dark-orange",
         "potx": "_presentation-dark-orange",
@@ -371,7 +372,14 @@
         "ms": "_code_asm-dark-darkblue",
         "nasm": "_code_asm-dark-darkblue",
         "s": "_code_asm-dark-darkblue",
-        "r": "_code_r-dark-darkblue"
+        "r": "_code_r-dark-darkblue",
+        "proto": "_protobuf-dark-lightblue",
+        "pbtxt": "_protobuf-dark-lightblue",
+        "textproto": "_protobuf-dark-lightblue",
+        "prototxt": "_protobuf-dark-lightblue",
+        "binpb": "_protobuf-dark-grey",
+        "desc": "_protobuf-dark-grey",
+        "protoset": "_protobuf-dark-grey"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -388,9 +396,13 @@
         "css": "_code_css-fill-dark-purple",
         "javascript": "_code_js-fill-dark-yellow",
         "typescript": "_code_ts-fill-dark-darkblue",
+        "sql": "database-dark-yellow",
+        "vb": "_code_vb-dark-darkblue",
+        "toml": "_toml-dark-red",
         "php": "_code_php-fill-dark-darkblue",
         "go": "_code_go-dark-darkblue",
         "csharp": "_code_csharp-fill-dark-purple",
+        "haskell": "_code_hs-dark-purple",
         "java": "_code_java-fill-dark-orange",
         "plaintext": "article-dark-grey",
         "lua": "_code_lua-dark-darkblue",
@@ -408,7 +420,9 @@
         "julia": "workspaces-fill-dark-pink",
         "javascriptreact": "_atom-dark-yellow",
         "typescriptreact": "_atom-dark-darkblue",
-        "python": "_code_python-dark-lightblue"
+        "python": "_code_python-dark-lightblue",
+        "r": "_code_r-dark-darkblue",
+        "proto3": "_protobuf-dark-lightblue"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -494,6 +508,7 @@
             "md.rendered": "markdown-light-orange",
             "md": "markdown-light-orange",
             "rst": "markdown-light-orange",
+            "mdx": "markdown-fill-light-purple",
             "awk": "terminal-light-lightblue",
             "bash": "terminal-light-lightblue",
             "bat": "terminal-light-lightblue",
@@ -571,7 +586,7 @@
             "toml": "_toml-light-red",
             "php": "_code_php-fill-light-darkblue",
             "pdf": "description-light-red",
-            "note": "sticky_note_2-light-yellow",
+            "note": "sticky_note_2-light-grey",
             "avi": "movie-light-pink",
             "flv": "movie-light-pink",
             "m2v": "movie-light-pink",
@@ -640,7 +655,7 @@
             "zip": "folder_zip-light-grey",
             "xaml": "_code_xaml-fill-light-darkblue",
             "txt": "article-light-grey",
-            "url": "link-light-darkblue",
+            "url": "link-light-grey",
             "pot": "_presentation-light-orange",
             "potm": "_presentation-light-orange",
             "potx": "_presentation-light-orange",
@@ -782,7 +797,14 @@
             "ms": "_code_asm-light-darkblue",
             "nasm": "_code_asm-light-darkblue",
             "s": "_code_asm-light-darkblue",
-            "r": "_code_r-light-darkblue"
+            "r": "_code_r-light-darkblue",
+            "proto": "_protobuf-light-lightblue",
+            "pbtxt": "_protobuf-light-lightblue",
+            "textproto": "_protobuf-light-lightblue",
+            "prototxt": "_protobuf-light-lightblue",
+            "binpb": "_protobuf-light-grey",
+            "desc": "_protobuf-light-grey",
+            "protoset": "_protobuf-light-grey"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -799,9 +821,13 @@
             "css": "_code_css-fill-light-purple",
             "javascript": "_code_js-fill-light-yellow",
             "typescript": "_code_ts-fill-light-darkblue",
+            "sql": "database-light-yellow",
+            "vb": "_code_vb-light-darkblue",
+            "toml": "_toml-light-red",
             "php": "_code_php-fill-light-darkblue",
             "go": "_code_go-light-darkblue",
             "csharp": "_code_csharp-fill-light-purple",
+            "haskell": "_code_hs-light-purple",
             "java": "_code_java-fill-light-orange",
             "plaintext": "article-light-grey",
             "lua": "_code_lua-light-darkblue",
@@ -819,7 +845,9 @@
             "julia": "workspaces-fill-light-pink",
             "javascriptreact": "_atom-light-yellow",
             "typescriptreact": "_atom-light-darkblue",
-            "python": "_code_python-light-lightblue"
+            "python": "_code_python-light-lightblue",
+            "r": "_code_r-light-darkblue",
+            "proto3": "_protobuf-light-lightblue"
         }
     },
     "iconDefinitions": {
@@ -840,6 +868,9 @@
         },
         "markdown-light-orange": {
             "iconPath": "./svgs/light/markdown-orange.svg"
+        },
+        "markdown-fill-light-purple": {
+            "iconPath": "./svgs/light/markdown-fill-purple.svg"
         },
         "terminal-light-lightblue": {
             "iconPath": "./svgs/light/terminal-lightblue.svg"
@@ -895,8 +926,8 @@
         "description-light-red": {
             "iconPath": "./svgs/light/description-red.svg"
         },
-        "sticky_note_2-light-yellow": {
-            "iconPath": "./svgs/light/sticky_note_2-yellow.svg"
+        "sticky_note_2-light-grey": {
+            "iconPath": "./svgs/light/sticky_note_2-grey.svg"
         },
         "movie-light-pink": {
             "iconPath": "./svgs/light/movie-pink.svg"
@@ -946,8 +977,8 @@
         "attribution-light-yellow": {
             "iconPath": "./svgs/light/attribution-yellow.svg"
         },
-        "link-light-darkblue": {
-            "iconPath": "./svgs/light/link-darkblue.svg"
+        "link-light-grey": {
+            "iconPath": "./svgs/light/link-grey.svg"
         },
         "_presentation-light-orange": {
             "iconPath": "./svgs/light/_presentation-orange.svg"
@@ -1063,6 +1094,12 @@
         "_code_r-light-darkblue": {
             "iconPath": "./svgs/light/_code_r-darkblue.svg"
         },
+        "_protobuf-light-lightblue": {
+            "iconPath": "./svgs/light/_protobuf-lightblue.svg"
+        },
+        "_protobuf-light-grey": {
+            "iconPath": "./svgs/light/_protobuf-grey.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1080,6 +1117,9 @@
         },
         "markdown-dark-orange": {
             "iconPath": "./svgs/dark/markdown-orange.svg"
+        },
+        "markdown-fill-dark-purple": {
+            "iconPath": "./svgs/dark/markdown-fill-purple.svg"
         },
         "terminal-dark-lightblue": {
             "iconPath": "./svgs/dark/terminal-lightblue.svg"
@@ -1135,8 +1175,8 @@
         "description-dark-red": {
             "iconPath": "./svgs/dark/description-red.svg"
         },
-        "sticky_note_2-dark-yellow": {
-            "iconPath": "./svgs/dark/sticky_note_2-yellow.svg"
+        "sticky_note_2-dark-grey": {
+            "iconPath": "./svgs/dark/sticky_note_2-grey.svg"
         },
         "movie-dark-pink": {
             "iconPath": "./svgs/dark/movie-pink.svg"
@@ -1186,8 +1226,8 @@
         "attribution-dark-yellow": {
             "iconPath": "./svgs/dark/attribution-yellow.svg"
         },
-        "link-dark-darkblue": {
-            "iconPath": "./svgs/dark/link-darkblue.svg"
+        "link-dark-grey": {
+            "iconPath": "./svgs/dark/link-grey.svg"
         },
         "_presentation-dark-orange": {
             "iconPath": "./svgs/dark/_presentation-orange.svg"
@@ -1302,6 +1342,12 @@
         },
         "_code_r-dark-darkblue": {
             "iconPath": "./svgs/dark/_code_r-darkblue.svg"
+        },
+        "_protobuf-dark-lightblue": {
+            "iconPath": "./svgs/dark/_protobuf-lightblue.svg"
+        },
+        "_protobuf-dark-grey": {
+            "iconPath": "./svgs/dark/_protobuf-grey.svg"
         }
     }
 }

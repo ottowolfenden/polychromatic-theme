@@ -34,6 +34,11 @@
         }
     },
     {
+        "svg": "markdown-fill",
+        "colour": "purple",
+        "purpose": { "fileExtensions": ["mdx"] }
+    },
+    {
         "svg": "terminal",
         "colour": "lightblue",
         "purpose": {
@@ -153,18 +158,18 @@
         "colour": "yellow",
         "purpose": {
             "fileExtensions": ["sql", "sqlite", "accdb", "db", "mdb", "pdb"],
-            "languageIds": "sql"
+            "languageIds": ["sql"]
         }
     },
     {
         "svg": "_code_vb",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["vb"], "languageIds": "vb" }
+        "purpose": { "fileExtensions": ["vb"], "languageIds": ["vb"] }
     },
     {
         "svg": "_toml",
         "colour": "red",
-        "purpose": { "fileExtensions": ["toml"], "languageIds": "toml" }
+        "purpose": { "fileExtensions": ["toml"], "languageIds": ["toml"] }
     },
     {
         "svg": "_code_php-fill",
@@ -178,7 +183,7 @@
     },
     {
         "svg": "sticky_note_2",
-        "colour": "yellow",
+        "colour": "grey",
         "purpose": { "fileExtensions": ["note"] }
     },
     {
@@ -261,7 +266,7 @@
     {
         "svg": "_code_hs",
         "colour": "purple",
-        "purpose": { "fileExtensions": ["hs"], "languageIds": "haskell" }
+        "purpose": { "fileExtensions": ["hs"], "languageIds": ["haskell"] }
     },
     {
         "svg": "_code_hs",
@@ -334,7 +339,7 @@
     },
     {
         "svg": "link",
-        "colour": "darkblue",
+        "colour": "grey",
         "purpose": { "fileExtensions": ["url"] }
     },
     {
@@ -688,6 +693,19 @@
     {
         "svg": "_code_r",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["r"], "languageIds": "r" }
+        "purpose": { "fileExtensions": ["r"], "languageIds": ["r"] }
+    },
+    {
+        "svg": "_protobuf",
+        "colour": "lightblue",
+        "purpose": {
+            "fileExtensions": ["proto", "pbtxt", "textproto", "prototxt"],
+            "languageIds": ["proto3"]
+        }
+    },
+    {
+        "svg": "_protobuf",
+        "colour": "grey",
+        "purpose": { "fileExtensions": ["binpb", "desc", "protoset"] }
     }
 ]
