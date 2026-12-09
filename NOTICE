@@ -14,7 +14,7 @@ _c_plus_plus, _code_js, _code_js_map, _code_ts, _code_css,
 _code_c, _code_cpp, _code_csharp, _code_vb, _code_lua, _code_hs,
 _code_qml, _code_kotlin, _code_go, _code_php, _code_xaml,
 _code_java, _code_java_box, _code_html, _code_rust, _tex,
-_code_python, _code_asm
+_code_python, _code_asm, _code_r
 
 These icons, as well as the rest of the icons in this project are 
 not replicas, traced or copied versions; all are original, 

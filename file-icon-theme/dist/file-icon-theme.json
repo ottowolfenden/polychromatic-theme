@@ -94,32 +94,32 @@
         "sh": "terminal-dark-lightblue",
         "tcsh": "terminal-dark-lightblue",
         "zsh": "terminal-dark-lightblue",
-        "ami": "image-dark-pink",
-        "apx": "image-dark-pink",
-        "bmp": "image-dark-pink",
-        "bpg": "image-dark-pink",
-        "brk": "image-dark-pink",
-        "dds": "image-dark-pink",
-        "dng": "image-dark-pink",
-        "exr": "image-dark-pink",
-        "fpx": "image-dark-pink",
-        "gbr": "image-dark-pink",
-        "ico": "image-dark-pink",
-        "img": "image-dark-pink",
-        "jb2": "image-dark-pink",
-        "jbig2": "image-dark-pink",
-        "jng": "image-dark-pink",
-        "jpeg": "image-dark-pink",
-        "jpg": "image-dark-pink",
-        "jxr": "image-dark-pink",
-        "pbm": "image-dark-pink",
-        "pgf": "image-dark-pink",
-        "pic": "image-dark-pink",
-        "png": "image-dark-pink",
-        "raw": "image-dark-pink",
-        "tif": "image-dark-pink",
-        "tiff": "image-dark-pink",
-        "webp": "image-dark-pink",
+        "ami": "image-dark-green",
+        "apx": "image-dark-green",
+        "bmp": "image-dark-green",
+        "bpg": "image-dark-green",
+        "brk": "image-dark-green",
+        "dds": "image-dark-green",
+        "dng": "image-dark-green",
+        "exr": "image-dark-green",
+        "fpx": "image-dark-green",
+        "gbr": "image-dark-green",
+        "ico": "image-dark-green",
+        "img": "image-dark-green",
+        "jb2": "image-dark-green",
+        "jbig2": "image-dark-green",
+        "jng": "image-dark-green",
+        "jpeg": "image-dark-green",
+        "jpg": "image-dark-green",
+        "jxr": "image-dark-green",
+        "pbm": "image-dark-green",
+        "pgf": "image-dark-green",
+        "pic": "image-dark-green",
+        "png": "image-dark-green",
+        "raw": "image-dark-green",
+        "tif": "image-dark-green",
+        "tiff": "image-dark-green",
+        "webp": "image-dark-green",
         "c": "_code_c-dark-darkblue",
         "h": "_code_c-dark-darkblue",
         "cpp": "_c_plus_plus-dark-darkblue",
@@ -205,8 +205,8 @@
         "docx": "description-dark-darkblue",
         "rtf": "description-dark-darkblue",
         "go": "_code_go-dark-darkblue",
-        "svg": "_vector_box-dark-pink",
-        "eps": "_vector_box-dark-pink",
+        "svg": "_vector_box-dark-green",
+        "eps": "_vector_box-dark-green",
         "cs": "_code_csharp-fill-dark-purple",
         "csx": "_code_csharp-fill-dark-purple",
         "hs": "_code_hs-dark-purple",
@@ -242,11 +242,11 @@
         "pptm": "_presentation-dark-orange",
         "pptx": "_presentation-dark-orange",
         "lua": "_code_lua-dark-darkblue",
-        "aiff": "music_note-dark-pink",
-        "flac": "music_note-dark-pink",
-        "m4a": "music_note-dark-pink",
-        "mp3": "music_note-dark-pink",
-        "wma": "music_note-dark-pink",
+        "aiff": "music_note-dark-red",
+        "flac": "music_note-dark-red",
+        "m4a": "music_note-dark-red",
+        "mp3": "music_note-dark-red",
+        "wma": "music_note-dark-red",
         "sty": "_tex-dark-green",
         "tex": "_tex-dark-green",
         "kt": "_code_kotlin-fill-dark-purple",
@@ -370,7 +370,8 @@
         "mitigus": "_code_asm-dark-darkblue",
         "ms": "_code_asm-dark-darkblue",
         "nasm": "_code_asm-dark-darkblue",
-        "s": "_code_asm-dark-darkblue"
+        "s": "_code_asm-dark-darkblue",
+        "r": "_code_r-dark-darkblue"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -504,32 +505,32 @@
             "sh": "terminal-light-lightblue",
             "tcsh": "terminal-light-lightblue",
             "zsh": "terminal-light-lightblue",
-            "ami": "image-light-pink",
-            "apx": "image-light-pink",
-            "bmp": "image-light-pink",
-            "bpg": "image-light-pink",
-            "brk": "image-light-pink",
-            "dds": "image-light-pink",
-            "dng": "image-light-pink",
-            "exr": "image-light-pink",
-            "fpx": "image-light-pink",
-            "gbr": "image-light-pink",
-            "ico": "image-light-pink",
-            "img": "image-light-pink",
-            "jb2": "image-light-pink",
-            "jbig2": "image-light-pink",
-            "jng": "image-light-pink",
-            "jpeg": "image-light-pink",
-            "jpg": "image-light-pink",
-            "jxr": "image-light-pink",
-            "pbm": "image-light-pink",
-            "pgf": "image-light-pink",
-            "pic": "image-light-pink",
-            "png": "image-light-pink",
-            "raw": "image-light-pink",
-            "tif": "image-light-pink",
-            "tiff": "image-light-pink",
-            "webp": "image-light-pink",
+            "ami": "image-light-green",
+            "apx": "image-light-green",
+            "bmp": "image-light-green",
+            "bpg": "image-light-green",
+            "brk": "image-light-green",
+            "dds": "image-light-green",
+            "dng": "image-light-green",
+            "exr": "image-light-green",
+            "fpx": "image-light-green",
+            "gbr": "image-light-green",
+            "ico": "image-light-green",
+            "img": "image-light-green",
+            "jb2": "image-light-green",
+            "jbig2": "image-light-green",
+            "jng": "image-light-green",
+            "jpeg": "image-light-green",
+            "jpg": "image-light-green",
+            "jxr": "image-light-green",
+            "pbm": "image-light-green",
+            "pgf": "image-light-green",
+            "pic": "image-light-green",
+            "png": "image-light-green",
+            "raw": "image-light-green",
+            "tif": "image-light-green",
+            "tiff": "image-light-green",
+            "webp": "image-light-green",
             "c": "_code_c-light-darkblue",
             "h": "_code_c-light-darkblue",
             "cpp": "_c_plus_plus-light-darkblue",
@@ -615,8 +616,8 @@
             "docx": "description-light-darkblue",
             "rtf": "description-light-darkblue",
             "go": "_code_go-light-darkblue",
-            "svg": "_vector_box-light-pink",
-            "eps": "_vector_box-light-pink",
+            "svg": "_vector_box-light-green",
+            "eps": "_vector_box-light-green",
             "cs": "_code_csharp-fill-light-purple",
             "csx": "_code_csharp-fill-light-purple",
             "hs": "_code_hs-light-purple",
@@ -652,11 +653,11 @@
             "pptm": "_presentation-light-orange",
             "pptx": "_presentation-light-orange",
             "lua": "_code_lua-light-darkblue",
-            "aiff": "music_note-light-pink",
-            "flac": "music_note-light-pink",
-            "m4a": "music_note-light-pink",
-            "mp3": "music_note-light-pink",
-            "wma": "music_note-light-pink",
+            "aiff": "music_note-light-red",
+            "flac": "music_note-light-red",
+            "m4a": "music_note-light-red",
+            "mp3": "music_note-light-red",
+            "wma": "music_note-light-red",
             "sty": "_tex-light-green",
             "tex": "_tex-light-green",
             "kt": "_code_kotlin-fill-light-purple",
@@ -780,7 +781,8 @@
             "mitigus": "_code_asm-light-darkblue",
             "ms": "_code_asm-light-darkblue",
             "nasm": "_code_asm-light-darkblue",
-            "s": "_code_asm-light-darkblue"
+            "s": "_code_asm-light-darkblue",
+            "r": "_code_r-light-darkblue"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -842,8 +844,8 @@
         "terminal-light-lightblue": {
             "iconPath": "./svgs/light/terminal-lightblue.svg"
         },
-        "image-light-pink": {
-            "iconPath": "./svgs/light/image-pink.svg"
+        "image-light-green": {
+            "iconPath": "./svgs/light/image-green.svg"
         },
         "_code_c-light-darkblue": {
             "iconPath": "./svgs/light/_code_c-darkblue.svg"
@@ -911,8 +913,8 @@
         "_code_go-light-darkblue": {
             "iconPath": "./svgs/light/_code_go-darkblue.svg"
         },
-        "_vector_box-light-pink": {
-            "iconPath": "./svgs/light/_vector_box-pink.svg"
+        "_vector_box-light-green": {
+            "iconPath": "./svgs/light/_vector_box-green.svg"
         },
         "_code_csharp-fill-light-purple": {
             "iconPath": "./svgs/light/_code_csharp-fill-purple.svg"
@@ -953,8 +955,8 @@
         "_code_lua-light-darkblue": {
             "iconPath": "./svgs/light/_code_lua-darkblue.svg"
         },
-        "music_note-light-pink": {
-            "iconPath": "./svgs/light/music_note-pink.svg"
+        "music_note-light-red": {
+            "iconPath": "./svgs/light/music_note-red.svg"
         },
         "info-light-yellow": {
             "iconPath": "./svgs/light/info-yellow.svg"
@@ -1058,6 +1060,9 @@
         "_code_asm-light-darkblue": {
             "iconPath": "./svgs/light/_code_asm-darkblue.svg"
         },
+        "_code_r-light-darkblue": {
+            "iconPath": "./svgs/light/_code_r-darkblue.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1079,8 +1084,8 @@
         "terminal-dark-lightblue": {
             "iconPath": "./svgs/dark/terminal-lightblue.svg"
         },
-        "image-dark-pink": {
-            "iconPath": "./svgs/dark/image-pink.svg"
+        "image-dark-green": {
+            "iconPath": "./svgs/dark/image-green.svg"
         },
         "_code_c-dark-darkblue": {
             "iconPath": "./svgs/dark/_code_c-darkblue.svg"
@@ -1148,8 +1153,8 @@
         "_code_go-dark-darkblue": {
             "iconPath": "./svgs/dark/_code_go-darkblue.svg"
         },
-        "_vector_box-dark-pink": {
-            "iconPath": "./svgs/dark/_vector_box-pink.svg"
+        "_vector_box-dark-green": {
+            "iconPath": "./svgs/dark/_vector_box-green.svg"
         },
         "_code_csharp-fill-dark-purple": {
             "iconPath": "./svgs/dark/_code_csharp-fill-purple.svg"
@@ -1190,8 +1195,8 @@
         "_code_lua-dark-darkblue": {
             "iconPath": "./svgs/dark/_code_lua-darkblue.svg"
         },
-        "music_note-dark-pink": {
-            "iconPath": "./svgs/dark/music_note-pink.svg"
+        "music_note-dark-red": {
+            "iconPath": "./svgs/dark/music_note-red.svg"
         },
         "info-dark-yellow": {
             "iconPath": "./svgs/dark/info-yellow.svg"
@@ -1294,6 +1299,9 @@
         },
         "_code_asm-dark-darkblue": {
             "iconPath": "./svgs/dark/_code_asm-darkblue.svg"
+        },
+        "_code_r-dark-darkblue": {
+            "iconPath": "./svgs/dark/_code_r-darkblue.svg"
         }
     }
 }

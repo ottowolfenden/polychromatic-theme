@@ -55,7 +55,7 @@
     },
     {
         "svg": "image",
-        "colour": "pink",
+        "colour": "green",
         "purpose": {
             "fileExtensions": [
                 "ami",
@@ -250,7 +250,7 @@
     },
     {
         "svg": "_vector_box",
-        "colour": "pink",
+        "colour": "green",
         "purpose": { "fileExtensions": ["svg", "eps"] }
     },
     {
@@ -363,7 +363,7 @@
     },
     {
         "svg": "music_note",
-        "colour": "pink",
+        "colour": "red",
         "purpose": { "fileExtensions": ["aiff", "flac", "m4a", "mp3", "wma"] }
     },
     {
@@ -684,5 +684,10 @@
                 "s"
             ]
         }
+    },
+    {
+        "svg": "_code_r",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["r"], "languageIds": "r" }
     }
 ]
