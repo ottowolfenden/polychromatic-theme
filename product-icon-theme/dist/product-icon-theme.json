@@ -1343,7 +1343,7 @@
             "fontId": "normal"
         },
         "json": {
-            "fontCharacter": "\\10FFE8",
+            "fontCharacter": "\\ead3",
             "fontId": "normal"
         },
         "kebab-horizontal": {
@@ -3348,6 +3348,22 @@
         },
         "worktree": {
             "fontCharacter": "\\f38d",
+            "fontId": "normal"
+        },
+        "cmake-tools-cmake-view-2": {
+            "fontCharacter": "\\10FF82",
+            "fontId": "normal"
+        },
+        "cmake-tools-clean-configure": {
+            "fontCharacter": "\\e16c",
+            "fontId": "normal"
+        },
+        "cmake-tools-configure": {
+            "fontCharacter": "\\f3b2",
+            "fontId": "normal"
+        },
+        "cmake-tools-build": {
+            "fontCharacter": "\\e869",
             "fontId": "normal"
         }
     }

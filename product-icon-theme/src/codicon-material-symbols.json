@@ -240,7 +240,7 @@
     "issues": "\\e39e",
     "italic": "\\e23f",
     "jersey": "\\ef7b",
-    "json": "\\10FFE8",
+    "json": "\\ead3",
     "kebab-horizontal": "\\e5d3",
     "kebab-vertical": "\\e5d4",
     "key": "\\e73c",
@@ -749,5 +749,9 @@
     "worktree-compact": "\\f38d",
     "worktree-small": "\\f38d",
     "worktree": "\\f38d",
-    "xai": null
+    "xai": null,
+    "cmake-tools-cmake-view-2": "\\10FF82",
+    "cmake-tools-clean-configure": "\\e16c",
+    "cmake-tools-configure": "\\f3b2",
+    "cmake-tools-build": "\\e869"
 }
