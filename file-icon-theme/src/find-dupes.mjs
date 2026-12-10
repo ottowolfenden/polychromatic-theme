@@ -8,5 +8,5 @@ const set = arr => [...new Set(arr)];
             .flatMap(d => d.purpose[k])
             .filter(a => a && defs.flatMap(d => d.purpose[k]).filter(b => a == b).length > 1)
     );
-    if (dupes.length > 0) console.log(`duplicates ${k}: ${dupes.join(", ")}`);
+    if (dupes.length > 0) console.log(`${k}: ${dupes.join(", ")}`);
 });
