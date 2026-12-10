@@ -28,7 +28,6 @@
         ".editorconfig": "settings_applications-dark-grey",
         ".firebaserc": "settings_applications-dark-grey",
         ".shellcheckrc": "settings_applications-dark-grey",
-        ".npmrc": "settings_applications-dark-grey",
         ".nvmrc": "settings_applications-dark-grey",
         ".stylelintrc": "settings_applications-dark-grey",
         ".yarnrc": "settings_applications-dark-grey",
@@ -48,22 +47,25 @@
         ".stylelintignore": "visibility_off-dark-grey",
         ".prettierignore-sync": "visibility_off-dark-grey",
         ".prettierignore": "visibility_off-dark-grey",
-        ".npmignore-sync": "visibility_off-dark-grey",
-        ".npmignore": "visibility_off-dark-grey",
         ".jshintignore-sync": "visibility_off-dark-grey",
         ".jshintignore": "visibility_off-dark-grey",
         ".eslintignore-sync": "visibility_off-dark-grey",
         ".eslintignore": "visibility_off-dark-grey",
         ".buildignore-sync": "visibility_off-dark-grey",
         ".buildignore": "visibility_off-dark-grey",
-        "test.vscodeignore": "visibility_off-dark-grey",
-        "test.dockerignore": "visibility_off-dark-grey",
+        ".vscodeignore": "visibility_off-dark-grey",
+        ".dockerignore": "visibility_off-dark-grey",
         ".env": "page_info-dark-grey",
         ".env.development": "page_info-dark-grey",
         ".env.testing": "page_info-dark-grey",
         ".env.staging": "page_info-dark-grey",
         ".env.production": "page_info-dark-grey",
-        ".env.local": "page_info-dark-grey"
+        ".env.local": "page_info-dark-grey",
+        ".npmignore": "_code_npm-dark-red",
+        ".npmignore-sync": "_code_npm-dark-red",
+        ".npmrc": "_code_npm-dark-red",
+        "package-lock.json": "_code_npm_lock-dark-red",
+        "package.json": "_object_package-dark-lightblue"
     },
     "fileExtensions": {
         "json": "data_object-dark-lightblue",
@@ -453,7 +455,6 @@
             ".editorconfig": "settings_applications-light-grey",
             ".firebaserc": "settings_applications-light-grey",
             ".shellcheckrc": "settings_applications-light-grey",
-            ".npmrc": "settings_applications-light-grey",
             ".nvmrc": "settings_applications-light-grey",
             ".stylelintrc": "settings_applications-light-grey",
             ".yarnrc": "settings_applications-light-grey",
@@ -473,22 +474,25 @@
             ".stylelintignore": "visibility_off-light-grey",
             ".prettierignore-sync": "visibility_off-light-grey",
             ".prettierignore": "visibility_off-light-grey",
-            ".npmignore-sync": "visibility_off-light-grey",
-            ".npmignore": "visibility_off-light-grey",
             ".jshintignore-sync": "visibility_off-light-grey",
             ".jshintignore": "visibility_off-light-grey",
             ".eslintignore-sync": "visibility_off-light-grey",
             ".eslintignore": "visibility_off-light-grey",
             ".buildignore-sync": "visibility_off-light-grey",
             ".buildignore": "visibility_off-light-grey",
-            "test.vscodeignore": "visibility_off-light-grey",
-            "test.dockerignore": "visibility_off-light-grey",
+            ".vscodeignore": "visibility_off-light-grey",
+            ".dockerignore": "visibility_off-light-grey",
             ".env": "page_info-light-grey",
             ".env.development": "page_info-light-grey",
             ".env.testing": "page_info-light-grey",
             ".env.staging": "page_info-light-grey",
             ".env.production": "page_info-light-grey",
-            ".env.local": "page_info-light-grey"
+            ".env.local": "page_info-light-grey",
+            ".npmignore": "_code_npm-light-red",
+            ".npmignore-sync": "_code_npm-light-red",
+            ".npmrc": "_code_npm-light-red",
+            "package-lock.json": "_code_npm_lock-light-red",
+            "package.json": "_object_package-light-lightblue"
         },
         "fileExtensions": {
             "json": "data_object-light-lightblue",
@@ -1100,6 +1104,15 @@
         "_protobuf-light-grey": {
             "iconPath": "./svgs/light/_protobuf-grey.svg"
         },
+        "_code_npm-light-red": {
+            "iconPath": "./svgs/light/_code_npm-red.svg"
+        },
+        "_code_npm_lock-light-red": {
+            "iconPath": "./svgs/light/_code_npm_lock-red.svg"
+        },
+        "_object_package-light-lightblue": {
+            "iconPath": "./svgs/light/_object_package-lightblue.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1348,6 +1361,15 @@
         },
         "_protobuf-dark-grey": {
             "iconPath": "./svgs/dark/_protobuf-grey.svg"
+        },
+        "_code_npm-dark-red": {
+            "iconPath": "./svgs/dark/_code_npm-red.svg"
+        },
+        "_code_npm_lock-dark-red": {
+            "iconPath": "./svgs/dark/_code_npm_lock-red.svg"
+        },
+        "_object_package-dark-lightblue": {
+            "iconPath": "./svgs/dark/_object_package-lightblue.svg"
         }
     }
 }
