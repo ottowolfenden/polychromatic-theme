@@ -2,3 +2,4 @@ node_modules
 *.vsix
 old.json
 file-icon-theme/src/svgs
+file-icon-theme/src/test

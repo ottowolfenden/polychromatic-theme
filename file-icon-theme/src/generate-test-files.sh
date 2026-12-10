@@ -2,10 +2,7 @@
 
 cd "$(dirname "${BASH_SOURCE[0]}")" || exit
 
-dir="/tmp/polychromatic-theme-testing/folder"
-mkdir -p "$dir"
+mkdir -p test
 
-jq -r \
-    '.fileNames[], (.fileExtensions[] | "test." + .)' \
-    test-files.json |
-while read -r file; do touch "$dir/$file"; done
+node get-test-names.mjs |
+    while read -r file; do touch "test/$file"; done
