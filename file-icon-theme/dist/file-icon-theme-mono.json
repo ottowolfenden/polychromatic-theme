@@ -9,21 +9,21 @@
         ".jshintrc": "data_object-dark-lightblue",
         "composer.lock": "data_object-dark-lightblue",
         ".jsbeautifyrc": "data_object-dark-lightblue",
-        "license": "copyright-dark-yellow",
-        "license.md": "copyright-dark-yellow",
-        "license.md.rendered": "copyright-dark-yellow",
-        "license.txt": "copyright-dark-yellow",
-        "copying": "copyright-dark-yellow",
-        "copying.md": "copyright-dark-yellow",
-        "copying.md.rendered": "copyright-dark-yellow",
-        "copying.txt": "copyright-dark-yellow",
-        "CREDITS": "attribution-dark-yellow",
-        "credits.txt": "attribution-dark-yellow",
-        "credits.md": "attribution-dark-yellow",
-        "credits.md.rendered": "attribution-dark-yellow",
-        "README": "info-dark-yellow",
-        "readme.md": "info-dark-yellow",
-        "readme.md.rendered": "info-dark-yellow",
+        "license": "copyright-dark-orange",
+        "license.md": "copyright-dark-orange",
+        "license.md.rendered": "copyright-dark-orange",
+        "license.txt": "copyright-dark-orange",
+        "copying": "copyright-dark-orange",
+        "copying.md": "copyright-dark-orange",
+        "copying.md.rendered": "copyright-dark-orange",
+        "copying.txt": "copyright-dark-orange",
+        "CREDITS": "attribution-dark-orange",
+        "credits.txt": "attribution-dark-orange",
+        "credits.md": "attribution-dark-orange",
+        "credits.md.rendered": "attribution-dark-orange",
+        "README": "info-dark-orange",
+        "readme.md": "info-dark-orange",
+        "readme.md.rendered": "info-dark-orange",
         "qmldir": "_code_qml-dark-green",
         ".editorconfig": "settings_applications-dark-grey",
         ".firebaserc": "settings_applications-dark-grey",
@@ -67,7 +67,9 @@
         "package-lock.json": "_code_npm_lock-dark-red",
         "package.json": "_object_package-dark-lightblue",
         "CMakeLists.txt": "_code_cmake-dark-darkblue",
-        "CMakeLists.txt.in": "_code_cmake-dark-darkblue"
+        "CMakeLists.txt.in": "_code_cmake-dark-darkblue",
+        "code_of_conduct.md": "assignment_turned_in-dark-orange",
+        "code_of_conduct.md.rendered": "assignment_turned_in-dark-orange"
     },
     "fileExtensions": {
         "json": "data_object-dark-lightblue",
@@ -329,18 +331,18 @@
         "opdownload": "downloading-dark-fg2",
         "part": "downloading-dark-fg2",
         "partial": "downloading-dark-fg2",
-        "stl": "_file_3d-dark-yellow",
-        "fbx": "_file_3d-dark-yellow",
-        "glb": "_file_3d-dark-yellow",
-        "gltf": "_file_3d-dark-yellow",
-        "blend": "_file_3d-dark-yellow",
-        "3mf": "_file_3d-dark-yellow",
-        "step": "_file_3d-dark-yellow",
-        "stp": "_file_3d-dark-yellow",
-        "iges": "_file_3d-dark-yellow",
-        "igs": "_file_3d-dark-yellow",
-        "usda": "_file_3d-dark-yellow",
-        "usdc": "_file_3d-dark-yellow",
+        "stl": "_file_3d-dark-green",
+        "fbx": "_file_3d-dark-green",
+        "glb": "_file_3d-dark-green",
+        "gltf": "_file_3d-dark-green",
+        "blend": "_file_3d-dark-green",
+        "3mf": "_file_3d-dark-green",
+        "step": "_file_3d-dark-green",
+        "stp": "_file_3d-dark-green",
+        "iges": "_file_3d-dark-green",
+        "igs": "_file_3d-dark-green",
+        "usda": "_file_3d-dark-green",
+        "usdc": "_file_3d-dark-green",
         "iso": "album-dark-grey",
         "rom": "album-dark-grey",
         "bin": "album-dark-grey",
@@ -441,21 +443,21 @@
             ".jshintrc": "data_object-light-lightblue",
             "composer.lock": "data_object-light-lightblue",
             ".jsbeautifyrc": "data_object-light-lightblue",
-            "license": "copyright-light-yellow",
-            "license.md": "copyright-light-yellow",
-            "license.md.rendered": "copyright-light-yellow",
-            "license.txt": "copyright-light-yellow",
-            "copying": "copyright-light-yellow",
-            "copying.md": "copyright-light-yellow",
-            "copying.md.rendered": "copyright-light-yellow",
-            "copying.txt": "copyright-light-yellow",
-            "CREDITS": "attribution-light-yellow",
-            "credits.txt": "attribution-light-yellow",
-            "credits.md": "attribution-light-yellow",
-            "credits.md.rendered": "attribution-light-yellow",
-            "README": "info-light-yellow",
-            "readme.md": "info-light-yellow",
-            "readme.md.rendered": "info-light-yellow",
+            "license": "copyright-light-orange",
+            "license.md": "copyright-light-orange",
+            "license.md.rendered": "copyright-light-orange",
+            "license.txt": "copyright-light-orange",
+            "copying": "copyright-light-orange",
+            "copying.md": "copyright-light-orange",
+            "copying.md.rendered": "copyright-light-orange",
+            "copying.txt": "copyright-light-orange",
+            "CREDITS": "attribution-light-orange",
+            "credits.txt": "attribution-light-orange",
+            "credits.md": "attribution-light-orange",
+            "credits.md.rendered": "attribution-light-orange",
+            "README": "info-light-orange",
+            "readme.md": "info-light-orange",
+            "readme.md.rendered": "info-light-orange",
             "qmldir": "_code_qml-light-green",
             ".editorconfig": "settings_applications-light-grey",
             ".firebaserc": "settings_applications-light-grey",
@@ -499,7 +501,9 @@
             "package-lock.json": "_code_npm_lock-light-red",
             "package.json": "_object_package-light-lightblue",
             "CMakeLists.txt": "_code_cmake-light-darkblue",
-            "CMakeLists.txt.in": "_code_cmake-light-darkblue"
+            "CMakeLists.txt.in": "_code_cmake-light-darkblue",
+            "code_of_conduct.md": "assignment_turned_in-light-orange",
+            "code_of_conduct.md.rendered": "assignment_turned_in-light-orange"
         },
         "fileExtensions": {
             "json": "data_object-light-lightblue",
@@ -761,18 +765,18 @@
             "opdownload": "downloading-light-fg2",
             "part": "downloading-light-fg2",
             "partial": "downloading-light-fg2",
-            "stl": "_file_3d-light-yellow",
-            "fbx": "_file_3d-light-yellow",
-            "glb": "_file_3d-light-yellow",
-            "gltf": "_file_3d-light-yellow",
-            "blend": "_file_3d-light-yellow",
-            "3mf": "_file_3d-light-yellow",
-            "step": "_file_3d-light-yellow",
-            "stp": "_file_3d-light-yellow",
-            "iges": "_file_3d-light-yellow",
-            "igs": "_file_3d-light-yellow",
-            "usda": "_file_3d-light-yellow",
-            "usdc": "_file_3d-light-yellow",
+            "stl": "_file_3d-light-green",
+            "fbx": "_file_3d-light-green",
+            "glb": "_file_3d-light-green",
+            "gltf": "_file_3d-light-green",
+            "blend": "_file_3d-light-green",
+            "3mf": "_file_3d-light-green",
+            "step": "_file_3d-light-green",
+            "stp": "_file_3d-light-green",
+            "iges": "_file_3d-light-green",
+            "igs": "_file_3d-light-green",
+            "usda": "_file_3d-light-green",
+            "usdc": "_file_3d-light-green",
             "iso": "album-light-grey",
             "rom": "album-light-grey",
             "bin": "album-light-grey",
@@ -985,11 +989,11 @@
         "article-light-grey": {
             "iconPath": "./svgs/light-mono/article-grey.svg"
         },
-        "copyright-light-yellow": {
-            "iconPath": "./svgs/light-mono/copyright-yellow.svg"
+        "copyright-light-orange": {
+            "iconPath": "./svgs/light-mono/copyright-orange.svg"
         },
-        "attribution-light-yellow": {
-            "iconPath": "./svgs/light-mono/attribution-yellow.svg"
+        "attribution-light-orange": {
+            "iconPath": "./svgs/light-mono/attribution-orange.svg"
         },
         "link-light-grey": {
             "iconPath": "./svgs/light-mono/link-grey.svg"
@@ -1003,8 +1007,8 @@
         "music_note-light-red": {
             "iconPath": "./svgs/light-mono/music_note-red.svg"
         },
-        "info-light-yellow": {
-            "iconPath": "./svgs/light-mono/info-yellow.svg"
+        "info-light-orange": {
+            "iconPath": "./svgs/light-mono/info-orange.svg"
         },
         "_tex-light-green": {
             "iconPath": "./svgs/light-mono/_tex-green.svg"
@@ -1066,8 +1070,8 @@
         "downloading-light-fg2": {
             "iconPath": "./svgs/light-mono/downloading-fg2.svg"
         },
-        "_file_3d-light-yellow": {
-            "iconPath": "./svgs/light-mono/_file_3d-yellow.svg"
+        "_file_3d-light-green": {
+            "iconPath": "./svgs/light-mono/_file_3d-green.svg"
         },
         "album-light-grey": {
             "iconPath": "./svgs/light-mono/album-grey.svg"
@@ -1125,6 +1129,9 @@
         },
         "_code_cmake-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_cmake-darkblue.svg"
+        },
+        "assignment_turned_in-light-orange": {
+            "iconPath": "./svgs/light-mono/assignment_turned_in-orange.svg"
         },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
@@ -1246,11 +1253,11 @@
         "article-dark-grey": {
             "iconPath": "./svgs/dark-mono/article-grey.svg"
         },
-        "copyright-dark-yellow": {
-            "iconPath": "./svgs/dark-mono/copyright-yellow.svg"
+        "copyright-dark-orange": {
+            "iconPath": "./svgs/dark-mono/copyright-orange.svg"
         },
-        "attribution-dark-yellow": {
-            "iconPath": "./svgs/dark-mono/attribution-yellow.svg"
+        "attribution-dark-orange": {
+            "iconPath": "./svgs/dark-mono/attribution-orange.svg"
         },
         "link-dark-grey": {
             "iconPath": "./svgs/dark-mono/link-grey.svg"
@@ -1264,8 +1271,8 @@
         "music_note-dark-red": {
             "iconPath": "./svgs/dark-mono/music_note-red.svg"
         },
-        "info-dark-yellow": {
-            "iconPath": "./svgs/dark-mono/info-yellow.svg"
+        "info-dark-orange": {
+            "iconPath": "./svgs/dark-mono/info-orange.svg"
         },
         "_tex-dark-green": {
             "iconPath": "./svgs/dark-mono/_tex-green.svg"
@@ -1327,8 +1334,8 @@
         "downloading-dark-fg2": {
             "iconPath": "./svgs/dark-mono/downloading-fg2.svg"
         },
-        "_file_3d-dark-yellow": {
-            "iconPath": "./svgs/dark-mono/_file_3d-yellow.svg"
+        "_file_3d-dark-green": {
+            "iconPath": "./svgs/dark-mono/_file_3d-green.svg"
         },
         "album-dark-grey": {
             "iconPath": "./svgs/dark-mono/album-grey.svg"
@@ -1386,6 +1393,9 @@
         },
         "_code_cmake-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_cmake-darkblue.svg"
+        },
+        "assignment_turned_in-dark-orange": {
+            "iconPath": "./svgs/dark-mono/assignment_turned_in-orange.svg"
         }
     }
 }
