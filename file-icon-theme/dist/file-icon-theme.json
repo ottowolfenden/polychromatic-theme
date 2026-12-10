@@ -69,7 +69,16 @@
         "CMakeLists.txt": "_code_cmake-dark-darkblue",
         "CMakeLists.txt.in": "_code_cmake-dark-darkblue",
         "code_of_conduct.md": "assignment_turned_in-dark-orange",
-        "code_of_conduct.md.rendered": "assignment_turned_in-dark-orange"
+        "code_of_conduct.md.rendered": "assignment_turned_in-dark-orange",
+        "contributing.md": "assignment-dark-orange",
+        "contributing.md.rendered": "assignment-dark-orange",
+        "changelog": "history-dark-orange",
+        "changelog.md": "history-dark-orange",
+        "changelog.md.rendered": "history-dark-orange",
+        "favicon.ico": "pages-dark-green",
+        "favicon.svg": "pages-dark-green",
+        "favicon.png": "pages-dark-green",
+        "makefile": "build_circle-dark-grey"
     },
     "fileExtensions": {
         "json": "data_object-dark-lightblue",
@@ -387,7 +396,13 @@
         "desc": "_protobuf-dark-grey",
         "protoset": "_protobuf-dark-grey",
         "cmake": "_code_cmake-dark-darkblue",
-        "cmake.in": "_code_cmake-dark-darkblue"
+        "cmake.in": "_code_cmake-dark-darkblue",
+        "bib": "convert_to_text-dark-grey",
+        "lib": "convert_to_text-dark-grey",
+        "cer": "verified-dark-purple",
+        "cert": "verified-dark-purple",
+        "crt": "verified-dark-purple",
+        "coffee": "coffee-dark-orange"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -416,6 +431,7 @@
         "lua": "_code_lua-dark-darkblue",
         "qml": "_code_qml-fill-dark-green",
         "ruby": "diamond-dark-red",
+        "properties": "settings_applications-dark-grey",
         "xml": "code_xml-dark-orange",
         "xsl": "code_xml-dark-orange",
         "diff": "_file_diff-dark-pink",
@@ -503,7 +519,16 @@
             "CMakeLists.txt": "_code_cmake-light-darkblue",
             "CMakeLists.txt.in": "_code_cmake-light-darkblue",
             "code_of_conduct.md": "assignment_turned_in-light-orange",
-            "code_of_conduct.md.rendered": "assignment_turned_in-light-orange"
+            "code_of_conduct.md.rendered": "assignment_turned_in-light-orange",
+            "contributing.md": "assignment-light-orange",
+            "contributing.md.rendered": "assignment-light-orange",
+            "changelog": "history-light-orange",
+            "changelog.md": "history-light-orange",
+            "changelog.md.rendered": "history-light-orange",
+            "favicon.ico": "pages-light-green",
+            "favicon.svg": "pages-light-green",
+            "favicon.png": "pages-light-green",
+            "makefile": "build_circle-light-grey"
         },
         "fileExtensions": {
             "json": "data_object-light-lightblue",
@@ -821,7 +846,13 @@
             "desc": "_protobuf-light-grey",
             "protoset": "_protobuf-light-grey",
             "cmake": "_code_cmake-light-darkblue",
-            "cmake.in": "_code_cmake-light-darkblue"
+            "cmake.in": "_code_cmake-light-darkblue",
+            "bib": "convert_to_text-light-grey",
+            "lib": "convert_to_text-light-grey",
+            "cer": "verified-light-purple",
+            "cert": "verified-light-purple",
+            "crt": "verified-light-purple",
+            "coffee": "coffee-light-orange"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -850,6 +881,7 @@
             "lua": "_code_lua-light-darkblue",
             "qml": "_code_qml-fill-light-green",
             "ruby": "diamond-light-red",
+            "properties": "settings_applications-light-grey",
             "xml": "code_xml-light-orange",
             "xsl": "code_xml-light-orange",
             "diff": "_file_diff-light-pink",
@@ -1133,6 +1165,27 @@
         "assignment_turned_in-light-orange": {
             "iconPath": "./svgs/light/assignment_turned_in-orange.svg"
         },
+        "assignment-light-orange": {
+            "iconPath": "./svgs/light/assignment-orange.svg"
+        },
+        "history-light-orange": {
+            "iconPath": "./svgs/light/history-orange.svg"
+        },
+        "pages-light-green": {
+            "iconPath": "./svgs/light/pages-green.svg"
+        },
+        "convert_to_text-light-grey": {
+            "iconPath": "./svgs/light/convert_to_text-grey.svg"
+        },
+        "verified-light-purple": {
+            "iconPath": "./svgs/light/verified-purple.svg"
+        },
+        "coffee-light-orange": {
+            "iconPath": "./svgs/light/coffee-orange.svg"
+        },
+        "build_circle-light-grey": {
+            "iconPath": "./svgs/light/build_circle-grey.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1396,6 +1449,27 @@
         },
         "assignment_turned_in-dark-orange": {
             "iconPath": "./svgs/dark/assignment_turned_in-orange.svg"
+        },
+        "assignment-dark-orange": {
+            "iconPath": "./svgs/dark/assignment-orange.svg"
+        },
+        "history-dark-orange": {
+            "iconPath": "./svgs/dark/history-orange.svg"
+        },
+        "pages-dark-green": {
+            "iconPath": "./svgs/dark/pages-green.svg"
+        },
+        "convert_to_text-dark-grey": {
+            "iconPath": "./svgs/dark/convert_to_text-grey.svg"
+        },
+        "verified-dark-purple": {
+            "iconPath": "./svgs/dark/verified-purple.svg"
+        },
+        "coffee-dark-orange": {
+            "iconPath": "./svgs/dark/coffee-orange.svg"
+        },
+        "build_circle-dark-grey": {
+            "iconPath": "./svgs/dark/build_circle-grey.svg"
         }
     }
 }

@@ -398,7 +398,8 @@
                 ".stylelintrc",
                 ".yarnrc",
                 "postcssrc"
-            ]
+            ],
+            "languageIds": ["properties"]
         }
     },
     {
@@ -685,5 +686,40 @@
         "svg": "assignment_turned_in",
         "colour": "orange",
         "purpose": { "fileNames": ["code_of_conduct.md", "code_of_conduct.md.rendered"] }
+    },
+    {
+        "svg": "assignment",
+        "colour": "orange",
+        "purpose": { "fileNames": ["contributing.md", "contributing.md.rendered"] }
+    },
+    {
+        "svg": "history",
+        "colour": "orange",
+        "purpose": { "fileNames": ["changelog", "changelog.md", "changelog.md.rendered"] }
+    },
+    {
+        "svg": "pages",
+        "colour": "green",
+        "purpose": { "fileNames": ["favicon.ico", "favicon.svg", "favicon.png"] }
+    },
+    {
+        "svg": "convert_to_text",
+        "colour": "grey",
+        "purpose": { "fileExtensions": ["bib", "lib"] }
+    },
+    {
+        "svg": "verified",
+        "colour": "purple",
+        "purpose": { "fileExtensions": ["cer", "cert", "crt"] }
+    },
+    {
+        "svg": "coffee",
+        "colour": "orange",
+        "purpose": { "fileExtensions": ["coffee"], "languageIds": "coffeescript" }
+    },
+    {
+        "svg": "build_circle",
+        "colour": "grey",
+        "purpose": { "fileNames": ["makefile"], "languageIds": "makefile" }
     }
 ]
