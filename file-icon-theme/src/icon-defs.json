@@ -671,5 +671,14 @@
         "svg": "_object_package",
         "colour": "lightblue",
         "purpose": { "fileNames": ["package.json"] }
+    },
+    {
+        "svg": "_code_cmake",
+        "colour": "darkblue",
+        "purpose": {
+            "fileExtensions": ["cmake", "cmake.in"],
+            "fileNames": ["CMakeLists.txt", "CMakeLists.txt.in"],
+            "languageIds": ["cmake"]
+        }
     }
 ]

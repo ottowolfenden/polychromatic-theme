@@ -65,7 +65,9 @@
         ".npmignore-sync": "_code_npm-dark-red",
         ".npmrc": "_code_npm-dark-red",
         "package-lock.json": "_code_npm_lock-dark-red",
-        "package.json": "_object_package-dark-lightblue"
+        "package.json": "_object_package-dark-lightblue",
+        "CMakeLists.txt": "_code_cmake-dark-darkblue",
+        "CMakeLists.txt.in": "_code_cmake-dark-darkblue"
     },
     "fileExtensions": {
         "json": "data_object-dark-lightblue",
@@ -381,7 +383,9 @@
         "prototxt": "_protobuf-dark-lightblue",
         "binpb": "_protobuf-dark-grey",
         "desc": "_protobuf-dark-grey",
-        "protoset": "_protobuf-dark-grey"
+        "protoset": "_protobuf-dark-grey",
+        "cmake": "_code_cmake-dark-darkblue",
+        "cmake.in": "_code_cmake-dark-darkblue"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -424,7 +428,8 @@
         "typescriptreact": "_atom-dark-darkblue",
         "python": "_code_python-dark-lightblue",
         "r": "_code_r-dark-darkblue",
-        "proto3": "_protobuf-dark-lightblue"
+        "proto3": "_protobuf-dark-lightblue",
+        "cmake": "_code_cmake-dark-darkblue"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -492,7 +497,9 @@
             ".npmignore-sync": "_code_npm-light-red",
             ".npmrc": "_code_npm-light-red",
             "package-lock.json": "_code_npm_lock-light-red",
-            "package.json": "_object_package-light-lightblue"
+            "package.json": "_object_package-light-lightblue",
+            "CMakeLists.txt": "_code_cmake-light-darkblue",
+            "CMakeLists.txt.in": "_code_cmake-light-darkblue"
         },
         "fileExtensions": {
             "json": "data_object-light-lightblue",
@@ -808,7 +815,9 @@
             "prototxt": "_protobuf-light-lightblue",
             "binpb": "_protobuf-light-grey",
             "desc": "_protobuf-light-grey",
-            "protoset": "_protobuf-light-grey"
+            "protoset": "_protobuf-light-grey",
+            "cmake": "_code_cmake-light-darkblue",
+            "cmake.in": "_code_cmake-light-darkblue"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -851,7 +860,8 @@
             "typescriptreact": "_atom-light-darkblue",
             "python": "_code_python-light-lightblue",
             "r": "_code_r-light-darkblue",
-            "proto3": "_protobuf-light-lightblue"
+            "proto3": "_protobuf-light-lightblue",
+            "cmake": "_code_cmake-light-darkblue"
         }
     },
     "iconDefinitions": {
@@ -1113,6 +1123,9 @@
         "_object_package-light-lightblue": {
             "iconPath": "./svgs/light/_object_package-lightblue.svg"
         },
+        "_code_cmake-light-darkblue": {
+            "iconPath": "./svgs/light/_code_cmake-darkblue.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1370,6 +1383,9 @@
         },
         "_object_package-dark-lightblue": {
             "iconPath": "./svgs/dark/_object_package-lightblue.svg"
+        },
+        "_code_cmake-dark-darkblue": {
+            "iconPath": "./svgs/dark/_code_cmake-darkblue.svg"
         }
     }
 }
