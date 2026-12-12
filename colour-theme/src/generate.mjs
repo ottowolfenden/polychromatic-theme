@@ -10,9 +10,9 @@ const [light, dark] = ["light", "dark"].map(mode => ({
         ...obj,
         settings: Object.fromEntries(
             Object.entries(obj.settings).map(([k, v]) => {
-                if (["foreground", "background"].includes(k) && v in colours)
-                    return [k, colours[v][mode]];
-                if (!(v in colours)) console.log(`invalid colour ${v}`);
+                const isColourKey = ["foreground", "background"].includes(k);
+                if (isColourKey && v in colours) return [k, colours[v][mode]];
+                if (isColourKey) console.log(`invalid colour ${v}`);
                 return [k, v];
             })
         )
