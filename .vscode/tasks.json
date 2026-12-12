@@ -41,6 +41,7 @@
                 "multiPick": true,
                 "separator": " ",
                 "options": [
+                    { "label": "Colour theme", "value": "colour" },
                     { "label": "File icon theme", "value": "file" },
                     { "label": "Product icon theme", "value": "product" }
                 ],
