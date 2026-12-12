@@ -721,5 +721,11 @@
         "svg": "build_circle",
         "colour": "grey",
         "purpose": { "fileNames": ["makefile"], "languageIds": "makefile" }
-    }
+    },
+    {
+        "svg": "_code_ts_config",
+        "colour": "grey",
+        "purpose": { "fileNames": ["tsconfig.json"] }
+    },
+    { "svg": "_code_ahk-fill", "colour": "green", "purpose": { "fileExtensions": ["ahk"] } }
 ]

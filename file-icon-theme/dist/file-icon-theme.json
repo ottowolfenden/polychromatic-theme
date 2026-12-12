@@ -78,7 +78,8 @@
         "favicon.ico": "pages-dark-green",
         "favicon.svg": "pages-dark-green",
         "favicon.png": "pages-dark-green",
-        "makefile": "build_circle-dark-grey"
+        "makefile": "build_circle-dark-grey",
+        "tsconfig.json": "_code_ts_config-dark-grey"
     },
     "fileExtensions": {
         "json": "data_object-dark-lightblue",
@@ -402,7 +403,8 @@
         "cer": "verified-dark-purple",
         "cert": "verified-dark-purple",
         "crt": "verified-dark-purple",
-        "coffee": "coffee-dark-orange"
+        "coffee": "coffee-dark-orange",
+        "ahk": "_code_ahk-fill-dark-green"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -528,7 +530,8 @@
             "favicon.ico": "pages-light-green",
             "favicon.svg": "pages-light-green",
             "favicon.png": "pages-light-green",
-            "makefile": "build_circle-light-grey"
+            "makefile": "build_circle-light-grey",
+            "tsconfig.json": "_code_ts_config-light-grey"
         },
         "fileExtensions": {
             "json": "data_object-light-lightblue",
@@ -852,7 +855,8 @@
             "cer": "verified-light-purple",
             "cert": "verified-light-purple",
             "crt": "verified-light-purple",
-            "coffee": "coffee-light-orange"
+            "coffee": "coffee-light-orange",
+            "ahk": "_code_ahk-fill-light-green"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -1186,6 +1190,12 @@
         "build_circle-light-grey": {
             "iconPath": "./svgs/light/build_circle-grey.svg"
         },
+        "_code_ts_config-light-grey": {
+            "iconPath": "./svgs/light/_code_ts_config-grey.svg"
+        },
+        "_code_ahk-fill-light-green": {
+            "iconPath": "./svgs/light/_code_ahk-fill-green.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1470,6 +1480,12 @@
         },
         "build_circle-dark-grey": {
             "iconPath": "./svgs/dark/build_circle-grey.svg"
+        },
+        "_code_ts_config-dark-grey": {
+            "iconPath": "./svgs/dark/_code_ts_config-grey.svg"
+        },
+        "_code_ahk-fill-dark-green": {
+            "iconPath": "./svgs/dark/_code_ahk-fill-green.svg"
         }
     }
 }
