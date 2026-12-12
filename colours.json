@@ -1,4 +1,5 @@
 {
+    "none": { "dark": "#fff0", "light": "#fff0" },
     "bg1": { "dark": "#000000", "light": "#ffffff" },
     "bg2": { "dark": "#0e0e0e", "light": "#f6f6f6" },
     "fg1": { "dark": "#ffffff", "light": "#505050" },
