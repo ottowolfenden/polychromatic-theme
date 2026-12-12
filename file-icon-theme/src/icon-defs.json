@@ -727,5 +727,22 @@
         "colour": "grey",
         "purpose": { "fileNames": ["tsconfig.json"] }
     },
-    { "svg": "_code_ahk-fill", "colour": "green", "purpose": { "fileExtensions": ["ahk"] } }
+    { "svg": "_code_ahk-fill", "colour": "green", "purpose": { "fileExtensions": ["ahk"] } },
+    {
+        "svg": "_code_webpack",
+        "colour": "darkblue",
+        "purpose": {
+            "fileNames": [
+                "webpack.js",
+                "webpack.config.js",
+                "webpack.dev.js",
+                "webpack.prod.js",
+                "webpack.config.babel.js",
+                "webpack.dev.babel.js",
+                "webpack.prod.babel.js",
+                "webpack.common.js",
+                "webpackfile.js"
+            ]
+        }
+    }
 ]

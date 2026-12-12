@@ -79,7 +79,16 @@
         "favicon.svg": "pages-dark-green",
         "favicon.png": "pages-dark-green",
         "makefile": "build_circle-dark-grey",
-        "tsconfig.json": "_code_ts_config-dark-grey"
+        "tsconfig.json": "_code_ts_config-dark-grey",
+        "webpack.js": "_code_webpack-dark-darkblue",
+        "webpack.config.js": "_code_webpack-dark-darkblue",
+        "webpack.dev.js": "_code_webpack-dark-darkblue",
+        "webpack.prod.js": "_code_webpack-dark-darkblue",
+        "webpack.config.babel.js": "_code_webpack-dark-darkblue",
+        "webpack.dev.babel.js": "_code_webpack-dark-darkblue",
+        "webpack.prod.babel.js": "_code_webpack-dark-darkblue",
+        "webpack.common.js": "_code_webpack-dark-darkblue",
+        "webpackfile.js": "_code_webpack-dark-darkblue"
     },
     "fileExtensions": {
         "json": "data_object-dark-lightblue",
@@ -531,7 +540,16 @@
             "favicon.svg": "pages-light-green",
             "favicon.png": "pages-light-green",
             "makefile": "build_circle-light-grey",
-            "tsconfig.json": "_code_ts_config-light-grey"
+            "tsconfig.json": "_code_ts_config-light-grey",
+            "webpack.js": "_code_webpack-light-darkblue",
+            "webpack.config.js": "_code_webpack-light-darkblue",
+            "webpack.dev.js": "_code_webpack-light-darkblue",
+            "webpack.prod.js": "_code_webpack-light-darkblue",
+            "webpack.config.babel.js": "_code_webpack-light-darkblue",
+            "webpack.dev.babel.js": "_code_webpack-light-darkblue",
+            "webpack.prod.babel.js": "_code_webpack-light-darkblue",
+            "webpack.common.js": "_code_webpack-light-darkblue",
+            "webpackfile.js": "_code_webpack-light-darkblue"
         },
         "fileExtensions": {
             "json": "data_object-light-lightblue",
@@ -1196,6 +1214,9 @@
         "_code_ahk-fill-light-green": {
             "iconPath": "./svgs/light-mono/_code_ahk-fill-green.svg"
         },
+        "_code_webpack-light-darkblue": {
+            "iconPath": "./svgs/light-mono/_code_webpack-darkblue.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
         },
@@ -1486,6 +1507,9 @@
         },
         "_code_ahk-fill-dark-green": {
             "iconPath": "./svgs/dark-mono/_code_ahk-fill-green.svg"
+        },
+        "_code_webpack-dark-darkblue": {
+            "iconPath": "./svgs/dark-mono/_code_webpack-darkblue.svg"
         }
     }
 }
