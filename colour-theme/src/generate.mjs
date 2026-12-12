@@ -10,16 +10,19 @@ const [light, dark] = ["light", "dark"].map(mode => ({
         ...obj,
         settings: Object.fromEntries(
             Object.entries(obj.settings).map(([k, v]) => {
-                if (!(v in colours)) throw new Error(`invalid colour ${v}`);
-                return [k, colours[v][mode]];
+                if (["foreground", "background"].includes(k) && v in colours)
+                    return [k, colours[v][mode]];
+                if (!(v in colours)) console.log(`invalid colour ${v}`);
+                return [k, v];
             })
         )
     })),
     colors: Object.fromEntries(
         [...Object.entries(base.colors), ...Object.entries(overrides[mode].colors)].map(
             ([k, v]) => {
-                if (!(v in colours)) throw new Error(`invalid colour ${v}`);
-                return [k, colours[v][mode]];
+                if (v in colours) return [k, colours[v][mode]];
+                console.log(`invalid colour ${v}`);
+                return [k, v];
             }
         )
     )
