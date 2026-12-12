@@ -9,15 +9,18 @@ const [light, dark] = ["light", "dark"].map(mode => ({
     tokenColors: [...base.tokenColors, ...overrides[mode].tokenColors].map(obj => ({
         ...obj,
         settings: Object.fromEntries(
-            Object.entries(obj.settings).map(([k, v]) => [
-                k,
-                v in colours ? colours[v][mode] : v
-            ])
+            Object.entries(obj.settings).map(([k, v]) => {
+                if (!(v in colours)) throw new Error(`invalid colour ${v}`);
+                return [k, colours[v][mode]];
+            })
         )
     })),
     colors: Object.fromEntries(
         [...Object.entries(base.colors), ...Object.entries(overrides[mode].colors)].map(
-            ([k, v]) => [k, v in colours ? colours[v][mode] : v]
+            ([k, v]) => {
+                if (!(v in colours)) throw new Error(`invalid colour ${v}`);
+                return [k, colours[v][mode]];
+            }
         )
     )
 }));
