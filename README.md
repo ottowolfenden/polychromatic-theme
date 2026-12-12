@@ -50,6 +50,7 @@ The screenshots below are examples of the theme applied (scaled up so they are e
 - Fix theming in new diff view
 - Switch to TS as JS is resulting in too many bugs
 - Complete new colour theme
+- Change colour-theme/src/overrides.json to instead allow a colour definition in base.json as a light-dark pair or a string
 
 ## Credit
 - Product icon theme and file icon theme use [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) which uses [Material Symbols](https://fonts.google.com/icons) (both licensed under the Apache License 2.0).
