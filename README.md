@@ -41,10 +41,10 @@ Or click Settings in the bottom left corner, then Themes, then "Color Theme", "F
 ## Screenshots
 The screenshots below are examples of the theme applied (scaled up so they are easier to view).
 
-<img src="screenshots/1-dark.webp" alt="search html in dark theme">
-<img src="screenshots/1-light.webp" alt="search html in light theme">
 <img src="screenshots/2-dark.webp" alt="explorer typescript dark theme">
 <img src="screenshots/2-light.webp" alt="explorer typescript light theme">
+<img src="screenshots/1-dark.webp" alt="search html in dark theme">
+<img src="screenshots/1-light.webp" alt="search html in light theme">
 
 ## Credit
 - Product icon theme and file icon theme use [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) which uses [Material Symbols](https://fonts.google.com/icons) (both licensed under the Apache License 2.0).
