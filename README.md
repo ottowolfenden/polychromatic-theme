@@ -46,6 +46,11 @@ The screenshots below are examples of the theme applied (scaled up so they are e
 <img src="screenshots/1-dark.webp" alt="search html in dark theme">
 <img src="screenshots/1-light.webp" alt="search html in light theme">
 
+## To do
+- Fix theming in new diff view
+- Switch to TS as JS is resulting in too many bugs
+- Complete new colour theme
+
 ## Credit
 - Product icon theme and file icon theme use [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) which uses [Material Symbols](https://fonts.google.com/icons) (both licensed under the Apache License 2.0).
 - Colour scheme for dark theme originally from [Material Theme](https://github.com/t3dotgg/vsc-material-but-i-wont-sue-you) (specifically Material Theme Darker).
