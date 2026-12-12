@@ -27,13 +27,13 @@
                 "id": "polychromatic-dark-colour-theme",
                 "label": "Polychromatic Dark Colour Theme",
                 "uiTheme": "vs-dark",
-                "path": "./colour-theme/dark.json"
+                "path": "./colour-theme/dist/dark.json"
             },
             {
                 "id": "polychromatic-light-colour-theme",
                 "label": "Polychromatic Light Colour Theme",
                 "uiTheme": "vs",
-                "path": "./colour-theme/light.json"
+                "path": "./colour-theme/dist/light.json"
             }
         ],
         "iconThemes": [
