@@ -3,19 +3,23 @@ import base from "./base.json" with { type: "json" };
 import overrides from "./overrides.json" with { type: "json" };
 import colours from "../../colours.json" with { type: "json" };
 
-const getHexColour = (str, mode) => {
+const modes = ["light", "dark"] as Mode[];
+
+const getHexColour = (str: string, mode: Mode) => {
     if (str == "@0") return "#fff0";
-    const [key, percent] = str.split("@");
-    if (colours[key] === undefined) return str;
+    const [key, percent] = str.split("@") as [
+        keyof typeof colours | undefined,
+        string | undefined
+    ];
+    if (key === undefined || !(key in colours)) return str;
     if (percent === undefined) return colours[key][mode];
-    const alpha = Math.round((percent / 100) * 0xff)
+    const alpha = Math.round((Number(percent) / 100) * 0xff)
         .toString(16)
         .padStart(2, "0");
-    if (percent && alpha.length > 2) throw new Error("alpha value > 0xff");
     return `${colours[key][mode]}${alpha}`;
 };
 
-const [light, dark] = ["light", "dark"].map(mode => ({
+const [light, dark] = modes.map(mode => ({
     ...overrides[mode],
     ...base,
     tokenColors: [...base.tokenColors, ...overrides[mode].tokenColors].map(obj => ({

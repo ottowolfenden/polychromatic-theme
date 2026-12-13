@@ -10,7 +10,7 @@ for font in "${fonts[@]}"; do
         curl -fsSL "$api/$font" -o "$font" &&
         fonttools subset "$font" \
             --output-file="${font%.*}.woff2" \
-            --unicodes="$(node ../src/get-used-codepoints.mjs)" \
+            --unicodes="$(cd ../src && node get-used-codepoints.mjs)" \
             --flavor=woff2 \
             --no-layout-closure &&
         rm -f "$font" &&

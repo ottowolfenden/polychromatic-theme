@@ -3,7 +3,24 @@
 cd "$(dirname "${BASH_SOURCE[0]}")"/.. || exit
 
 for arg do
-    [[ "$arg" == "colour" ]] && ./colour-theme/src/main.sh
-    [[ "$arg" == "file" ]] && ./file-icon-theme/src/main.sh
-    [[ "$arg" == "product" ]] && ./product-icon-theme/src/main.sh || true
+    [[ "$arg" == "colour" ]] && (
+        cd colour-theme/src &&
+        npx tsc &&
+        node generator.mjs
+    )
+    [[ "$arg" == "file" ]] && (
+        cd file-icon-theme/src &&
+        npx tsc && {
+            rm -rf ../dist/svgs
+            mkdir -p ../dist/svgs/{dark,light,dark-mono,light-mono}
+            node generate-svgs.mjs
+            node generate-theme.mjs
+            ./generate-test-files.sh
+        }
+    )
+    [[ "$arg" == "product" ]] && (
+        cd product-icon-theme/src &&
+        npx tsc &&
+        node generator.mjs
+    ) || true
 done

@@ -48,7 +48,7 @@ The screenshots below are examples of the theme applied (scaled up so they are e
 
 ## To do
 - Fix theming in new diff view
-- Switch to TS as JS is resulting in too many bugs
+- Clean up typescript
 - Complete new colour theme
 - Change colour-theme/src/overrides.json to instead allow a colour definition in base.json as a light-dark pair or a string
 
