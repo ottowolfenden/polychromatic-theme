@@ -1,8 +1,8 @@
-import defsJson from "./icon-defs.json" with { type: "json" };
+import { mainIconDefs } from "../../defs.mjs";
 
-const defs = defsJson as IconDef[];
-
-defs.flatMap(d => [
-    ...(d.purpose.fileNames ?? []),
-    ...(d.purpose.fileExtensions ?? []).map(ext => `test.${ext}`)
-]).forEach(a => console.log(a));
+mainIconDefs
+    .flatMap(d => [
+        ...(d.purpose.fileNames ?? []),
+        ...(d.purpose.fileExtensions ?? []).map(ext => `test.${ext}`)
+    ])
+    .forEach(a => console.log(a));

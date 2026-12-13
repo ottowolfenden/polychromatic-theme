@@ -17,7 +17,8 @@ const applySettings = async () => {
         )
     );
     vscode.window.showInformationMessage(
-        `Polychromatic theme set as the colour theme, file icon theme and product icon theme. To apply again later, run "Polychromatic Theme: Apply Theme Settings"`
+        `Polychromatic theme set as the colour theme, file icon theme and product icon theme.` +
+            `To apply again later, run "Polychromatic Theme: Apply Theme Settings"`
     );
 };
 

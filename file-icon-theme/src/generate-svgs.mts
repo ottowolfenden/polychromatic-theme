@@ -1,7 +1,6 @@
+import { iconDefs, colours } from "../../defs.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { DOMParser, XMLSerializer } from "@xmldom/xmldom";
-import defs from "./icon-defs.json" with { type: "json" };
-import colours from "../../colours.json" with { type: "json" };
 
 const accentedFolderIconsInMono = true;
 
@@ -16,14 +15,14 @@ const changeColour = (svg: string, colour: string) => {
     return new XMLSerializer().serializeToString(doc);
 };
 
-defs.forEach(async def => {
+iconDefs.forEach(async def => {
     const original = await readFile(`svgs/${def.svg}.svg`, "utf-8");
     if (!(def.colour in colours)) throw new Error(`unrecognised colour ${def.colour}`);
     Object.entries({
         "../dist/svgs/light-mono": colours.fg2.light,
         "../dist/svgs/dark-mono": colours.fg2.dark,
-        "../dist/svgs/light": colours[def.colour as keyof typeof colours].light,
-        "../dist/svgs/dark": colours[def.colour as keyof typeof colours].dark
+        "../dist/svgs/light": colours[def.colour].light,
+        "../dist/svgs/dark": colours[def.colour].dark
     }).forEach(async ([path, colour]) => {
         if (accentedFolderIconsInMono && def.purpose == "folderExpanded")
             colour = path.includes("dark") ? colours.lightblue.dark : colours.lightblue.light;

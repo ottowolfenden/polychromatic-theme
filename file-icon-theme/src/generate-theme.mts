@@ -1,16 +1,19 @@
 import { writeFile } from "node:fs/promises";
-import defsJson from "./icon-defs.json" with { type: "json" };
-
-const modes = ["light", "dark"] as Mode[];
-
-const defs = defsJson as IconDef[];
+import {
+    purposeKeys,
+    iconDefs,
+    mainIconDefs,
+    modes,
+    type IconDef,
+    type Mode
+} from "../../defs.mjs";
 
 const getIconId = (def: IconDef, mode: Mode) => `${def.svg}-${mode}-${def.colour}`;
 
 const [colourIconDefs, monoIconDefs] = ["", "-mono"].map(type =>
     Object.fromEntries(
         modes.flatMap(mode =>
-            defs.map(d => [
+            iconDefs.map(d => [
                 getIconId(d, mode),
                 { iconPath: `./svgs/${mode}${type}/${d.svg}-${d.colour}.svg` }
             ])
@@ -21,16 +24,16 @@ const [colourIconDefs, monoIconDefs] = ["", "-mono"].map(type =>
 const [lightMapping, darkMapping] = modes.map(mode => ({
     ...Object.fromEntries(
         ["file", "folder", "folderExpanded"].map(k => {
-            const def = defs.find(d => d.purpose == k);
+            const def = iconDefs.find(d => d.purpose == k);
             if (!def) throw new Error(`${k} missing`);
             return [k, getIconId(def, mode)];
         })
     ),
     ...Object.fromEntries(
-        (["fileNames", "fileExtensions", "languageIds"] as const).map(k => [
+        purposeKeys.map(k => [
             k,
             Object.fromEntries(
-                defs.flatMap(d =>
+                mainIconDefs.flatMap(d =>
                     (Array.isArray(d.purpose[k]) ? d.purpose[k] : []).map(f => [
                         f,
                         getIconId(d, mode)

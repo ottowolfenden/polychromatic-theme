@@ -1,18 +1,13 @@
-import defs from "./icon-defs.json" with { type: "json" };
+import { purposeKeys, mainIconDefs, set } from "../../defs.mjs";
 
-type Purpose = Record<"fileExtensions" | "languageIds" | "fileNames", string[]>;
-
-const set = (arr: Iterable<unknown>) => [...new Set(arr)];
-
-(["fileExtensions", "languageIds", "fileNames"] as const).forEach(k => {
+purposeKeys.forEach(k => {
     const dupes = set(
-        defs
+        mainIconDefs
             .filter(d => typeof d.purpose === "object" && k in d.purpose)
-            .flatMap(d => (d.purpose as Purpose)[k])
+            .flatMap(d => d.purpose[k])
             .filter(
                 a =>
-                    a &&
-                    defs.flatMap(d => (d.purpose as Purpose)[k]).filter(b => a == b).length > 1
+                    a && mainIconDefs.flatMap(d => d.purpose[k]).filter(b => a == b).length > 1
             )
     );
     if (dupes.length > 0) console.log(`${k}: ${dupes.join(", ")}`);

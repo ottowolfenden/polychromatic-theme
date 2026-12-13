@@ -17,6 +17,9 @@
         "moduleDetection": "force",
         "skipLibCheck": true,
         "resolveJsonModule": true,
-        "esModuleInterop": true
-    }
+        "esModuleInterop": true,
+        "types": ["node"]
+    },
+    "include": ["**/*.mts", "**/*.json"],
+    "exclude": ["./node_modules/**"]
 }
