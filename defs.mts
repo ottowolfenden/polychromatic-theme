@@ -2,7 +2,7 @@ import coloursJson from "./colours.json" with { type: "json" };
 import iconDefsJson from "./file-icon-theme/src/icon-defs.json" with { type: "json" };
 
 export const toJSON = (obj: any) => JSON.stringify(obj, null, 4);
-export const set = (arr: Iterable<unknown>) => [...new Set(arr)];
+export const set = <T,>(arr: Iterable<T>): T[] => [...new Set(arr)];
 export const entriesMap = <T, U>(
     obj: Record<string, T> | ArrayLike<T>,
     fn: (value: [string, T], index: number, array: [string, T][]) => [string, U]
