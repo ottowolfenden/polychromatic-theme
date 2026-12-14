@@ -15,6 +15,7 @@ for arg do
             mkdir -p ../dist/svgs/{dark,light,dark-mono,light-mono}
             node generate-svgs.mjs
             node generate-theme.mjs
+            node find-dupes.mjs
             ./generate-test-files.sh
         }
     )

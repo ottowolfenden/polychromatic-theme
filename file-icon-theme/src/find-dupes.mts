@@ -9,5 +9,5 @@ purposeKeys.forEach(k => {
                 a => a && allIconDefs.flatMap(d => d.purpose[k]).filter(b => a == b).length > 1
             )
     );
-    if (dupes.length > 0) console.log(`${k}: ${dupes.join(", ")}`);
+    if (dupes.length > 0) console.log(`duplicate ${k}: ${dupes.join(", ")}`);
 });
