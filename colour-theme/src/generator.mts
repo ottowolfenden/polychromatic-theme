@@ -4,7 +4,8 @@ import {
     colours,
     modes,
     entriesMap,
-    valuesMap
+    valuesMap,
+    toJSON
 } from "../../defs.mjs";
 import { writeFile } from "node:fs/promises";
 import base from "./base.json" with { type: "json" };
@@ -38,5 +39,5 @@ const [lightTheme, darkTheme] = modes.map(mode => ({
     }
 }));
 
-await writeFile("../dist/light.json", JSON.stringify(lightTheme, null, 4));
-await writeFile("../dist/dark.json", JSON.stringify(darkTheme, null, 4));
+await writeFile("../dist/light.json", toJSON(lightTheme));
+await writeFile("../dist/dark.json", toJSON(darkTheme));
