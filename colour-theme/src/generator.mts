@@ -6,8 +6,8 @@ import overrides from "./overrides.json" with { type: "json" };
 const toHexString = (str: string, mode: Mode) => {
     if (str == "@0") return "#fff0";
     const [key, percent] = str.split("@") as [ColourKey | undefined, string | undefined];
-    if (key === undefined || !(key in colours)) return str;
-    if (percent === undefined) return colours[key][mode];
+    if (!key || !(key in colours)) throw new Error(`invalid colour ${key}`);
+    if (!percent) return colours[key][mode];
     const alpha = Math.round((+percent / 100) * 0xff)
         .toString(16)
         .padStart(2, "0");
@@ -20,22 +20,17 @@ const [light, dark] = modes.map(mode => ({
     tokenColors: [...base.tokenColors, ...overrides[mode].tokenColors].map(obj => ({
         ...obj,
         settings: Object.fromEntries(
-            Object.entries(obj.settings).map(([k, v]) => {
-                const isColourKey = ["foreground", "background"].includes(k);
-                if (isColourKey && !v.startsWith("#")) return [k, toHexString(v, mode)];
-                if (isColourKey) console.log(`invalid colour ${v}`);
-                return [k, v];
-            })
+            Object.entries(obj.settings).map(([k, v]) => [
+                k,
+                ["foreground", "background"].includes(k) ? toHexString(v, mode) : v
+            ])
         )
     })),
     colors: Object.fromEntries(
-        [...Object.entries(base.colors), ...Object.entries(overrides[mode].colors)].map(
-            ([k, v]) => {
-                if (!v.startsWith("#")) return [k, toHexString(v, mode)];
-                console.log(`invalid colour ${v}`);
-                return [k, v];
-            }
-        )
+        Object.entries({
+            ...base.colors,
+            ...overrides[mode].colors
+        }).map(([k, v]) => [k, toHexString(v, mode)])
     )
 }));
 
