@@ -10,8 +10,8 @@
     "fg2": { "dark": "#7f7f7f", "light": "#707070" },
     "fg3": { "dark": "#808080", "light": "#9f9f9f" },
     "fg4": { "dark": "#676767", "light": "#808080" },
+
     "lightblue": { "dark": "#89ddff", "light": "#4285f4" },
-    "lightblue.hover": { "dark": "#6cc0e1", "light": "#5497ff" },
     "red": { "dark": "#f07178", "light": "#ea4335" },
     "orange": { "dark": "#f78c6c", "light": "#f76d47" },
     "yellow": { "dark": "#ffcb6b", "light": "#e2931d" },
@@ -19,10 +19,15 @@
     "darkblue": { "dark": "#82aaff", "light": "#0057ca" },
     "purple": { "dark": "#c792ea", "light": "#7248b9" },
     "pink": { "dark": "#ff9cac", "light": "#ff80ab" },
-    "grey": { "dark": "#b3b3b3", "light": "#505050" },
+    "darkgrey": { "dark": "#b3b3b3", "light": "#505050" },
+    "lightgrey": { "dark": "#545454", "light": "#c0c0c0" },
+    "palegrey": { "dark": "#b2ccd6", "light": "#768193" },
+
     "brightyellow": { "dark": "#ffd700", "light": "#ffb25f" },
     "brightpurple": { "dark": "#da70d6", "light": "#da70d6" },
     "brightblue": { "dark": "#179fff", "light": "#179fff" },
-    "selection": { "dark": "#ffffff20", "light": "#4285f420" },
-    "border": { "dark": "#212121a0", "light": "#dcdcdca0" }
+    "selection": { "dark": "#ffffff", "light": "#4285f4" },
+    "bginputfield": { "dark": "#28282880", "light": "#e5e5e5b0" },
+    "border": { "dark": "#212121a0", "light": "#dcdcdca0" },
+    "lightbluehover": { "dark": "#6cc0e1", "light": "#5497ff" }
 }

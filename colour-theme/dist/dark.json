@@ -547,7 +547,7 @@
                 "markup.fenced_code.block"
             ],
             "settings": {
-                "foreground": "#ffffff90"
+                "foreground": "#b3b3b3"
             }
         },
         {
@@ -893,9 +893,6 @@
         "tab.border": "#fff0",
         "tab.hoverBackground": "#000000",
         "tab.activeModifiedBorder": "#676767",
-        "tab.inactiveModifiedBorder": "#904348",
-        "tab.unfocusedActiveModifiedBorder": "#c05a60",
-        "tab.unfocusedInactiveModifiedBorder": "#904348",
         "tab.activeForeground": "#eeeeee",
         "tab.inactiveForeground": "#676767",
         "tab.unfocusedActiveForeground": "#808080",
@@ -912,9 +909,9 @@
         "editorLineNumber.activeForeground": "#676767",
         "editorCursor.foreground": "#89ddff",
         "editor.selectionBackground": "#ffffff33",
-        "editor.inactiveSelectionBackground": "#ffffff20",
+        "editor.inactiveSelectionBackground": "#ffffff21",
         "editor.selectionHighlightBackground": "#fff0",
-        "editor.selectionHighlightBorder": "#ffffff50",
+        "editor.selectionHighlightBorder": "#ffffff4d",
         "editor.wordHighlightBackground": "#fff0",
         "editor.wordHighlightStrongBackground": "#fff0",
         "editor.wordHighlightStrongBorder": "#fff0",
@@ -993,7 +990,7 @@
         "debugConsole.errorForeground": "#f07178",
         "debugConsole.infoForeground": "#89ddff",
         "debugConsole.warningForeground": "#ffcb6b",
-        "selection.background": "#ffffff20",
+        "selection.background": "#ffffff",
         "editorRuler.foreground": "#424242",
         "widget.shadow": "#fff0",
         "scrollbar.shadow": "#fff0",

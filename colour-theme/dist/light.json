@@ -105,7 +105,7 @@
             "name": "Comment",
             "scope": "comment",
             "settings": {
-                "foreground": "#545454",
+                "foreground": "#c0c0c0",
                 "fontStyle": "italic"
             }
         },
@@ -113,7 +113,7 @@
             "name": "Comment",
             "scope": "comment punctuation.definition.comment, string.quoted.docstring",
             "settings": {
-                "foreground": "#545454",
+                "foreground": "#c0c0c0",
                 "fontStyle": "italic"
             }
         },
@@ -226,7 +226,7 @@
             "name": "CSS properties",
             "scope": "support.type.property-name.css",
             "settings": {
-                "foreground": "#b2ccd6"
+                "foreground": "#768193"
             }
         },
         {
@@ -369,7 +369,7 @@
             "name": "C# preprocessor",
             "scope": "source.cs meta.preprocessor",
             "settings": {
-                "foreground": "#545454"
+                "foreground": "#c0c0c0"
             }
         },
         {
@@ -547,7 +547,7 @@
                 "markup.fenced_code.block"
             ],
             "settings": {
-                "foreground": "#ffffff90"
+                "foreground": "#505050"
             }
         },
         {
@@ -886,16 +886,13 @@
         "editorBracketHighlight.foreground3": "#179fff",
         "focusBorder": "#fff0",
         "foreground": "#505050",
-        "dropdown.background": "#151515",
-        "input.background": "#28282880",
+        "dropdown.background": "#f6f6f6",
+        "input.background": "#e5e5e5b0",
         "badge.background": "#ffffff40",
-        "badge.foreground": "#545454",
+        "badge.foreground": "#c0c0c0",
         "tab.border": "#fff0",
         "tab.hoverBackground": "#ffffff",
         "tab.activeModifiedBorder": "#808080",
-        "tab.inactiveModifiedBorder": "#904348",
-        "tab.unfocusedActiveModifiedBorder": "#c05a60",
-        "tab.unfocusedInactiveModifiedBorder": "#904348",
         "tab.activeForeground": "#505050",
         "tab.inactiveForeground": "#808080",
         "tab.unfocusedActiveForeground": "#9f9f9f",
@@ -911,10 +908,10 @@
         "editorLineNumber.foreground": "#e0e0e0",
         "editorLineNumber.activeForeground": "#808080",
         "editorCursor.foreground": "#4285f4",
-        "editor.selectionBackground": "#00000033",
-        "editor.inactiveSelectionBackground": "#4285f420",
+        "editor.selectionBackground": "#4285f433",
+        "editor.inactiveSelectionBackground": "#4285f421",
         "editor.selectionHighlightBackground": "#fff0",
-        "editor.selectionHighlightBorder": "#ffffff50",
+        "editor.selectionHighlightBorder": "#4285f44d",
         "editor.wordHighlightBackground": "#fff0",
         "editor.wordHighlightStrongBackground": "#fff0",
         "editor.wordHighlightStrongBorder": "#fff0",
@@ -924,7 +921,7 @@
         "editor.findMatchBorder": "#4285f4",
         "editor.findMatchHighlightBorder": "#00000033",
         "editor.lineHighlightBorder": "#fff0",
-        "editor.rangeHighlightBackground": "#ffffff0d",
+        "editor.rangeHighlightBackground": "#0000000d",
         "editorWhitespace.foreground": "#00000033",
         "editorHoverWidget.background": "#f6f6f6",
         "editorMarkerNavigation.background": "#0000000a",
@@ -993,7 +990,7 @@
         "debugConsole.errorForeground": "#ea4335",
         "debugConsole.infoForeground": "#4285f4",
         "debugConsole.warningForeground": "#e2931d",
-        "selection.background": "#4285f420",
+        "selection.background": "#4285f4",
         "editorRuler.foreground": "#e0e0e0",
         "widget.shadow": "#fff0",
         "scrollbar.shadow": "#fff0",
@@ -1086,12 +1083,12 @@
         "menubar.selectionBackground": "#4285f41a",
         "menubar.selectionForeground": "#4285f4",
         "menubar.selectionBorder": "#fff0",
-        "menu.background": "#f6f6f6",
+        "menu.background": "#ffffff",
         "menu.foreground": "#505050",
         "menu.selectionBackground": "#f6f6f6",
         "menu.selectionForeground": "#4285f4",
         "menu.selectionBorder": "#fff0",
-        "menu.border": "#fff0",
+        "menu.border": "#dcdcdca0",
         "menu.separatorBackground": "#e8e8e8",
         "editorWidget.background": "#fafafa",
         "dropdown.border": "#fff0",

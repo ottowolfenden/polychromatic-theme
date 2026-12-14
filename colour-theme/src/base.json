@@ -73,12 +73,12 @@
         {
             "name": "Comment",
             "scope": "comment",
-            "settings": { "foreground": "#545454", "fontStyle": "italic" }
+            "settings": { "foreground": "lightgrey", "fontStyle": "italic" }
         },
         {
             "name": "Comment",
             "scope": "comment punctuation.definition.comment, string.quoted.docstring",
-            "settings": { "foreground": "#545454", "fontStyle": "italic" }
+            "settings": { "foreground": "lightgrey", "fontStyle": "italic" }
         },
         {
             "name": "Punctuation",
@@ -158,7 +158,7 @@
         {
             "name": "CSS properties",
             "scope": "support.type.property-name.css",
-            "settings": { "foreground": "#b2ccd6" }
+            "settings": { "foreground": "palegrey" }
         },
         {
             "name": "HTML tag outer",
@@ -258,7 +258,7 @@
         {
             "name": "C# preprocessor",
             "scope": "source.cs meta.preprocessor",
-            "settings": { "foreground": "#545454" }
+            "settings": { "foreground": "lightgrey" }
         },
         {
             "name": "C# namespace",
@@ -367,7 +367,7 @@
         {
             "name": "Markdown - Fenced Language",
             "scope": ["markup.fenced_code.block"],
-            "settings": { "foreground": "#ffffff90" }
+            "settings": { "foreground": "darkgrey" }
         },
         {
             "name": "Markdown - Blockquote Punctuation",
@@ -575,16 +575,13 @@
         "editorBracketHighlight.foreground3": "brightblue",
         "focusBorder": "@0",
         "foreground": "fg1",
-        "dropdown.background": "#151515",
-        "input.background": "#28282880",
+        "dropdown.background": "bg3",
+        "input.background": "bginputfield",
         "badge.background": "bg1@25",
-        "badge.foreground": "#545454",
+        "badge.foreground": "lightgrey",
         "tab.border": "@0",
         "tab.hoverBackground": "bg1",
         "tab.activeModifiedBorder": "fg4",
-        "tab.inactiveModifiedBorder": "#904348",
-        "tab.unfocusedActiveModifiedBorder": "#c05a60",
-        "tab.unfocusedInactiveModifiedBorder": "#904348",
         "tab.activeForeground": "fg1",
         "tab.inactiveForeground": "fg4",
         "tab.unfocusedActiveForeground": "fg3",
@@ -600,10 +597,10 @@
         "editorLineNumber.foreground": "bg6",
         "editorLineNumber.activeForeground": "fg4",
         "editorCursor.foreground": "lightblue",
-        "editor.selectionBackground": "fg0@20",
-        "editor.inactiveSelectionBackground": "selection",
+        "editor.selectionBackground": "selection@20",
+        "editor.inactiveSelectionBackground": "selection@13",
         "editor.selectionHighlightBackground": "@0",
-        "editor.selectionHighlightBorder": "#ffffff50",
+        "editor.selectionHighlightBorder": "selection@30",
         "editor.wordHighlightBackground": "@0",
         "editor.wordHighlightStrongBackground": "@0",
         "editor.wordHighlightStrongBorder": "@0",
@@ -613,7 +610,7 @@
         "editor.findMatchBorder": "lightblue",
         "editor.findMatchHighlightBorder": "fg0@20",
         "editor.lineHighlightBorder": "@0",
-        "editor.rangeHighlightBackground": "#ffffff0d",
+        "editor.rangeHighlightBackground": "fg0@5",
         "editorWhitespace.foreground": "fg0@20",
         "editorHoverWidget.background": "bg3",
         "editorMarkerNavigation.background": "fg0@4",
@@ -670,7 +667,7 @@
         "terminal.ansiRed": "red",
         "terminal.ansiWhite": "fg1",
         "terminal.ansiYellow": "yellow",
-        "terminal.ansiBrightBlack": "grey",
+        "terminal.ansiBrightBlack": "darkgrey",
         "terminal.ansiBrightBlue": "darkblue",
         "terminal.ansiBrightCyan": "lightblue",
         "terminal.ansiBrightGreen": "green",
@@ -842,8 +839,8 @@
         "extensionButton.border": "@0",
         "button.separator": "bg1@25",
         "extensionButton.separator": "bg1@25",
-        "button.hoverBackground": "lightblue.hover",
-        "extensionButton.prominentHoverBackground": "lightblue.hover",
+        "button.hoverBackground": "lightbluehover",
+        "extensionButton.prominentHoverBackground": "lightbluehover",
         "button.secondaryHoverBackground": "bg5",
         "extensionButton.hoverBackground": "bg5",
         "notificationCenter.border": "bg3",

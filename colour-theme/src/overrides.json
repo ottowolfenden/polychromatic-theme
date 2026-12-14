@@ -1,4 +1,8 @@
 {
-    "dark": { "name": "Polychromatic Theme Dark", "tokenColors": [], "colors": [] },
-    "light": { "name": "Polychromatic Theme Light", "tokenColors": [], "colors": [] }
+    "dark": { "name": "Polychromatic Theme Dark", "tokenColors": [], "colors": {} },
+    "light": {
+        "name": "Polychromatic Theme Light",
+        "tokenColors": [],
+        "colors": { "menu.border": "border", "menu.background": "bg1" }
+    }
 }

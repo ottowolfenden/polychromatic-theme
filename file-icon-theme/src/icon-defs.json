@@ -169,7 +169,11 @@
         "purpose": { "fileExtensions": ["php"], "languageIds": ["php"] }
     },
     { "svg": "description", "colour": "red", "purpose": { "fileExtensions": ["pdf"] } },
-    { "svg": "sticky_note_2", "colour": "grey", "purpose": { "fileExtensions": ["note"] } },
+    {
+        "svg": "sticky_note_2",
+        "colour": "darkgrey",
+        "purpose": { "fileExtensions": ["note"] }
+    },
     {
         "svg": "movie",
         "colour": "pink",
@@ -261,7 +265,7 @@
     { "svg": "_code_java_box", "colour": "orange", "purpose": { "fileExtensions": ["jar"] } },
     {
         "svg": "folder_zip",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": {
             "fileExtensions": [
                 "7z",
@@ -287,7 +291,7 @@
     },
     {
         "svg": "article",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": { "fileExtensions": ["txt"], "languageIds": ["plaintext"] }
     },
     {
@@ -313,7 +317,7 @@
             "fileNames": ["CREDITS", "credits.txt", "credits.md", "credits.md.rendered"]
         }
     },
-    { "svg": "link", "colour": "grey", "purpose": { "fileExtensions": ["url"] } },
+    { "svg": "link", "colour": "darkgrey", "purpose": { "fileExtensions": ["url"] } },
     {
         "svg": "_presentation",
         "colour": "orange",
@@ -377,7 +381,7 @@
     { "svg": "diamond-fill", "colour": "red", "purpose": { "fileExtensions": ["rails"] } },
     {
         "svg": "settings_applications",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": {
             "fileExtensions": [
                 "conf",
@@ -404,7 +408,7 @@
     },
     {
         "svg": "deployed_code",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": {
             "fileExtensions": [
                 "appx",
@@ -471,7 +475,7 @@
     },
     {
         "svg": "subtitles",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": { "fileExtensions": ["ass", "ssa", "smi", "srt"] }
     },
     {
@@ -514,7 +518,7 @@
     },
     {
         "svg": "album",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": {
             "fileExtensions": [
                 "iso",
@@ -556,7 +560,7 @@
     },
     {
         "svg": "visibility_off",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": {
             "languageIds": ["ignore"],
             "fileNames": [
@@ -577,7 +581,7 @@
     },
     {
         "svg": "page_info",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": {
             "languageIds": ["dotenv"],
             "fileNames": [
@@ -602,7 +606,7 @@
     },
     {
         "svg": "desktop_windows",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": { "fileExtensions": ["desktop"] }
     },
     {
@@ -655,7 +659,7 @@
     },
     {
         "svg": "_protobuf",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": { "fileExtensions": ["binpb", "desc", "protoset"] }
     },
     {
@@ -704,7 +708,7 @@
     },
     {
         "svg": "convert_to_text",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": { "fileExtensions": ["bib", "lib"] }
     },
     {
@@ -719,12 +723,12 @@
     },
     {
         "svg": "build_circle",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": { "fileNames": ["makefile"], "languageIds": "makefile" }
     },
     {
         "svg": "_code_ts_config",
-        "colour": "grey",
+        "colour": "darkgrey",
         "purpose": { "fileNames": ["tsconfig.json"] }
     },
     { "svg": "_code_ahk-fill", "colour": "green", "purpose": { "fileExtensions": ["ahk"] } },
