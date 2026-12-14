@@ -679,7 +679,7 @@
         "debugConsole.errorForeground": "red",
         "debugConsole.infoForeground": "lightblue",
         "debugConsole.warningForeground": "yellow",
-        "selection.background": "selection",
+        "selection.background": "selection@15",
         "editorRuler.foreground": "bg6",
         "widget.shadow": "@0",
         "scrollbar.shadow": "@0",

@@ -990,7 +990,7 @@
         "debugConsole.errorForeground": "#ea4335",
         "debugConsole.infoForeground": "#4285f4",
         "debugConsole.warningForeground": "#e2931d",
-        "selection.background": "#4285f4",
+        "selection.background": "#4285f41a",
         "editorRuler.foreground": "#e0e0e0",
         "widget.shadow": "#fff0",
         "scrollbar.shadow": "#fff0",
