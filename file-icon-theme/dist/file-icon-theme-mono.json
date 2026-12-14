@@ -245,8 +245,8 @@
         "gifv": "gif_box-dark-pink",
         "apk": "apk_document-dark-green",
         "aab": "apk_document-dark-green",
-        "todo": "check_circle-dark-orange",
-        "do": "check_circle-dark-orange",
+        "todo": "check_circle-dark-darkgrey",
+        "do": "check_circle-dark-darkgrey",
         "ass": "subtitles-dark-darkgrey",
         "ssa": "subtitles-dark-darkgrey",
         "smi": "subtitles-dark-darkgrey",
@@ -379,21 +379,21 @@
         ".jshintrc": "data_object-dark-lightblue",
         "composer.lock": "data_object-dark-lightblue",
         ".jsbeautifyrc": "data_object-dark-lightblue",
-        "license": "copyright-dark-orange",
-        "license.md": "copyright-dark-orange",
-        "license.md.rendered": "copyright-dark-orange",
-        "license.txt": "copyright-dark-orange",
-        "copying": "copyright-dark-orange",
-        "copying.md": "copyright-dark-orange",
-        "copying.md.rendered": "copyright-dark-orange",
-        "copying.txt": "copyright-dark-orange",
-        "CREDITS": "attribution-dark-orange",
-        "credits.txt": "attribution-dark-orange",
-        "credits.md": "attribution-dark-orange",
-        "credits.md.rendered": "attribution-dark-orange",
-        "README": "info-dark-orange",
-        "readme.md": "info-dark-orange",
-        "readme.md.rendered": "info-dark-orange",
+        "license": "copyright-dark-darkgrey",
+        "license.md": "copyright-dark-darkgrey",
+        "license.md.rendered": "copyright-dark-darkgrey",
+        "license.txt": "copyright-dark-darkgrey",
+        "copying": "copyright-dark-darkgrey",
+        "copying.md": "copyright-dark-darkgrey",
+        "copying.md.rendered": "copyright-dark-darkgrey",
+        "copying.txt": "copyright-dark-darkgrey",
+        "CREDITS": "attribution-dark-darkgrey",
+        "credits.txt": "attribution-dark-darkgrey",
+        "credits.md": "attribution-dark-darkgrey",
+        "credits.md.rendered": "attribution-dark-darkgrey",
+        "README": "info-dark-lightblue",
+        "readme.md": "info-dark-lightblue",
+        "readme.md.rendered": "info-dark-lightblue",
         "qmldir": "_code_qml-dark-green",
         ".editorconfig": "settings_applications-dark-darkgrey",
         ".firebaserc": "settings_applications-dark-darkgrey",
@@ -405,7 +405,7 @@
         ".htaccess": "code_xml-dark-orange",
         "androidmanifest.xml": "android-dark-green",
         ".mailmap": "mail-dark-darkblue",
-        ".browserslistrc": "language-dark-orange",
+        ".browserslistrc": "language-dark-darkgrey",
         ".gitconfig": "_git_box-dark-pink",
         ".gitattributes": "_git_box-dark-pink",
         ".gitmodules": "_git_box-dark-pink",
@@ -442,9 +442,9 @@
         "code_of_conduct.md.rendered": "assignment_turned_in-dark-orange",
         "contributing.md": "assignment-dark-orange",
         "contributing.md.rendered": "assignment-dark-orange",
-        "changelog": "history-dark-orange",
-        "changelog.md": "history-dark-orange",
-        "changelog.md.rendered": "history-dark-orange",
+        "changelog": "history-dark-darkgrey",
+        "changelog.md": "history-dark-darkgrey",
+        "changelog.md.rendered": "history-dark-darkgrey",
         "favicon.ico": "pages-dark-green",
         "favicon.svg": "pages-dark-green",
         "favicon.png": "pages-dark-green",
@@ -706,8 +706,8 @@
             "gifv": "gif_box-light-pink",
             "apk": "apk_document-light-green",
             "aab": "apk_document-light-green",
-            "todo": "check_circle-light-orange",
-            "do": "check_circle-light-orange",
+            "todo": "check_circle-light-darkgrey",
+            "do": "check_circle-light-darkgrey",
             "ass": "subtitles-light-darkgrey",
             "ssa": "subtitles-light-darkgrey",
             "smi": "subtitles-light-darkgrey",
@@ -840,21 +840,21 @@
             ".jshintrc": "data_object-light-lightblue",
             "composer.lock": "data_object-light-lightblue",
             ".jsbeautifyrc": "data_object-light-lightblue",
-            "license": "copyright-light-orange",
-            "license.md": "copyright-light-orange",
-            "license.md.rendered": "copyright-light-orange",
-            "license.txt": "copyright-light-orange",
-            "copying": "copyright-light-orange",
-            "copying.md": "copyright-light-orange",
-            "copying.md.rendered": "copyright-light-orange",
-            "copying.txt": "copyright-light-orange",
-            "CREDITS": "attribution-light-orange",
-            "credits.txt": "attribution-light-orange",
-            "credits.md": "attribution-light-orange",
-            "credits.md.rendered": "attribution-light-orange",
-            "README": "info-light-orange",
-            "readme.md": "info-light-orange",
-            "readme.md.rendered": "info-light-orange",
+            "license": "copyright-light-darkgrey",
+            "license.md": "copyright-light-darkgrey",
+            "license.md.rendered": "copyright-light-darkgrey",
+            "license.txt": "copyright-light-darkgrey",
+            "copying": "copyright-light-darkgrey",
+            "copying.md": "copyright-light-darkgrey",
+            "copying.md.rendered": "copyright-light-darkgrey",
+            "copying.txt": "copyright-light-darkgrey",
+            "CREDITS": "attribution-light-darkgrey",
+            "credits.txt": "attribution-light-darkgrey",
+            "credits.md": "attribution-light-darkgrey",
+            "credits.md.rendered": "attribution-light-darkgrey",
+            "README": "info-light-lightblue",
+            "readme.md": "info-light-lightblue",
+            "readme.md.rendered": "info-light-lightblue",
             "qmldir": "_code_qml-light-green",
             ".editorconfig": "settings_applications-light-darkgrey",
             ".firebaserc": "settings_applications-light-darkgrey",
@@ -866,7 +866,7 @@
             ".htaccess": "code_xml-light-orange",
             "androidmanifest.xml": "android-light-green",
             ".mailmap": "mail-light-darkblue",
-            ".browserslistrc": "language-light-orange",
+            ".browserslistrc": "language-light-darkgrey",
             ".gitconfig": "_git_box-light-pink",
             ".gitattributes": "_git_box-light-pink",
             ".gitmodules": "_git_box-light-pink",
@@ -903,9 +903,9 @@
             "code_of_conduct.md.rendered": "assignment_turned_in-light-orange",
             "contributing.md": "assignment-light-orange",
             "contributing.md.rendered": "assignment-light-orange",
-            "changelog": "history-light-orange",
-            "changelog.md": "history-light-orange",
-            "changelog.md.rendered": "history-light-orange",
+            "changelog": "history-light-darkgrey",
+            "changelog.md": "history-light-darkgrey",
+            "changelog.md.rendered": "history-light-darkgrey",
             "favicon.ico": "pages-light-green",
             "favicon.svg": "pages-light-green",
             "favicon.png": "pages-light-green",
@@ -1043,11 +1043,11 @@
         "article-light-darkgrey": {
             "iconPath": "./svgs/light-mono/article-darkgrey.svg"
         },
-        "copyright-light-orange": {
-            "iconPath": "./svgs/light-mono/copyright-orange.svg"
+        "copyright-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/copyright-darkgrey.svg"
         },
-        "attribution-light-orange": {
-            "iconPath": "./svgs/light-mono/attribution-orange.svg"
+        "attribution-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/attribution-darkgrey.svg"
         },
         "link-light-darkgrey": {
             "iconPath": "./svgs/light-mono/link-darkgrey.svg"
@@ -1061,8 +1061,8 @@
         "music_note-light-red": {
             "iconPath": "./svgs/light-mono/music_note-red.svg"
         },
-        "info-light-orange": {
-            "iconPath": "./svgs/light-mono/info-orange.svg"
+        "info-light-lightblue": {
+            "iconPath": "./svgs/light-mono/info-lightblue.svg"
         },
         "_tex-light-green": {
             "iconPath": "./svgs/light-mono/_tex-green.svg"
@@ -1109,8 +1109,8 @@
         "apk_document-light-green": {
             "iconPath": "./svgs/light-mono/apk_document-green.svg"
         },
-        "check_circle-light-orange": {
-            "iconPath": "./svgs/light-mono/check_circle-orange.svg"
+        "check_circle-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/check_circle-darkgrey.svg"
         },
         "subtitles-light-darkgrey": {
             "iconPath": "./svgs/light-mono/subtitles-darkgrey.svg"
@@ -1130,8 +1130,8 @@
         "album-light-darkgrey": {
             "iconPath": "./svgs/light-mono/album-darkgrey.svg"
         },
-        "language-light-orange": {
-            "iconPath": "./svgs/light-mono/language-orange.svg"
+        "language-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/language-darkgrey.svg"
         },
         "_git_box-light-pink": {
             "iconPath": "./svgs/light-mono/_git_box-pink.svg"
@@ -1190,8 +1190,8 @@
         "assignment-light-orange": {
             "iconPath": "./svgs/light-mono/assignment-orange.svg"
         },
-        "history-light-orange": {
-            "iconPath": "./svgs/light-mono/history-orange.svg"
+        "history-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/history-darkgrey.svg"
         },
         "pages-light-green": {
             "iconPath": "./svgs/light-mono/pages-green.svg"
@@ -1337,11 +1337,11 @@
         "article-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/article-darkgrey.svg"
         },
-        "copyright-dark-orange": {
-            "iconPath": "./svgs/dark-mono/copyright-orange.svg"
+        "copyright-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/copyright-darkgrey.svg"
         },
-        "attribution-dark-orange": {
-            "iconPath": "./svgs/dark-mono/attribution-orange.svg"
+        "attribution-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/attribution-darkgrey.svg"
         },
         "link-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/link-darkgrey.svg"
@@ -1355,8 +1355,8 @@
         "music_note-dark-red": {
             "iconPath": "./svgs/dark-mono/music_note-red.svg"
         },
-        "info-dark-orange": {
-            "iconPath": "./svgs/dark-mono/info-orange.svg"
+        "info-dark-lightblue": {
+            "iconPath": "./svgs/dark-mono/info-lightblue.svg"
         },
         "_tex-dark-green": {
             "iconPath": "./svgs/dark-mono/_tex-green.svg"
@@ -1403,8 +1403,8 @@
         "apk_document-dark-green": {
             "iconPath": "./svgs/dark-mono/apk_document-green.svg"
         },
-        "check_circle-dark-orange": {
-            "iconPath": "./svgs/dark-mono/check_circle-orange.svg"
+        "check_circle-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/check_circle-darkgrey.svg"
         },
         "subtitles-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/subtitles-darkgrey.svg"
@@ -1424,8 +1424,8 @@
         "album-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/album-darkgrey.svg"
         },
-        "language-dark-orange": {
-            "iconPath": "./svgs/dark-mono/language-orange.svg"
+        "language-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/language-darkgrey.svg"
         },
         "_git_box-dark-pink": {
             "iconPath": "./svgs/dark-mono/_git_box-pink.svg"
@@ -1484,8 +1484,8 @@
         "assignment-dark-orange": {
             "iconPath": "./svgs/dark-mono/assignment-orange.svg"
         },
-        "history-dark-orange": {
-            "iconPath": "./svgs/dark-mono/history-orange.svg"
+        "history-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/history-darkgrey.svg"
         },
         "pages-dark-green": {
             "iconPath": "./svgs/dark-mono/pages-green.svg"

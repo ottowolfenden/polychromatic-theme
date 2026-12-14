@@ -296,7 +296,7 @@
     },
     {
         "svg": "copyright",
-        "colour": "orange",
+        "colour": "darkgrey",
         "purpose": {
             "fileNames": [
                 "license",
@@ -312,7 +312,7 @@
     },
     {
         "svg": "attribution",
-        "colour": "orange",
+        "colour": "darkgrey",
         "purpose": {
             "fileNames": ["CREDITS", "credits.txt", "credits.md", "credits.md.rendered"]
         }
@@ -349,7 +349,7 @@
     },
     {
         "svg": "info",
-        "colour": "orange",
+        "colour": "lightblue",
         "purpose": { "fileNames": ["README", "readme.md", "readme.md.rendered"] }
     },
     { "svg": "_tex", "colour": "green", "purpose": { "fileExtensions": ["sty", "tex"] } },
@@ -470,7 +470,7 @@
     },
     {
         "svg": "check_circle",
-        "colour": "orange",
+        "colour": "darkgrey",
         "purpose": { "fileExtensions": ["todo", "do"] }
     },
     {
@@ -540,7 +540,11 @@
             ]
         }
     },
-    { "svg": "language", "colour": "orange", "purpose": { "fileNames": [".browserslistrc"] } },
+    {
+        "svg": "language",
+        "colour": "darkgrey",
+        "purpose": { "fileNames": [".browserslistrc"] }
+    },
     {
         "svg": "_git_box",
         "colour": "pink",
@@ -698,7 +702,7 @@
     },
     {
         "svg": "history",
-        "colour": "orange",
+        "colour": "darkgrey",
         "purpose": { "fileNames": ["changelog", "changelog.md", "changelog.md.rendered"] }
     },
     {
