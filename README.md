@@ -12,7 +12,7 @@
             width="700"></source>
         <img src="assets/title-light.png" alt="Polychromatic Theme">
     </picture>
-    <h3>A colour theme, file icon theme and product icon theme for VS Code which supports light and dark mode.</h3>
+    <h3>A colour theme, file icon theme and product icon theme for VS Code.</h3>
 </div>
 
 <br>
@@ -36,7 +36,15 @@ Or download the VSIX file from [Releases](https://github.com/ottowolfenden/polyc
 
 On first install, the theme should be set automatically, but if this fails, launch the command palette with <kbd>Ctrl</kbd>+<kbd>Shift</kbd><kbd>P</kbd> and search for "Polychromatic Theme: Apply Theme Settings".
 
-Or click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme" to set each theme individually. There is a light and dark colour theme, a colour and monochrome file icon theme and one product icon theme available.
+Or click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme" to set each theme individually. The full list of themes provided by this extension and the settings values are below.
+- Color Themes
+    - Polychromatic Dark Colour Theme (`polychromatic-dark-colour-theme`)
+    - Polychromatic Light Colour Theme (`polychromatic-light-colour-theme`)
+- File Icon Themes
+    - Polychromatic File Icon Theme (`polychromatic-file-icon-theme`)
+    - Polychromatic File Icon Theme Monochrome (`polychromatic-file-icon-theme-mono`)
+- Product Icon Themes
+    - Polychromatic Product Icon Theme (`polychromatic-product-icon-theme`)
 
 ## Screenshots
 The screenshots below are examples of the theme applied (scaled up so they are easier to view).
