@@ -931,7 +931,7 @@
         "panel.background": "#000000",
         "panel.border": "#212121a0",
         "panelTitle.activeBorder": "#89ddff",
-        "panelTitle.inactiveForeground": "#eeeeee",
+        "panelTitle.inactiveForeground": "#808080",
         "notebook.focusedCellBorder": "#89ddff",
         "notebook.inactiveFocusedCellBorder": "#89ddff4d",
         "statusBar.background": "#0e0e0e",

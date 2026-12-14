@@ -620,7 +620,7 @@
         "panel.background": "bg1",
         "panel.border": "border",
         "panelTitle.activeBorder": "lightblue",
-        "panelTitle.inactiveForeground": "fg1",
+        "panelTitle.inactiveForeground": "fg3",
         "notebook.focusedCellBorder": "lightblue",
         "notebook.inactiveFocusedCellBorder": "lightblue@30",
         "statusBar.background": "bg2",
