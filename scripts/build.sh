@@ -11,11 +11,11 @@ for arg do
     [[ "$arg" == "file" ]] && (
         cd file-icon-theme/src &&
         npx tsc && {
+            node validate.mjs || exit 1
             rm -rf ../dist/svgs
             mkdir -p ../dist/svgs/{dark,light,dark-mono,light-mono}
             node generate-svgs.mjs
             node generate-theme.mjs
-            node validate.mjs
             ./generate-test-files.sh
         }
     )

@@ -1,17 +1,29 @@
-import { purposeKeys, allIconDefs, set, specialPurposes, toJSON } from "../../defs.mjs";
+import {
+    purposeKeys,
+    allIconDefs,
+    set,
+    specialPurposes,
+    toJSON,
+    entriesMap
+} from "../../defs.mjs";
 
-const dupes = purposeKeys.flatMap(purposeKey =>
-    set(
-        allIconDefs
-            .filter(d => typeof d.purpose === "object" && purposeKey in d.purpose)
-            .flatMap(d => d.purpose[purposeKey])
-            .filter(
-                a =>
-                    a &&
-                    allIconDefs.flatMap(d => d.purpose[purposeKey]).filter(b => a == b)
-                        .length > 1
+const dupes = Object.fromEntries(
+    purposeKeys
+        .map(k => [
+            k,
+            set(
+                allIconDefs
+                    .filter(d => typeof d.purpose === "object" && k in d.purpose)
+                    .flatMap(d => d.purpose[k])
+                    .filter(
+                        a =>
+                            a &&
+                            allIconDefs.flatMap(d => d.purpose[k]).filter(b => a == b).length >
+                                1
+                    )
             )
-    )
+        ])
+        .filter(([_, v]) => v && v.length > 0)
 );
 
 const incorrectTypes = allIconDefs.filter(
@@ -24,13 +36,16 @@ const incorrectTypes = allIconDefs.filter(
                 !Object.values(d.purpose).every(v => Array.isArray(v))))
 );
 
-const errors = [
-    ...dupes.map(d => ["duplicate", d]),
-    ...incorrectTypes.map(d => ["incorrect type", d])
-];
+const errors = {
+    ...entriesMap(dupes, ([k, v]) => [`duplicate ${k}`, v]),
+    ...(incorrectTypes.length > 0 ? { incorrectTypes } : {})
+};
 
-if (errors.length > 0)
+if (Object.keys(errors).length > 0)
     throw new Error(
-        `errors found in icon-defs.json:\n` +
-            `${errors.reduce((acc, [type, error]) => acc + `\n\x1b[31m${type}\x1b[0m:\n${toJSON(error)}\n`, "")}`
+        "errors found in icon-defs.json:\n" +
+            Object.entries(errors).reduce(
+                (acc, [type, error]) => acc + `\n\x1b[31m${type}\x1b[0m:\n${toJSON(error)}\n`,
+                ""
+            )
     );
