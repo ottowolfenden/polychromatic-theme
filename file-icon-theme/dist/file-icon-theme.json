@@ -326,7 +326,9 @@
         "cert": "verified-dark-purple",
         "crt": "verified-dark-purple",
         "coffee": "coffee-dark-orange",
-        "ahk": "_code_ahk-fill-dark-green"
+        "ahk": "_code_ahk-fill-dark-green",
+        "dockerfile": "_code_docker-fill-dark-darkblue",
+        "containerfile": "_code_docker-fill-dark-darkblue"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -371,7 +373,11 @@
         "python": "_code_python-dark-lightblue",
         "r": "_code_r-dark-darkblue",
         "proto3": "_protobuf-dark-lightblue",
-        "cmake": "_code_cmake-dark-darkblue"
+        "cmake": "_code_cmake-dark-darkblue",
+        "coffeescript": "coffee-dark-orange",
+        "makefile": "build_circle-dark-darkgrey",
+        "dockerfile": "_code_docker-fill-dark-darkblue",
+        "dockercompose": "_code_docker-fill-dark-darkblue"
     },
     "fileNames": {
         ".prettierrc": "data_object-dark-lightblue",
@@ -424,7 +430,6 @@
         ".buildignore-sync": "visibility_off-dark-darkgrey",
         ".buildignore": "visibility_off-dark-darkgrey",
         ".vscodeignore": "visibility_off-dark-darkgrey",
-        ".dockerignore": "visibility_off-dark-darkgrey",
         ".env": "page_info-dark-darkgrey",
         ".env.development": "page_info-dark-darkgrey",
         ".env.testing": "page_info-dark-darkgrey",
@@ -458,7 +463,32 @@
         "webpack.dev.babel.js": "_code_webpack-dark-darkblue",
         "webpack.prod.babel.js": "_code_webpack-dark-darkblue",
         "webpack.common.js": "_code_webpack-dark-darkblue",
-        "webpackfile.js": "_code_webpack-dark-darkblue"
+        "webpackfile.js": "_code_webpack-dark-darkblue",
+        "docker-compose.yml": "_code_docker-dark-darkblue",
+        "docker-compose.yaml": "_code_docker-dark-darkblue",
+        "docker-bake.hcl": "_code_docker-dark-darkblue",
+        "docker-bake.json": "_code_docker-dark-darkblue",
+        ".dockerignore": "_code_docker-dark-darkblue",
+        "docker-compose.override.yml": "_code_docker-dark-darkblue",
+        "docker-compose.override.yaml": "_code_docker-dark-darkblue",
+        "docker-compose.dev.yml": "_code_docker-dark-darkblue",
+        "docker-compose.dev.yaml": "_code_docker-dark-darkblue",
+        "docker-compose.prod.yml": "_code_docker-dark-darkblue",
+        "docker-compose.prod.yaml": "_code_docker-dark-darkblue",
+        "docker-compose.test.yml": "_code_docker-dark-darkblue",
+        "docker-compose.test.yaml": "_code_docker-dark-darkblue",
+        "compose.override.yml": "_code_docker-dark-darkblue",
+        "compose.override.yaml": "_code_docker-dark-darkblue",
+        "docker-bake.override.hcl": "_code_docker-dark-darkblue",
+        "docker-stack.yml": "_code_docker-dark-darkblue",
+        "docker-stack.yaml": "_code_docker-dark-darkblue",
+        "dockerfile": "_code_docker-fill-dark-darkblue",
+        "containerfile": "_code_docker-fill-dark-darkblue",
+        "dockerfile.dev": "_code_docker-fill-dark-darkblue",
+        "dockerfile.prod": "_code_docker-fill-dark-darkblue",
+        "dockerfile.test": "_code_docker-fill-dark-darkblue",
+        "dockerfile.local": "_code_docker-fill-dark-darkblue",
+        "dockerfile.production": "_code_docker-fill-dark-darkblue"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -787,7 +817,9 @@
             "cert": "verified-light-purple",
             "crt": "verified-light-purple",
             "coffee": "coffee-light-orange",
-            "ahk": "_code_ahk-fill-light-green"
+            "ahk": "_code_ahk-fill-light-green",
+            "dockerfile": "_code_docker-fill-light-darkblue",
+            "containerfile": "_code_docker-fill-light-darkblue"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -832,7 +864,11 @@
             "python": "_code_python-light-lightblue",
             "r": "_code_r-light-darkblue",
             "proto3": "_protobuf-light-lightblue",
-            "cmake": "_code_cmake-light-darkblue"
+            "cmake": "_code_cmake-light-darkblue",
+            "coffeescript": "coffee-light-orange",
+            "makefile": "build_circle-light-darkgrey",
+            "dockerfile": "_code_docker-fill-light-darkblue",
+            "dockercompose": "_code_docker-fill-light-darkblue"
         },
         "fileNames": {
             ".prettierrc": "data_object-light-lightblue",
@@ -885,7 +921,6 @@
             ".buildignore-sync": "visibility_off-light-darkgrey",
             ".buildignore": "visibility_off-light-darkgrey",
             ".vscodeignore": "visibility_off-light-darkgrey",
-            ".dockerignore": "visibility_off-light-darkgrey",
             ".env": "page_info-light-darkgrey",
             ".env.development": "page_info-light-darkgrey",
             ".env.testing": "page_info-light-darkgrey",
@@ -919,7 +954,32 @@
             "webpack.dev.babel.js": "_code_webpack-light-darkblue",
             "webpack.prod.babel.js": "_code_webpack-light-darkblue",
             "webpack.common.js": "_code_webpack-light-darkblue",
-            "webpackfile.js": "_code_webpack-light-darkblue"
+            "webpackfile.js": "_code_webpack-light-darkblue",
+            "docker-compose.yml": "_code_docker-light-darkblue",
+            "docker-compose.yaml": "_code_docker-light-darkblue",
+            "docker-bake.hcl": "_code_docker-light-darkblue",
+            "docker-bake.json": "_code_docker-light-darkblue",
+            ".dockerignore": "_code_docker-light-darkblue",
+            "docker-compose.override.yml": "_code_docker-light-darkblue",
+            "docker-compose.override.yaml": "_code_docker-light-darkblue",
+            "docker-compose.dev.yml": "_code_docker-light-darkblue",
+            "docker-compose.dev.yaml": "_code_docker-light-darkblue",
+            "docker-compose.prod.yml": "_code_docker-light-darkblue",
+            "docker-compose.prod.yaml": "_code_docker-light-darkblue",
+            "docker-compose.test.yml": "_code_docker-light-darkblue",
+            "docker-compose.test.yaml": "_code_docker-light-darkblue",
+            "compose.override.yml": "_code_docker-light-darkblue",
+            "compose.override.yaml": "_code_docker-light-darkblue",
+            "docker-bake.override.hcl": "_code_docker-light-darkblue",
+            "docker-stack.yml": "_code_docker-light-darkblue",
+            "docker-stack.yaml": "_code_docker-light-darkblue",
+            "dockerfile": "_code_docker-fill-light-darkblue",
+            "containerfile": "_code_docker-fill-light-darkblue",
+            "dockerfile.dev": "_code_docker-fill-light-darkblue",
+            "dockerfile.prod": "_code_docker-fill-light-darkblue",
+            "dockerfile.test": "_code_docker-fill-light-darkblue",
+            "dockerfile.local": "_code_docker-fill-light-darkblue",
+            "dockerfile.production": "_code_docker-fill-light-darkblue"
         }
     },
     "iconDefinitions": {
@@ -1217,6 +1277,12 @@
         "_code_webpack-light-darkblue": {
             "iconPath": "./svgs/light/_code_webpack-darkblue.svg"
         },
+        "_code_docker-light-darkblue": {
+            "iconPath": "./svgs/light/_code_docker-darkblue.svg"
+        },
+        "_code_docker-fill-light-darkblue": {
+            "iconPath": "./svgs/light/_code_docker-fill-darkblue.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1510,6 +1576,12 @@
         },
         "_code_webpack-dark-darkblue": {
             "iconPath": "./svgs/dark/_code_webpack-darkblue.svg"
+        },
+        "_code_docker-dark-darkblue": {
+            "iconPath": "./svgs/dark/_code_docker-darkblue.svg"
+        },
+        "_code_docker-fill-dark-darkblue": {
+            "iconPath": "./svgs/dark/_code_docker-fill-darkblue.svg"
         }
     }
 }
