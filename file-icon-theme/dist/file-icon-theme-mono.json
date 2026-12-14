@@ -99,7 +99,7 @@
         "toml": "_toml-dark-red",
         "php": "_code_php-fill-dark-darkblue",
         "pdf": "description-dark-red",
-        "note": "sticky_note_2-dark-grey",
+        "note": "sticky_note_2-dark-darkgrey",
         "avi": "movie-dark-pink",
         "flv": "movie-dark-pink",
         "m2v": "movie-dark-pink",
@@ -153,22 +153,22 @@
         "java": "_code_java-fill-dark-orange",
         "jsp": "_code_java-fill-dark-orange",
         "jar": "_code_java_box-dark-orange",
-        "7z": "folder_zip-dark-grey",
-        "vsix": "folder_zip-dark-grey",
-        "7zip": "folder_zip-dark-grey",
-        "bzip2": "folder_zip-dark-grey",
-        "gz": "folder_zip-dark-grey",
-        "gzip": "folder_zip-dark-grey",
-        "pzip": "folder_zip-dark-grey",
-        "rar": "folder_zip-dark-grey",
-        "tar": "folder_zip-dark-grey",
-        "tgz": "folder_zip-dark-grey",
-        "wim": "folder_zip-dark-grey",
-        "xz": "folder_zip-dark-grey",
-        "zip": "folder_zip-dark-grey",
+        "7z": "folder_zip-dark-darkgrey",
+        "vsix": "folder_zip-dark-darkgrey",
+        "7zip": "folder_zip-dark-darkgrey",
+        "bzip2": "folder_zip-dark-darkgrey",
+        "gz": "folder_zip-dark-darkgrey",
+        "gzip": "folder_zip-dark-darkgrey",
+        "pzip": "folder_zip-dark-darkgrey",
+        "rar": "folder_zip-dark-darkgrey",
+        "tar": "folder_zip-dark-darkgrey",
+        "tgz": "folder_zip-dark-darkgrey",
+        "wim": "folder_zip-dark-darkgrey",
+        "xz": "folder_zip-dark-darkgrey",
+        "zip": "folder_zip-dark-darkgrey",
         "xaml": "_code_xaml-fill-dark-darkblue",
-        "txt": "article-dark-grey",
-        "url": "link-dark-grey",
+        "txt": "article-dark-darkgrey",
+        "url": "link-dark-darkgrey",
         "pot": "_presentation-dark-orange",
         "potm": "_presentation-dark-orange",
         "potx": "_presentation-dark-orange",
@@ -201,29 +201,29 @@
         "lock": "diamond-dark-red",
         "rb": "diamond-dark-red",
         "rails": "diamond-fill-dark-red",
-        "conf": "settings_applications-dark-grey",
-        "config": "settings_applications-dark-grey",
-        "cfg": "settings_applications-dark-grey",
-        "prefs": "settings_applications-dark-grey",
-        "properties": "settings_applications-dark-grey",
-        "props": "settings_applications-dark-grey",
-        "settings": "settings_applications-dark-grey",
-        "ini": "settings_applications-dark-grey",
-        "list": "settings_applications-dark-grey",
-        "appx": "deployed_code-dark-grey",
-        "app": "deployed_code-dark-grey",
-        "dmg": "deployed_code-dark-grey",
-        "deb": "deployed_code-dark-grey",
-        "hpkg": "deployed_code-dark-grey",
-        "ipg": "deployed_code-dark-grey",
-        "msi": "deployed_code-dark-grey",
-        "rpm": "deployed_code-dark-grey",
-        "sis": "deployed_code-dark-grey",
-        "sisx": "deployed_code-dark-grey",
-        "xap": "deployed_code-dark-grey",
-        "appimage": "deployed_code-dark-grey",
-        "dll": "deployed_code-dark-grey",
-        "exe": "deployed_code-dark-grey",
+        "conf": "settings_applications-dark-darkgrey",
+        "config": "settings_applications-dark-darkgrey",
+        "cfg": "settings_applications-dark-darkgrey",
+        "prefs": "settings_applications-dark-darkgrey",
+        "properties": "settings_applications-dark-darkgrey",
+        "props": "settings_applications-dark-darkgrey",
+        "settings": "settings_applications-dark-darkgrey",
+        "ini": "settings_applications-dark-darkgrey",
+        "list": "settings_applications-dark-darkgrey",
+        "appx": "deployed_code-dark-darkgrey",
+        "app": "deployed_code-dark-darkgrey",
+        "dmg": "deployed_code-dark-darkgrey",
+        "deb": "deployed_code-dark-darkgrey",
+        "hpkg": "deployed_code-dark-darkgrey",
+        "ipg": "deployed_code-dark-darkgrey",
+        "msi": "deployed_code-dark-darkgrey",
+        "rpm": "deployed_code-dark-darkgrey",
+        "sis": "deployed_code-dark-darkgrey",
+        "sisx": "deployed_code-dark-darkgrey",
+        "xap": "deployed_code-dark-darkgrey",
+        "appimage": "deployed_code-dark-darkgrey",
+        "dll": "deployed_code-dark-darkgrey",
+        "exe": "deployed_code-dark-darkgrey",
         "dtd": "code_xml-dark-orange",
         "iml": "code_xml-dark-orange",
         "manifest": "code_xml-dark-orange",
@@ -247,10 +247,10 @@
         "aab": "apk_document-dark-green",
         "todo": "check_circle-dark-orange",
         "do": "check_circle-dark-orange",
-        "ass": "subtitles-dark-grey",
-        "ssa": "subtitles-dark-grey",
-        "smi": "subtitles-dark-grey",
-        "srt": "subtitles-dark-grey",
+        "ass": "subtitles-dark-darkgrey",
+        "ssa": "subtitles-dark-darkgrey",
+        "smi": "subtitles-dark-darkgrey",
+        "srt": "subtitles-dark-darkgrey",
         "mhtml": "web-dark-orange",
         "maff": "web-dark-orange",
         "webarchive": "web-dark-orange",
@@ -275,26 +275,26 @@
         "igs": "_file_3d-dark-green",
         "usda": "_file_3d-dark-green",
         "usdc": "_file_3d-dark-green",
-        "iso": "album-dark-grey",
-        "rom": "album-dark-grey",
-        "bin": "album-dark-grey",
-        "vhd": "album-dark-grey",
-        "vhdx": "album-dark-grey",
-        "qcow2": "album-dark-grey",
-        "vmdk": "album-dark-grey",
-        "nrg": "album-dark-grey",
-        "mdf": "album-dark-grey",
-        "mds": "album-dark-grey",
-        "cue": "album-dark-grey",
-        "chd": "album-dark-grey",
-        "esd": "album-dark-grey",
-        "udf": "album-dark-grey",
-        "vcd": "album-dark-grey",
-        "zso": "album-dark-grey",
+        "iso": "album-dark-darkgrey",
+        "rom": "album-dark-darkgrey",
+        "bin": "album-dark-darkgrey",
+        "vhd": "album-dark-darkgrey",
+        "vhdx": "album-dark-darkgrey",
+        "qcow2": "album-dark-darkgrey",
+        "vmdk": "album-dark-darkgrey",
+        "nrg": "album-dark-darkgrey",
+        "mdf": "album-dark-darkgrey",
+        "mds": "album-dark-darkgrey",
+        "cue": "album-dark-darkgrey",
+        "chd": "album-dark-darkgrey",
+        "esd": "album-dark-darkgrey",
+        "udf": "album-dark-darkgrey",
+        "vcd": "album-dark-darkgrey",
+        "zso": "album-dark-darkgrey",
         "patch": "_git_box-dark-pink",
         "rs": "_code_rust-dark-orange",
         "jl": "workspaces-fill-dark-pink",
-        "desktop": "desktop_windows-dark-grey",
+        "desktop": "desktop_windows-dark-darkgrey",
         "jsx": "_atom-dark-yellow",
         "tsx": "_atom-dark-darkblue",
         "py": "_code_python-dark-lightblue",
@@ -315,13 +315,13 @@
         "pbtxt": "_protobuf-dark-lightblue",
         "textproto": "_protobuf-dark-lightblue",
         "prototxt": "_protobuf-dark-lightblue",
-        "binpb": "_protobuf-dark-grey",
-        "desc": "_protobuf-dark-grey",
-        "protoset": "_protobuf-dark-grey",
+        "binpb": "_protobuf-dark-darkgrey",
+        "desc": "_protobuf-dark-darkgrey",
+        "protoset": "_protobuf-dark-darkgrey",
         "cmake": "_code_cmake-dark-darkblue",
         "cmake.in": "_code_cmake-dark-darkblue",
-        "bib": "convert_to_text-dark-grey",
-        "lib": "convert_to_text-dark-grey",
+        "bib": "convert_to_text-dark-darkgrey",
+        "lib": "convert_to_text-dark-darkgrey",
         "cer": "verified-dark-purple",
         "cert": "verified-dark-purple",
         "crt": "verified-dark-purple",
@@ -351,19 +351,19 @@
         "csharp": "_code_csharp-fill-dark-purple",
         "haskell": "_code_hs-dark-purple",
         "java": "_code_java-fill-dark-orange",
-        "plaintext": "article-dark-grey",
+        "plaintext": "article-dark-darkgrey",
         "lua": "_code_lua-dark-darkblue",
         "qml": "_code_qml-fill-dark-green",
         "ruby": "diamond-dark-red",
-        "properties": "settings_applications-dark-grey",
+        "properties": "settings_applications-dark-darkgrey",
         "xml": "code_xml-dark-orange",
         "xsl": "code_xml-dark-orange",
         "diff": "_file_diff-dark-pink",
         "git-commit": "_git_box-dark-pink",
         "git-rebase": "_git_box-dark-pink",
         "git": "_git_box-dark-pink",
-        "ignore": "visibility_off-dark-grey",
-        "dotenv": "page_info-dark-grey",
+        "ignore": "visibility_off-dark-darkgrey",
+        "dotenv": "page_info-dark-darkgrey",
         "rust": "_code_rust-dark-orange",
         "julia": "workspaces-fill-dark-pink",
         "javascriptreact": "_atom-dark-yellow",
@@ -395,13 +395,13 @@
         "readme.md": "info-dark-orange",
         "readme.md.rendered": "info-dark-orange",
         "qmldir": "_code_qml-dark-green",
-        ".editorconfig": "settings_applications-dark-grey",
-        ".firebaserc": "settings_applications-dark-grey",
-        ".shellcheckrc": "settings_applications-dark-grey",
-        ".nvmrc": "settings_applications-dark-grey",
-        ".stylelintrc": "settings_applications-dark-grey",
-        ".yarnrc": "settings_applications-dark-grey",
-        "postcssrc": "settings_applications-dark-grey",
+        ".editorconfig": "settings_applications-dark-darkgrey",
+        ".firebaserc": "settings_applications-dark-darkgrey",
+        ".shellcheckrc": "settings_applications-dark-darkgrey",
+        ".nvmrc": "settings_applications-dark-darkgrey",
+        ".stylelintrc": "settings_applications-dark-darkgrey",
+        ".yarnrc": "settings_applications-dark-darkgrey",
+        "postcssrc": "settings_applications-dark-darkgrey",
         ".htaccess": "code_xml-dark-orange",
         "androidmanifest.xml": "android-dark-green",
         ".mailmap": "mail-dark-darkblue",
@@ -413,24 +413,24 @@
         "git-history": "_git_box-dark-pink",
         ".gitignore-sync": "_git_box-dark-pink",
         ".gitignore": "_git_box-dark-pink",
-        ".stylelintignore-sync": "visibility_off-dark-grey",
-        ".stylelintignore": "visibility_off-dark-grey",
-        ".prettierignore-sync": "visibility_off-dark-grey",
-        ".prettierignore": "visibility_off-dark-grey",
-        ".jshintignore-sync": "visibility_off-dark-grey",
-        ".jshintignore": "visibility_off-dark-grey",
-        ".eslintignore-sync": "visibility_off-dark-grey",
-        ".eslintignore": "visibility_off-dark-grey",
-        ".buildignore-sync": "visibility_off-dark-grey",
-        ".buildignore": "visibility_off-dark-grey",
-        ".vscodeignore": "visibility_off-dark-grey",
-        ".dockerignore": "visibility_off-dark-grey",
-        ".env": "page_info-dark-grey",
-        ".env.development": "page_info-dark-grey",
-        ".env.testing": "page_info-dark-grey",
-        ".env.staging": "page_info-dark-grey",
-        ".env.production": "page_info-dark-grey",
-        ".env.local": "page_info-dark-grey",
+        ".stylelintignore-sync": "visibility_off-dark-darkgrey",
+        ".stylelintignore": "visibility_off-dark-darkgrey",
+        ".prettierignore-sync": "visibility_off-dark-darkgrey",
+        ".prettierignore": "visibility_off-dark-darkgrey",
+        ".jshintignore-sync": "visibility_off-dark-darkgrey",
+        ".jshintignore": "visibility_off-dark-darkgrey",
+        ".eslintignore-sync": "visibility_off-dark-darkgrey",
+        ".eslintignore": "visibility_off-dark-darkgrey",
+        ".buildignore-sync": "visibility_off-dark-darkgrey",
+        ".buildignore": "visibility_off-dark-darkgrey",
+        ".vscodeignore": "visibility_off-dark-darkgrey",
+        ".dockerignore": "visibility_off-dark-darkgrey",
+        ".env": "page_info-dark-darkgrey",
+        ".env.development": "page_info-dark-darkgrey",
+        ".env.testing": "page_info-dark-darkgrey",
+        ".env.staging": "page_info-dark-darkgrey",
+        ".env.production": "page_info-dark-darkgrey",
+        ".env.local": "page_info-dark-darkgrey",
         ".npmignore": "_code_npm-dark-red",
         ".npmignore-sync": "_code_npm-dark-red",
         ".npmrc": "_code_npm-dark-red",
@@ -448,8 +448,8 @@
         "favicon.ico": "pages-dark-green",
         "favicon.svg": "pages-dark-green",
         "favicon.png": "pages-dark-green",
-        "makefile": "build_circle-dark-grey",
-        "tsconfig.json": "_code_ts_config-dark-grey",
+        "makefile": "build_circle-dark-darkgrey",
+        "tsconfig.json": "_code_ts_config-dark-darkgrey",
         "webpack.js": "_code_webpack-dark-darkblue",
         "webpack.config.js": "_code_webpack-dark-darkblue",
         "webpack.dev.js": "_code_webpack-dark-darkblue",
@@ -560,7 +560,7 @@
             "toml": "_toml-light-red",
             "php": "_code_php-fill-light-darkblue",
             "pdf": "description-light-red",
-            "note": "sticky_note_2-light-grey",
+            "note": "sticky_note_2-light-darkgrey",
             "avi": "movie-light-pink",
             "flv": "movie-light-pink",
             "m2v": "movie-light-pink",
@@ -614,22 +614,22 @@
             "java": "_code_java-fill-light-orange",
             "jsp": "_code_java-fill-light-orange",
             "jar": "_code_java_box-light-orange",
-            "7z": "folder_zip-light-grey",
-            "vsix": "folder_zip-light-grey",
-            "7zip": "folder_zip-light-grey",
-            "bzip2": "folder_zip-light-grey",
-            "gz": "folder_zip-light-grey",
-            "gzip": "folder_zip-light-grey",
-            "pzip": "folder_zip-light-grey",
-            "rar": "folder_zip-light-grey",
-            "tar": "folder_zip-light-grey",
-            "tgz": "folder_zip-light-grey",
-            "wim": "folder_zip-light-grey",
-            "xz": "folder_zip-light-grey",
-            "zip": "folder_zip-light-grey",
+            "7z": "folder_zip-light-darkgrey",
+            "vsix": "folder_zip-light-darkgrey",
+            "7zip": "folder_zip-light-darkgrey",
+            "bzip2": "folder_zip-light-darkgrey",
+            "gz": "folder_zip-light-darkgrey",
+            "gzip": "folder_zip-light-darkgrey",
+            "pzip": "folder_zip-light-darkgrey",
+            "rar": "folder_zip-light-darkgrey",
+            "tar": "folder_zip-light-darkgrey",
+            "tgz": "folder_zip-light-darkgrey",
+            "wim": "folder_zip-light-darkgrey",
+            "xz": "folder_zip-light-darkgrey",
+            "zip": "folder_zip-light-darkgrey",
             "xaml": "_code_xaml-fill-light-darkblue",
-            "txt": "article-light-grey",
-            "url": "link-light-grey",
+            "txt": "article-light-darkgrey",
+            "url": "link-light-darkgrey",
             "pot": "_presentation-light-orange",
             "potm": "_presentation-light-orange",
             "potx": "_presentation-light-orange",
@@ -662,29 +662,29 @@
             "lock": "diamond-light-red",
             "rb": "diamond-light-red",
             "rails": "diamond-fill-light-red",
-            "conf": "settings_applications-light-grey",
-            "config": "settings_applications-light-grey",
-            "cfg": "settings_applications-light-grey",
-            "prefs": "settings_applications-light-grey",
-            "properties": "settings_applications-light-grey",
-            "props": "settings_applications-light-grey",
-            "settings": "settings_applications-light-grey",
-            "ini": "settings_applications-light-grey",
-            "list": "settings_applications-light-grey",
-            "appx": "deployed_code-light-grey",
-            "app": "deployed_code-light-grey",
-            "dmg": "deployed_code-light-grey",
-            "deb": "deployed_code-light-grey",
-            "hpkg": "deployed_code-light-grey",
-            "ipg": "deployed_code-light-grey",
-            "msi": "deployed_code-light-grey",
-            "rpm": "deployed_code-light-grey",
-            "sis": "deployed_code-light-grey",
-            "sisx": "deployed_code-light-grey",
-            "xap": "deployed_code-light-grey",
-            "appimage": "deployed_code-light-grey",
-            "dll": "deployed_code-light-grey",
-            "exe": "deployed_code-light-grey",
+            "conf": "settings_applications-light-darkgrey",
+            "config": "settings_applications-light-darkgrey",
+            "cfg": "settings_applications-light-darkgrey",
+            "prefs": "settings_applications-light-darkgrey",
+            "properties": "settings_applications-light-darkgrey",
+            "props": "settings_applications-light-darkgrey",
+            "settings": "settings_applications-light-darkgrey",
+            "ini": "settings_applications-light-darkgrey",
+            "list": "settings_applications-light-darkgrey",
+            "appx": "deployed_code-light-darkgrey",
+            "app": "deployed_code-light-darkgrey",
+            "dmg": "deployed_code-light-darkgrey",
+            "deb": "deployed_code-light-darkgrey",
+            "hpkg": "deployed_code-light-darkgrey",
+            "ipg": "deployed_code-light-darkgrey",
+            "msi": "deployed_code-light-darkgrey",
+            "rpm": "deployed_code-light-darkgrey",
+            "sis": "deployed_code-light-darkgrey",
+            "sisx": "deployed_code-light-darkgrey",
+            "xap": "deployed_code-light-darkgrey",
+            "appimage": "deployed_code-light-darkgrey",
+            "dll": "deployed_code-light-darkgrey",
+            "exe": "deployed_code-light-darkgrey",
             "dtd": "code_xml-light-orange",
             "iml": "code_xml-light-orange",
             "manifest": "code_xml-light-orange",
@@ -708,10 +708,10 @@
             "aab": "apk_document-light-green",
             "todo": "check_circle-light-orange",
             "do": "check_circle-light-orange",
-            "ass": "subtitles-light-grey",
-            "ssa": "subtitles-light-grey",
-            "smi": "subtitles-light-grey",
-            "srt": "subtitles-light-grey",
+            "ass": "subtitles-light-darkgrey",
+            "ssa": "subtitles-light-darkgrey",
+            "smi": "subtitles-light-darkgrey",
+            "srt": "subtitles-light-darkgrey",
             "mhtml": "web-light-orange",
             "maff": "web-light-orange",
             "webarchive": "web-light-orange",
@@ -736,26 +736,26 @@
             "igs": "_file_3d-light-green",
             "usda": "_file_3d-light-green",
             "usdc": "_file_3d-light-green",
-            "iso": "album-light-grey",
-            "rom": "album-light-grey",
-            "bin": "album-light-grey",
-            "vhd": "album-light-grey",
-            "vhdx": "album-light-grey",
-            "qcow2": "album-light-grey",
-            "vmdk": "album-light-grey",
-            "nrg": "album-light-grey",
-            "mdf": "album-light-grey",
-            "mds": "album-light-grey",
-            "cue": "album-light-grey",
-            "chd": "album-light-grey",
-            "esd": "album-light-grey",
-            "udf": "album-light-grey",
-            "vcd": "album-light-grey",
-            "zso": "album-light-grey",
+            "iso": "album-light-darkgrey",
+            "rom": "album-light-darkgrey",
+            "bin": "album-light-darkgrey",
+            "vhd": "album-light-darkgrey",
+            "vhdx": "album-light-darkgrey",
+            "qcow2": "album-light-darkgrey",
+            "vmdk": "album-light-darkgrey",
+            "nrg": "album-light-darkgrey",
+            "mdf": "album-light-darkgrey",
+            "mds": "album-light-darkgrey",
+            "cue": "album-light-darkgrey",
+            "chd": "album-light-darkgrey",
+            "esd": "album-light-darkgrey",
+            "udf": "album-light-darkgrey",
+            "vcd": "album-light-darkgrey",
+            "zso": "album-light-darkgrey",
             "patch": "_git_box-light-pink",
             "rs": "_code_rust-light-orange",
             "jl": "workspaces-fill-light-pink",
-            "desktop": "desktop_windows-light-grey",
+            "desktop": "desktop_windows-light-darkgrey",
             "jsx": "_atom-light-yellow",
             "tsx": "_atom-light-darkblue",
             "py": "_code_python-light-lightblue",
@@ -776,13 +776,13 @@
             "pbtxt": "_protobuf-light-lightblue",
             "textproto": "_protobuf-light-lightblue",
             "prototxt": "_protobuf-light-lightblue",
-            "binpb": "_protobuf-light-grey",
-            "desc": "_protobuf-light-grey",
-            "protoset": "_protobuf-light-grey",
+            "binpb": "_protobuf-light-darkgrey",
+            "desc": "_protobuf-light-darkgrey",
+            "protoset": "_protobuf-light-darkgrey",
             "cmake": "_code_cmake-light-darkblue",
             "cmake.in": "_code_cmake-light-darkblue",
-            "bib": "convert_to_text-light-grey",
-            "lib": "convert_to_text-light-grey",
+            "bib": "convert_to_text-light-darkgrey",
+            "lib": "convert_to_text-light-darkgrey",
             "cer": "verified-light-purple",
             "cert": "verified-light-purple",
             "crt": "verified-light-purple",
@@ -812,19 +812,19 @@
             "csharp": "_code_csharp-fill-light-purple",
             "haskell": "_code_hs-light-purple",
             "java": "_code_java-fill-light-orange",
-            "plaintext": "article-light-grey",
+            "plaintext": "article-light-darkgrey",
             "lua": "_code_lua-light-darkblue",
             "qml": "_code_qml-fill-light-green",
             "ruby": "diamond-light-red",
-            "properties": "settings_applications-light-grey",
+            "properties": "settings_applications-light-darkgrey",
             "xml": "code_xml-light-orange",
             "xsl": "code_xml-light-orange",
             "diff": "_file_diff-light-pink",
             "git-commit": "_git_box-light-pink",
             "git-rebase": "_git_box-light-pink",
             "git": "_git_box-light-pink",
-            "ignore": "visibility_off-light-grey",
-            "dotenv": "page_info-light-grey",
+            "ignore": "visibility_off-light-darkgrey",
+            "dotenv": "page_info-light-darkgrey",
             "rust": "_code_rust-light-orange",
             "julia": "workspaces-fill-light-pink",
             "javascriptreact": "_atom-light-yellow",
@@ -856,13 +856,13 @@
             "readme.md": "info-light-orange",
             "readme.md.rendered": "info-light-orange",
             "qmldir": "_code_qml-light-green",
-            ".editorconfig": "settings_applications-light-grey",
-            ".firebaserc": "settings_applications-light-grey",
-            ".shellcheckrc": "settings_applications-light-grey",
-            ".nvmrc": "settings_applications-light-grey",
-            ".stylelintrc": "settings_applications-light-grey",
-            ".yarnrc": "settings_applications-light-grey",
-            "postcssrc": "settings_applications-light-grey",
+            ".editorconfig": "settings_applications-light-darkgrey",
+            ".firebaserc": "settings_applications-light-darkgrey",
+            ".shellcheckrc": "settings_applications-light-darkgrey",
+            ".nvmrc": "settings_applications-light-darkgrey",
+            ".stylelintrc": "settings_applications-light-darkgrey",
+            ".yarnrc": "settings_applications-light-darkgrey",
+            "postcssrc": "settings_applications-light-darkgrey",
             ".htaccess": "code_xml-light-orange",
             "androidmanifest.xml": "android-light-green",
             ".mailmap": "mail-light-darkblue",
@@ -874,24 +874,24 @@
             "git-history": "_git_box-light-pink",
             ".gitignore-sync": "_git_box-light-pink",
             ".gitignore": "_git_box-light-pink",
-            ".stylelintignore-sync": "visibility_off-light-grey",
-            ".stylelintignore": "visibility_off-light-grey",
-            ".prettierignore-sync": "visibility_off-light-grey",
-            ".prettierignore": "visibility_off-light-grey",
-            ".jshintignore-sync": "visibility_off-light-grey",
-            ".jshintignore": "visibility_off-light-grey",
-            ".eslintignore-sync": "visibility_off-light-grey",
-            ".eslintignore": "visibility_off-light-grey",
-            ".buildignore-sync": "visibility_off-light-grey",
-            ".buildignore": "visibility_off-light-grey",
-            ".vscodeignore": "visibility_off-light-grey",
-            ".dockerignore": "visibility_off-light-grey",
-            ".env": "page_info-light-grey",
-            ".env.development": "page_info-light-grey",
-            ".env.testing": "page_info-light-grey",
-            ".env.staging": "page_info-light-grey",
-            ".env.production": "page_info-light-grey",
-            ".env.local": "page_info-light-grey",
+            ".stylelintignore-sync": "visibility_off-light-darkgrey",
+            ".stylelintignore": "visibility_off-light-darkgrey",
+            ".prettierignore-sync": "visibility_off-light-darkgrey",
+            ".prettierignore": "visibility_off-light-darkgrey",
+            ".jshintignore-sync": "visibility_off-light-darkgrey",
+            ".jshintignore": "visibility_off-light-darkgrey",
+            ".eslintignore-sync": "visibility_off-light-darkgrey",
+            ".eslintignore": "visibility_off-light-darkgrey",
+            ".buildignore-sync": "visibility_off-light-darkgrey",
+            ".buildignore": "visibility_off-light-darkgrey",
+            ".vscodeignore": "visibility_off-light-darkgrey",
+            ".dockerignore": "visibility_off-light-darkgrey",
+            ".env": "page_info-light-darkgrey",
+            ".env.development": "page_info-light-darkgrey",
+            ".env.testing": "page_info-light-darkgrey",
+            ".env.staging": "page_info-light-darkgrey",
+            ".env.production": "page_info-light-darkgrey",
+            ".env.local": "page_info-light-darkgrey",
             ".npmignore": "_code_npm-light-red",
             ".npmignore-sync": "_code_npm-light-red",
             ".npmrc": "_code_npm-light-red",
@@ -909,8 +909,8 @@
             "favicon.ico": "pages-light-green",
             "favicon.svg": "pages-light-green",
             "favicon.png": "pages-light-green",
-            "makefile": "build_circle-light-grey",
-            "tsconfig.json": "_code_ts_config-light-grey",
+            "makefile": "build_circle-light-darkgrey",
+            "tsconfig.json": "_code_ts_config-light-darkgrey",
             "webpack.js": "_code_webpack-light-darkblue",
             "webpack.config.js": "_code_webpack-light-darkblue",
             "webpack.dev.js": "_code_webpack-light-darkblue",
@@ -998,8 +998,8 @@
         "description-light-red": {
             "iconPath": "./svgs/light-mono/description-red.svg"
         },
-        "sticky_note_2-light-grey": {
-            "iconPath": "./svgs/light-mono/sticky_note_2-grey.svg"
+        "sticky_note_2-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/sticky_note_2-darkgrey.svg"
         },
         "movie-light-pink": {
             "iconPath": "./svgs/light-mono/movie-pink.svg"
@@ -1034,14 +1034,14 @@
         "_code_java_box-light-orange": {
             "iconPath": "./svgs/light-mono/_code_java_box-orange.svg"
         },
-        "folder_zip-light-grey": {
-            "iconPath": "./svgs/light-mono/folder_zip-grey.svg"
+        "folder_zip-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/folder_zip-darkgrey.svg"
         },
         "_code_xaml-fill-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_xaml-fill-darkblue.svg"
         },
-        "article-light-grey": {
-            "iconPath": "./svgs/light-mono/article-grey.svg"
+        "article-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/article-darkgrey.svg"
         },
         "copyright-light-orange": {
             "iconPath": "./svgs/light-mono/copyright-orange.svg"
@@ -1049,8 +1049,8 @@
         "attribution-light-orange": {
             "iconPath": "./svgs/light-mono/attribution-orange.svg"
         },
-        "link-light-grey": {
-            "iconPath": "./svgs/light-mono/link-grey.svg"
+        "link-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/link-darkgrey.svg"
         },
         "_presentation-light-orange": {
             "iconPath": "./svgs/light-mono/_presentation-orange.svg"
@@ -1085,11 +1085,11 @@
         "diamond-fill-light-red": {
             "iconPath": "./svgs/light-mono/diamond-fill-red.svg"
         },
-        "settings_applications-light-grey": {
-            "iconPath": "./svgs/light-mono/settings_applications-grey.svg"
+        "settings_applications-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/settings_applications-darkgrey.svg"
         },
-        "deployed_code-light-grey": {
-            "iconPath": "./svgs/light-mono/deployed_code-grey.svg"
+        "deployed_code-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/deployed_code-darkgrey.svg"
         },
         "code_xml-light-orange": {
             "iconPath": "./svgs/light-mono/code_xml-orange.svg"
@@ -1112,8 +1112,8 @@
         "check_circle-light-orange": {
             "iconPath": "./svgs/light-mono/check_circle-orange.svg"
         },
-        "subtitles-light-grey": {
-            "iconPath": "./svgs/light-mono/subtitles-grey.svg"
+        "subtitles-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/subtitles-darkgrey.svg"
         },
         "web-light-orange": {
             "iconPath": "./svgs/light-mono/web-orange.svg"
@@ -1127,8 +1127,8 @@
         "_file_3d-light-green": {
             "iconPath": "./svgs/light-mono/_file_3d-green.svg"
         },
-        "album-light-grey": {
-            "iconPath": "./svgs/light-mono/album-grey.svg"
+        "album-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/album-darkgrey.svg"
         },
         "language-light-orange": {
             "iconPath": "./svgs/light-mono/language-orange.svg"
@@ -1136,11 +1136,11 @@
         "_git_box-light-pink": {
             "iconPath": "./svgs/light-mono/_git_box-pink.svg"
         },
-        "visibility_off-light-grey": {
-            "iconPath": "./svgs/light-mono/visibility_off-grey.svg"
+        "visibility_off-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/visibility_off-darkgrey.svg"
         },
-        "page_info-light-grey": {
-            "iconPath": "./svgs/light-mono/page_info-grey.svg"
+        "page_info-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/page_info-darkgrey.svg"
         },
         "_code_rust-light-orange": {
             "iconPath": "./svgs/light-mono/_code_rust-orange.svg"
@@ -1148,8 +1148,8 @@
         "workspaces-fill-light-pink": {
             "iconPath": "./svgs/light-mono/workspaces-fill-pink.svg"
         },
-        "desktop_windows-light-grey": {
-            "iconPath": "./svgs/light-mono/desktop_windows-grey.svg"
+        "desktop_windows-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/desktop_windows-darkgrey.svg"
         },
         "_atom-light-yellow": {
             "iconPath": "./svgs/light-mono/_atom-yellow.svg"
@@ -1169,8 +1169,8 @@
         "_protobuf-light-lightblue": {
             "iconPath": "./svgs/light-mono/_protobuf-lightblue.svg"
         },
-        "_protobuf-light-grey": {
-            "iconPath": "./svgs/light-mono/_protobuf-grey.svg"
+        "_protobuf-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/_protobuf-darkgrey.svg"
         },
         "_code_npm-light-red": {
             "iconPath": "./svgs/light-mono/_code_npm-red.svg"
@@ -1196,8 +1196,8 @@
         "pages-light-green": {
             "iconPath": "./svgs/light-mono/pages-green.svg"
         },
-        "convert_to_text-light-grey": {
-            "iconPath": "./svgs/light-mono/convert_to_text-grey.svg"
+        "convert_to_text-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/convert_to_text-darkgrey.svg"
         },
         "verified-light-purple": {
             "iconPath": "./svgs/light-mono/verified-purple.svg"
@@ -1205,11 +1205,11 @@
         "coffee-light-orange": {
             "iconPath": "./svgs/light-mono/coffee-orange.svg"
         },
-        "build_circle-light-grey": {
-            "iconPath": "./svgs/light-mono/build_circle-grey.svg"
+        "build_circle-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/build_circle-darkgrey.svg"
         },
-        "_code_ts_config-light-grey": {
-            "iconPath": "./svgs/light-mono/_code_ts_config-grey.svg"
+        "_code_ts_config-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/_code_ts_config-darkgrey.svg"
         },
         "_code_ahk-fill-light-green": {
             "iconPath": "./svgs/light-mono/_code_ahk-fill-green.svg"
@@ -1292,8 +1292,8 @@
         "description-dark-red": {
             "iconPath": "./svgs/dark-mono/description-red.svg"
         },
-        "sticky_note_2-dark-grey": {
-            "iconPath": "./svgs/dark-mono/sticky_note_2-grey.svg"
+        "sticky_note_2-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/sticky_note_2-darkgrey.svg"
         },
         "movie-dark-pink": {
             "iconPath": "./svgs/dark-mono/movie-pink.svg"
@@ -1328,14 +1328,14 @@
         "_code_java_box-dark-orange": {
             "iconPath": "./svgs/dark-mono/_code_java_box-orange.svg"
         },
-        "folder_zip-dark-grey": {
-            "iconPath": "./svgs/dark-mono/folder_zip-grey.svg"
+        "folder_zip-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/folder_zip-darkgrey.svg"
         },
         "_code_xaml-fill-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_xaml-fill-darkblue.svg"
         },
-        "article-dark-grey": {
-            "iconPath": "./svgs/dark-mono/article-grey.svg"
+        "article-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/article-darkgrey.svg"
         },
         "copyright-dark-orange": {
             "iconPath": "./svgs/dark-mono/copyright-orange.svg"
@@ -1343,8 +1343,8 @@
         "attribution-dark-orange": {
             "iconPath": "./svgs/dark-mono/attribution-orange.svg"
         },
-        "link-dark-grey": {
-            "iconPath": "./svgs/dark-mono/link-grey.svg"
+        "link-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/link-darkgrey.svg"
         },
         "_presentation-dark-orange": {
             "iconPath": "./svgs/dark-mono/_presentation-orange.svg"
@@ -1379,11 +1379,11 @@
         "diamond-fill-dark-red": {
             "iconPath": "./svgs/dark-mono/diamond-fill-red.svg"
         },
-        "settings_applications-dark-grey": {
-            "iconPath": "./svgs/dark-mono/settings_applications-grey.svg"
+        "settings_applications-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/settings_applications-darkgrey.svg"
         },
-        "deployed_code-dark-grey": {
-            "iconPath": "./svgs/dark-mono/deployed_code-grey.svg"
+        "deployed_code-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/deployed_code-darkgrey.svg"
         },
         "code_xml-dark-orange": {
             "iconPath": "./svgs/dark-mono/code_xml-orange.svg"
@@ -1406,8 +1406,8 @@
         "check_circle-dark-orange": {
             "iconPath": "./svgs/dark-mono/check_circle-orange.svg"
         },
-        "subtitles-dark-grey": {
-            "iconPath": "./svgs/dark-mono/subtitles-grey.svg"
+        "subtitles-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/subtitles-darkgrey.svg"
         },
         "web-dark-orange": {
             "iconPath": "./svgs/dark-mono/web-orange.svg"
@@ -1421,8 +1421,8 @@
         "_file_3d-dark-green": {
             "iconPath": "./svgs/dark-mono/_file_3d-green.svg"
         },
-        "album-dark-grey": {
-            "iconPath": "./svgs/dark-mono/album-grey.svg"
+        "album-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/album-darkgrey.svg"
         },
         "language-dark-orange": {
             "iconPath": "./svgs/dark-mono/language-orange.svg"
@@ -1430,11 +1430,11 @@
         "_git_box-dark-pink": {
             "iconPath": "./svgs/dark-mono/_git_box-pink.svg"
         },
-        "visibility_off-dark-grey": {
-            "iconPath": "./svgs/dark-mono/visibility_off-grey.svg"
+        "visibility_off-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/visibility_off-darkgrey.svg"
         },
-        "page_info-dark-grey": {
-            "iconPath": "./svgs/dark-mono/page_info-grey.svg"
+        "page_info-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/page_info-darkgrey.svg"
         },
         "_code_rust-dark-orange": {
             "iconPath": "./svgs/dark-mono/_code_rust-orange.svg"
@@ -1442,8 +1442,8 @@
         "workspaces-fill-dark-pink": {
             "iconPath": "./svgs/dark-mono/workspaces-fill-pink.svg"
         },
-        "desktop_windows-dark-grey": {
-            "iconPath": "./svgs/dark-mono/desktop_windows-grey.svg"
+        "desktop_windows-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/desktop_windows-darkgrey.svg"
         },
         "_atom-dark-yellow": {
             "iconPath": "./svgs/dark-mono/_atom-yellow.svg"
@@ -1463,8 +1463,8 @@
         "_protobuf-dark-lightblue": {
             "iconPath": "./svgs/dark-mono/_protobuf-lightblue.svg"
         },
-        "_protobuf-dark-grey": {
-            "iconPath": "./svgs/dark-mono/_protobuf-grey.svg"
+        "_protobuf-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/_protobuf-darkgrey.svg"
         },
         "_code_npm-dark-red": {
             "iconPath": "./svgs/dark-mono/_code_npm-red.svg"
@@ -1490,8 +1490,8 @@
         "pages-dark-green": {
             "iconPath": "./svgs/dark-mono/pages-green.svg"
         },
-        "convert_to_text-dark-grey": {
-            "iconPath": "./svgs/dark-mono/convert_to_text-grey.svg"
+        "convert_to_text-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/convert_to_text-darkgrey.svg"
         },
         "verified-dark-purple": {
             "iconPath": "./svgs/dark-mono/verified-purple.svg"
@@ -1499,11 +1499,11 @@
         "coffee-dark-orange": {
             "iconPath": "./svgs/dark-mono/coffee-orange.svg"
         },
-        "build_circle-dark-grey": {
-            "iconPath": "./svgs/dark-mono/build_circle-grey.svg"
+        "build_circle-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/build_circle-darkgrey.svg"
         },
-        "_code_ts_config-dark-grey": {
-            "iconPath": "./svgs/dark-mono/_code_ts_config-grey.svg"
+        "_code_ts_config-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/_code_ts_config-darkgrey.svg"
         },
         "_code_ahk-fill-dark-green": {
             "iconPath": "./svgs/dark-mono/_code_ahk-fill-green.svg"
