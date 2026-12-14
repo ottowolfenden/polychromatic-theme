@@ -1,4 +1,4 @@
-import { iconDefs, colours } from "../../defs.mjs";
+import { allIconDefs, colours } from "../../defs.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { DOMParser, XMLSerializer } from "@xmldom/xmldom";
 
@@ -15,7 +15,7 @@ const changeColour = (svg: string, colour: string) => {
     return new XMLSerializer().serializeToString(doc);
 };
 
-iconDefs.forEach(async def => {
+allIconDefs.forEach(async def => {
     const original = await readFile(`svgs/${def.svg}.svg`, "utf-8");
     if (!(def.colour in colours)) throw new Error(`unrecognised colour ${def.colour}`);
     Object.entries({

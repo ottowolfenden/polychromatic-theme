@@ -1,6 +1,6 @@
-import { mainIconDefs } from "../../defs.mjs";
+import { allIconDefs } from "../../defs.mjs";
 
-mainIconDefs
+allIconDefs
     .flatMap(d => [
         ...(d.purpose.fileNames ?? []),
         ...(d.purpose.fileExtensions ?? []).map(ext => `test.${ext}`)

@@ -1,13 +1,12 @@
-import { purposeKeys, mainIconDefs, set } from "../../defs.mjs";
+import { purposeKeys, allIconDefs, set } from "../../defs.mjs";
 
 purposeKeys.forEach(k => {
     const dupes = set(
-        mainIconDefs
+        allIconDefs
             .filter(d => typeof d.purpose === "object" && k in d.purpose)
             .flatMap(d => d.purpose[k])
             .filter(
-                a =>
-                    a && mainIconDefs.flatMap(d => d.purpose[k]).filter(b => a == b).length > 1
+                a => a && allIconDefs.flatMap(d => d.purpose[k]).filter(b => a == b).length > 1
             )
     );
     if (dupes.length > 0) console.log(`${k}: ${dupes.join(", ")}`);
