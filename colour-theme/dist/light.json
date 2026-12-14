@@ -918,7 +918,7 @@
         "editor.findRangeHighlightBackground": "#4285f41a",
         "editor.findMatchHighlightBackground": "#fff0",
         "editor.findMatchBorder": "#4285f4",
-        "editor.findMatchHighlightBorder": "#4285f41a",
+        "editor.findMatchHighlightBorder": "#0000007f",
         "editor.lineHighlightBorder": "#fff0",
         "editor.rangeHighlightBackground": "#0000000d",
         "editorWhitespace.foreground": "#00000033",

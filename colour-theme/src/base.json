@@ -607,7 +607,7 @@
         "editor.findRangeHighlightBackground": "lightblue@10",
         "editor.findMatchHighlightBackground": "@0",
         "editor.findMatchBorder": "lightblue",
-        "editor.findMatchHighlightBorder": "lightblue@10",
+        "editor.findMatchHighlightBorder": "fg0@50",
         "editor.lineHighlightBorder": "@0",
         "editor.rangeHighlightBackground": "fg0@5",
         "editorWhitespace.foreground": "fg0@20",
