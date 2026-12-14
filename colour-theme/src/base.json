@@ -618,7 +618,7 @@
         "peekViewEditor.background": "bg4",
         "peekViewResult.background": "bg4",
         "peekViewTitle.background": "bg4",
-        "panel.background": "bg2",
+        "panel.background": "bg1",
         "panel.border": "border",
         "panelTitle.activeBorder": "lightblue",
         "panelTitle.inactiveForeground": "fg1",
@@ -719,8 +719,6 @@
         "scrollbarSlider.background": "fg0@4",
         "scrollbarSlider.hoverBackground": "fg0@4",
         "scrollbarSlider.activeBackground": "lightblue",
-        "editorWidget.resizeBorder": "lightblue",
-        "editorWidget.border": "lightblue",
         "editorBracketMatch.border": "fg1@40",
         "editorBracketMatch.background": "bg4",
         "editorOverviewRuler.findMatchForeground": "lightblue",
@@ -779,7 +777,6 @@
         "menu.selectionBorder": "@0",
         "menu.border": "@0",
         "menu.separatorBackground": "bg5",
-        "editorWidget.background": "bg2",
         "dropdown.border": "@0",
         "quickInput.background": "bg3",
         "quickInput.foreground": "fg4",
@@ -874,6 +871,12 @@
         "modernPanel.border": "bg2",
         "modernActivityBar.border": "bg2",
         "modernSideBar.border": "bg2",
-        "surface.background": "bg2"
+        "surface.background": "bg2",
+        "multiDiffEditor.background": "bg1",
+        "multiDiffEditor.border": "@0",
+        "editorWidget.foreground": "fg1",
+        "editorWidget.background": "bg2",
+        "editorWidget.border": "@0",
+        "editorWidget.resizeBorder": "lightblue"
     }
 }
