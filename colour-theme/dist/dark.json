@@ -1072,7 +1072,7 @@
         "gitDecoration.conflictingResourceForeground": "#ffcb6bb3",
         "gitDecoration.modifiedResourceForeground": "#82aaffb3",
         "gitDecoration.untrackedResourceForeground": "#c3e88db3",
-        "gitDecoration.ignoredResourceForeground": "#67676799",
+        "gitDecoration.ignoredResourceForeground": "#7f7f7fa6",
         "breadcrumb.foreground": "#676767",
         "breadcrumb.focusForeground": "#eeeeee",
         "breadcrumb.activeSelectionForeground": "#89ddff",

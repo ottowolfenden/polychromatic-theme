@@ -761,7 +761,7 @@
         "gitDecoration.conflictingResourceForeground": "yellow@70",
         "gitDecoration.modifiedResourceForeground": "darkblue@70",
         "gitDecoration.untrackedResourceForeground": "green@70",
-        "gitDecoration.ignoredResourceForeground": "fg4@60",
+        "gitDecoration.ignoredResourceForeground": "fg2@65",
         "breadcrumb.foreground": "fg4",
         "breadcrumb.focusForeground": "fg1",
         "breadcrumb.activeSelectionForeground": "lightblue",
