@@ -48,9 +48,8 @@ The screenshots below are examples of the theme applied (scaled up so they are e
 
 ## To do
 - Fix theming in new diff view
-- Clean up typescript
 - Complete new colour theme
-- Change colour-theme/src/overrides.json to instead allow a colour definition in base.json as a light-dark pair or a string
+- Change readme, license, contributing etc. icons to have unique colours
 
 ## Credit
 - Product icon theme and file icon theme use [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) which uses [Material Symbols](https://fonts.google.com/icons) (both licensed under the Apache License 2.0).
