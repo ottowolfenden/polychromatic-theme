@@ -17,7 +17,7 @@
             "extensionButton.prominentHoverBackground": "#5497ff",
             "menu.border": "border",
             "menu.background": "bg1",
-            "gitDecoration.modifiedResourceForeground": "#0057ca"
+            "gitDecoration.modifiedResourceForeground": "#014dafb3"
         }
     }
 }

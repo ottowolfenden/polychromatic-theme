@@ -1070,7 +1070,7 @@
         "peekViewResult.selectionBackground": "#80808099",
         "gitDecoration.deletedResourceForeground": "#ea4335b3",
         "gitDecoration.conflictingResourceForeground": "#e2931db3",
-        "gitDecoration.modifiedResourceForeground": "#0057ca",
+        "gitDecoration.modifiedResourceForeground": "#014dafb3",
         "gitDecoration.untrackedResourceForeground": "#34a853b3",
         "gitDecoration.ignoredResourceForeground": "#80808099",
         "breadcrumb.foreground": "#808080",
