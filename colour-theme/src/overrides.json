@@ -1,8 +1,23 @@
 {
-    "dark": { "name": "Polychromatic Theme Dark", "tokenColors": [], "colors": {} },
+    "dark": {
+        "name": "Polychromatic Theme Dark",
+        "tokenColors": [],
+        "colors": {
+            "input.background": "#28282880",
+            "button.hoverBackground": "#6cc0e1",
+            "extensionButton.prominentHoverBackground": "#6cc0e1"
+        }
+    },
     "light": {
         "name": "Polychromatic Theme Light",
         "tokenColors": [],
-        "colors": { "menu.border": "border", "menu.background": "bg1" }
+        "colors": {
+            "input.background": "#e5e5e5b0",
+            "button.hoverBackground": "#5497ff",
+            "extensionButton.prominentHoverBackground": "#5497ff",
+            "menu.border": "border",
+            "menu.background": "bg1",
+            "gitDecoration.modifiedResourceForeground": "#0057ca"
+        }
     }
 }
