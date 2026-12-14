@@ -1,7 +1,19 @@
 [
-    { "svg": "draft", "colour": "fg2", "purpose": "file" },
-    { "svg": "folder", "colour": "fg2", "purpose": "folder" },
-    { "svg": "folder_open", "colour": "lightblue", "purpose": "folderExpanded" },
+    {
+        "svg": "draft",
+        "colour": "fg2",
+        "purpose": "file"
+    },
+    {
+        "svg": "folder",
+        "colour": "fg2",
+        "purpose": "folder"
+    },
+    {
+        "svg": "folder_open",
+        "colour": "lightblue",
+        "purpose": "folderExpanded"
+    },
     {
         "svg": "data_object",
         "colour": "lightblue",
@@ -33,7 +45,11 @@
             "languageIds": ["markdown"]
         }
     },
-    { "svg": "markdown-fill", "colour": "purple", "purpose": { "fileExtensions": ["mdx"] } },
+    {
+        "svg": "markdown-fill",
+        "colour": "purple",
+        "purpose": { "fileExtensions": ["mdx"] }
+    },
     {
         "svg": "terminal",
         "colour": "lightblue",
@@ -144,7 +160,11 @@
         "colour": "green",
         "purpose": { "fileExtensions": ["numbers", "gnumeric", "xls", "xlsm", "xlsx"] }
     },
-    { "svg": "table", "colour": "green", "purpose": { "fileExtensions": ["tsv", "csv"] } },
+    {
+        "svg": "table",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["tsv", "csv"] }
+    },
     {
         "svg": "database",
         "colour": "yellow",
@@ -168,7 +188,11 @@
         "colour": "darkblue",
         "purpose": { "fileExtensions": ["php"], "languageIds": ["php"] }
     },
-    { "svg": "description", "colour": "red", "purpose": { "fileExtensions": ["pdf"] } },
+    {
+        "svg": "description",
+        "colour": "red",
+        "purpose": { "fileExtensions": ["pdf"] }
+    },
     {
         "svg": "sticky_note_2",
         "colour": "darkgrey",
@@ -256,13 +280,21 @@
         "colour": "purple",
         "purpose": { "fileExtensions": ["hs"], "languageIds": ["haskell"] }
     },
-    { "svg": "_code_hs", "colour": "darkblue", "purpose": { "fileExtensions": ["cabal"] } },
+    {
+        "svg": "_code_hs",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["cabal"] }
+    },
     {
         "svg": "_code_java-fill",
         "colour": "orange",
         "purpose": { "fileExtensions": ["java", "jsp"], "languageIds": ["java"] }
     },
-    { "svg": "_code_java_box", "colour": "orange", "purpose": { "fileExtensions": ["jar"] } },
+    {
+        "svg": "_code_java_box",
+        "colour": "orange",
+        "purpose": { "fileExtensions": ["jar"] }
+    },
     {
         "svg": "folder_zip",
         "colour": "darkgrey",
@@ -317,7 +349,11 @@
             "fileNames": ["CREDITS", "credits.txt", "credits.md", "credits.md.rendered"]
         }
     },
-    { "svg": "link", "colour": "darkgrey", "purpose": { "fileExtensions": ["url"] } },
+    {
+        "svg": "link",
+        "colour": "darkgrey",
+        "purpose": { "fileExtensions": ["url"] }
+    },
     {
         "svg": "_presentation",
         "colour": "orange",
@@ -352,7 +388,11 @@
         "colour": "lightblue",
         "purpose": { "fileNames": ["README", "readme.md", "readme.md.rendered"] }
     },
-    { "svg": "_tex", "colour": "green", "purpose": { "fileExtensions": ["sty", "tex"] } },
+    {
+        "svg": "_tex",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["sty", "tex"] }
+    },
     {
         "svg": "_code_kotlin-fill",
         "colour": "purple",
@@ -378,7 +418,11 @@
         "colour": "red",
         "purpose": { "fileExtensions": ["erb", "lock", "rb"], "languageIds": ["ruby"] }
     },
-    { "svg": "diamond-fill", "colour": "red", "purpose": { "fileExtensions": ["rails"] } },
+    {
+        "svg": "diamond-fill",
+        "colour": "red",
+        "purpose": { "fileExtensions": ["rails"] }
+    },
     {
         "svg": "settings_applications",
         "colour": "darkgrey",
@@ -456,13 +500,21 @@
         "colour": "green",
         "purpose": { "fileNames": ["androidmanifest.xml"] }
     },
-    { "svg": "_file_diff", "colour": "pink", "purpose": { "languageIds": ["diff"] } },
+    {
+        "svg": "_file_diff",
+        "colour": "pink",
+        "purpose": { "languageIds": ["diff"] }
+    },
     {
         "svg": "arrow_selector_tool",
         "colour": "pink",
         "purpose": { "fileExtensions": ["ani", "cur", "smes", "cursor"] }
     },
-    { "svg": "gif_box", "colour": "pink", "purpose": { "fileExtensions": ["gif", "gifv"] } },
+    {
+        "svg": "gif_box",
+        "colour": "pink",
+        "purpose": { "fileExtensions": ["gif", "gifv"] }
+    },
     {
         "svg": "apk_document",
         "colour": "green",
@@ -556,11 +608,14 @@
                 ".gitattributes",
                 ".gitmodules",
                 ".gitkeep",
-                "git-history",
-                ".gitignore-sync",
-                ".gitignore"
+                "git-history"
             ]
         }
+    },
+    {
+        "svg": "_git_box",
+        "colour": "darkgrey",
+        "purpose": { "fileNames": [".gitignore-sync", ".gitignore"] }
     },
     {
         "svg": "visibility_off",
@@ -668,7 +723,12 @@
     {
         "svg": "_code_npm",
         "colour": "red",
-        "purpose": { "fileNames": [".npmignore", ".npmignore-sync", ".npmrc"] }
+        "purpose": { "fileNames": [".npmrc"] }
+    },
+    {
+        "svg": "_code_npm",
+        "colour": "darkgrey",
+        "purpose": { "fileNames": [".npmignore", ".npmignore-sync"] }
     },
     {
         "svg": "_code_npm_lock",
@@ -734,7 +794,11 @@
         "colour": "darkgrey",
         "purpose": { "fileNames": ["tsconfig.json"] }
     },
-    { "svg": "_code_ahk-fill", "colour": "green", "purpose": { "fileExtensions": ["ahk"] } },
+    {
+        "svg": "_code_ahk-fill",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["ahk"] }
+    },
     {
         "svg": "_code_webpack",
         "colour": "darkblue",
@@ -761,7 +825,6 @@
                 "docker-compose.yaml",
                 "docker-bake.hcl",
                 "docker-bake.json",
-                ".dockerignore",
                 "docker-compose.override.yml",
                 "docker-compose.override.yaml",
                 "docker-compose.dev.yml",
@@ -777,6 +840,11 @@
                 "docker-stack.yaml"
             ]
         }
+    },
+    {
+        "svg": "_code_docker",
+        "colour": "darkgrey",
+        "purpose": { "fileNames": [".dockerignore"] }
     },
     {
         "svg": "_code_docker-fill",

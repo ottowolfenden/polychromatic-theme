@@ -417,8 +417,8 @@
         ".gitmodules": "_git_box-dark-pink",
         ".gitkeep": "_git_box-dark-pink",
         "git-history": "_git_box-dark-pink",
-        ".gitignore-sync": "_git_box-dark-pink",
-        ".gitignore": "_git_box-dark-pink",
+        ".gitignore-sync": "_git_box-dark-darkgrey",
+        ".gitignore": "_git_box-dark-darkgrey",
         ".stylelintignore-sync": "visibility_off-dark-darkgrey",
         ".stylelintignore": "visibility_off-dark-darkgrey",
         ".prettierignore-sync": "visibility_off-dark-darkgrey",
@@ -436,9 +436,9 @@
         ".env.staging": "page_info-dark-darkgrey",
         ".env.production": "page_info-dark-darkgrey",
         ".env.local": "page_info-dark-darkgrey",
-        ".npmignore": "_code_npm-dark-red",
-        ".npmignore-sync": "_code_npm-dark-red",
         ".npmrc": "_code_npm-dark-red",
+        ".npmignore": "_code_npm-dark-darkgrey",
+        ".npmignore-sync": "_code_npm-dark-darkgrey",
         "package-lock.json": "_code_npm_lock-dark-red",
         "package.json": "_object_package-dark-lightblue",
         "CMakeLists.txt": "_code_cmake-dark-darkblue",
@@ -468,7 +468,6 @@
         "docker-compose.yaml": "_code_docker-dark-darkblue",
         "docker-bake.hcl": "_code_docker-dark-darkblue",
         "docker-bake.json": "_code_docker-dark-darkblue",
-        ".dockerignore": "_code_docker-dark-darkblue",
         "docker-compose.override.yml": "_code_docker-dark-darkblue",
         "docker-compose.override.yaml": "_code_docker-dark-darkblue",
         "docker-compose.dev.yml": "_code_docker-dark-darkblue",
@@ -482,6 +481,7 @@
         "docker-bake.override.hcl": "_code_docker-dark-darkblue",
         "docker-stack.yml": "_code_docker-dark-darkblue",
         "docker-stack.yaml": "_code_docker-dark-darkblue",
+        ".dockerignore": "_code_docker-dark-darkgrey",
         "dockerfile": "_code_docker-fill-dark-darkblue",
         "containerfile": "_code_docker-fill-dark-darkblue",
         "dockerfile.dev": "_code_docker-fill-dark-darkblue",
@@ -908,8 +908,8 @@
             ".gitmodules": "_git_box-light-pink",
             ".gitkeep": "_git_box-light-pink",
             "git-history": "_git_box-light-pink",
-            ".gitignore-sync": "_git_box-light-pink",
-            ".gitignore": "_git_box-light-pink",
+            ".gitignore-sync": "_git_box-light-darkgrey",
+            ".gitignore": "_git_box-light-darkgrey",
             ".stylelintignore-sync": "visibility_off-light-darkgrey",
             ".stylelintignore": "visibility_off-light-darkgrey",
             ".prettierignore-sync": "visibility_off-light-darkgrey",
@@ -927,9 +927,9 @@
             ".env.staging": "page_info-light-darkgrey",
             ".env.production": "page_info-light-darkgrey",
             ".env.local": "page_info-light-darkgrey",
-            ".npmignore": "_code_npm-light-red",
-            ".npmignore-sync": "_code_npm-light-red",
             ".npmrc": "_code_npm-light-red",
+            ".npmignore": "_code_npm-light-darkgrey",
+            ".npmignore-sync": "_code_npm-light-darkgrey",
             "package-lock.json": "_code_npm_lock-light-red",
             "package.json": "_object_package-light-lightblue",
             "CMakeLists.txt": "_code_cmake-light-darkblue",
@@ -959,7 +959,6 @@
             "docker-compose.yaml": "_code_docker-light-darkblue",
             "docker-bake.hcl": "_code_docker-light-darkblue",
             "docker-bake.json": "_code_docker-light-darkblue",
-            ".dockerignore": "_code_docker-light-darkblue",
             "docker-compose.override.yml": "_code_docker-light-darkblue",
             "docker-compose.override.yaml": "_code_docker-light-darkblue",
             "docker-compose.dev.yml": "_code_docker-light-darkblue",
@@ -973,6 +972,7 @@
             "docker-bake.override.hcl": "_code_docker-light-darkblue",
             "docker-stack.yml": "_code_docker-light-darkblue",
             "docker-stack.yaml": "_code_docker-light-darkblue",
+            ".dockerignore": "_code_docker-light-darkgrey",
             "dockerfile": "_code_docker-fill-light-darkblue",
             "containerfile": "_code_docker-fill-light-darkblue",
             "dockerfile.dev": "_code_docker-fill-light-darkblue",
@@ -1196,6 +1196,9 @@
         "_git_box-light-pink": {
             "iconPath": "./svgs/light-mono/_git_box-pink.svg"
         },
+        "_git_box-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/_git_box-darkgrey.svg"
+        },
         "visibility_off-light-darkgrey": {
             "iconPath": "./svgs/light-mono/visibility_off-darkgrey.svg"
         },
@@ -1234,6 +1237,9 @@
         },
         "_code_npm-light-red": {
             "iconPath": "./svgs/light-mono/_code_npm-red.svg"
+        },
+        "_code_npm-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/_code_npm-darkgrey.svg"
         },
         "_code_npm_lock-light-red": {
             "iconPath": "./svgs/light-mono/_code_npm_lock-red.svg"
@@ -1279,6 +1285,9 @@
         },
         "_code_docker-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_docker-darkblue.svg"
+        },
+        "_code_docker-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/_code_docker-darkgrey.svg"
         },
         "_code_docker-fill-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_docker-fill-darkblue.svg"
@@ -1496,6 +1505,9 @@
         "_git_box-dark-pink": {
             "iconPath": "./svgs/dark-mono/_git_box-pink.svg"
         },
+        "_git_box-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/_git_box-darkgrey.svg"
+        },
         "visibility_off-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/visibility_off-darkgrey.svg"
         },
@@ -1534,6 +1546,9 @@
         },
         "_code_npm-dark-red": {
             "iconPath": "./svgs/dark-mono/_code_npm-red.svg"
+        },
+        "_code_npm-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/_code_npm-darkgrey.svg"
         },
         "_code_npm_lock-dark-red": {
             "iconPath": "./svgs/dark-mono/_code_npm_lock-red.svg"
@@ -1579,6 +1594,9 @@
         },
         "_code_docker-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_docker-darkblue.svg"
+        },
+        "_code_docker-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/_code_docker-darkgrey.svg"
         },
         "_code_docker-fill-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_docker-fill-darkblue.svg"
