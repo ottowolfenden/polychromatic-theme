@@ -18,25 +18,23 @@
 <br>
 
 ## Installation
-Launch VS Code Quick Open (<kbd>Ctrl</kbd>+<kbd>P</kbd>), paste the following command, and press <kbd>Enter</kbd>.
+The following are the options for installing Polychromatic Theme (choose one).
+- Launch VS Code Quick Open (<kbd>Ctrl</kbd>+<kbd>P</kbd>), paste the following command, and press <kbd>Enter</kbd>.
+    ```
+    ext install ottowolfenden.polychromatic-theme
+    ```
+- Or open the Extensions tab (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>) and search for "Polychromatic Theme".
+- Or install from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ottowolfenden.polychromatic-theme).
+- Or download the VSIX file from [Releases](https://github.com/ottowolfenden/polychromatic-theme/releases), then run "Extensions: Install from VSIX" in the command palette and select the VSIX file.
 
-```
-ext install ottowolfenden.polychromatic-theme
-```
-
-Or open the Extensions tab (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>) and search for "Polychromatic Theme".
-
-Or install from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ottowolfenden.polychromatic-theme).
-
-Or download the VSIX file from [Releases](https://github.com/ottowolfenden/polychromatic-theme/releases), then run "Extensions: Install from VSIX" in the command palette and select the VSIX file.
+Polychromatic Theme is supported on the web version of VS Code on the web ([vscode.dev](https://vscode.dev/)) and can be installed from the Extensions tab.
 
 <!-- end githubonly -->
 
 ## Applying the theme
+On first install, the theme should be set automatically, but if this fails, launch the command palette with <kbd>Ctrl</kbd>+<kbd>Shift</kbd><kbd>P</kbd> and search for "Polychromatic Theme: Apply Theme Settings". To set each theme individually, click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme".
 
-On first install, the theme should be set automatically, but if this fails, launch the command palette with <kbd>Ctrl</kbd>+<kbd>Shift</kbd><kbd>P</kbd> and search for "Polychromatic Theme: Apply Theme Settings".
-
-Or click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme" to set each theme individually. The full list of themes provided by this extension and the settings values are below.
+The full list of themes provided by this extension and the settings values are below. A colour theme sets the colours of the interface and colours of code in the editor. A file icon theme sets the icons representing different files in editor tabs and the explorer, such as the TypeScript icon and the JSON icon. A product icon theme sets the icons in the interface, such as the explorer, search and settings icon in the activity bar. You can set all or just one of these as described above.
 - Color Themes
     - Polychromatic Dark Colour Theme (`polychromatic-dark-colour-theme`)
     - Polychromatic Light Colour Theme (`polychromatic-light-colour-theme`)
@@ -47,7 +45,7 @@ Or click Settings in the bottom left corner, then Themes, then "Color Theme", "F
     - Polychromatic Product Icon Theme (`polychromatic-product-icon-theme`)
 
 ## Screenshots
-The screenshots below are examples of the theme applied (scaled up so they are easier to view).
+The screenshots below are examples of the light and dark colour theme applied with the colour file icon theme and product icon theme.
 
 <img src="screenshots/2-dark.webp" alt="explorer typescript dark theme">
 <img src="screenshots/2-light.webp" alt="explorer typescript light theme">
