@@ -8,3 +8,4 @@ colours.json
 old*.json
 **/tsconfig.json
 **/*.ts
+**/*.mts
