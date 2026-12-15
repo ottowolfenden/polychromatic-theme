@@ -6,6 +6,9 @@ fonts=(material-symbols-extended-24px.ttf material-symbols-extended-24px-fill.tt
 msegithub="https://raw.githubusercontent.com/ottowolfenden/material-symbols-extended/refs/heads/main/"
 json="ligature-codepoints.json"
 
+curl -fsSL "$msegithub/$json" -o "../src/$json" &&
+printf 'fetched %s\n' "$json"
+
 for font in "${fonts[@]}"; do
     (
         curl -fsSL "$msegithub/fonts/$font" -o "$font" &&
@@ -18,8 +21,5 @@ for font in "${fonts[@]}"; do
         printf 'fetched and subsetted %s\n' "$font"
     ) &
 done
-
-curl -fsSL "$msegithub/$json" -o "../src/$json" &&
-printf 'fetched %s\n' "$json"
 
 wait
