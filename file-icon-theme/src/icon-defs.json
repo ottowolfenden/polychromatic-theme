@@ -866,14 +866,23 @@
     {
         "svg": "_code_scala",
         "colour": "red",
-        "purpose": {
-            "fileExtensions": ["scala", "sc", "kojo"],
-            "languageIds": ["scala"]
-        }
+        "purpose": { "fileExtensions": ["scala", "sc", "kojo"], "languageIds": ["scala"] }
     },
     {
         "svg": "_code_scala",
         "colour": "darkgrey",
         "purpose": { "fileExtensions": ["sbt", "mill"] }
+    },
+    {
+        "svg": "_code_graphql",
+        "colour": "darkgrey",
+        "purpose": {
+            "fileNames": [".graphqlconfig.yml", ".graphqlconfig.yaml", ".graphqlconfig"]
+        }
+    },
+    {
+        "svg": "_code_graphql",
+        "colour": "pink",
+        "purpose": { "fileExtensions": ["gql", "graphql"], "languageIds": ["graphql"] }
     }
 ]

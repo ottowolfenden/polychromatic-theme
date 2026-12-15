@@ -333,7 +333,9 @@
         "sc": "_code_scala-dark-red",
         "kojo": "_code_scala-dark-red",
         "sbt": "_code_scala-dark-darkgrey",
-        "mill": "_code_scala-dark-darkgrey"
+        "mill": "_code_scala-dark-darkgrey",
+        "gql": "_code_graphql-dark-pink",
+        "graphql": "_code_graphql-dark-pink"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -383,7 +385,8 @@
         "makefile": "build_circle-dark-darkgrey",
         "dockerfile": "_code_docker-fill-dark-darkblue",
         "dockercompose": "_code_docker-fill-dark-darkblue",
-        "scala": "_code_scala-dark-red"
+        "scala": "_code_scala-dark-red",
+        "graphql": "_code_graphql-dark-pink"
     },
     "fileNames": {
         ".prettierrc": "data_object-dark-lightblue",
@@ -494,7 +497,10 @@
         "dockerfile.prod": "_code_docker-fill-dark-darkblue",
         "dockerfile.test": "_code_docker-fill-dark-darkblue",
         "dockerfile.local": "_code_docker-fill-dark-darkblue",
-        "dockerfile.production": "_code_docker-fill-dark-darkblue"
+        "dockerfile.production": "_code_docker-fill-dark-darkblue",
+        ".graphqlconfig.yml": "_code_graphql-dark-darkgrey",
+        ".graphqlconfig.yaml": "_code_graphql-dark-darkgrey",
+        ".graphqlconfig": "_code_graphql-dark-darkgrey"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -830,7 +836,9 @@
             "sc": "_code_scala-light-red",
             "kojo": "_code_scala-light-red",
             "sbt": "_code_scala-light-darkgrey",
-            "mill": "_code_scala-light-darkgrey"
+            "mill": "_code_scala-light-darkgrey",
+            "gql": "_code_graphql-light-pink",
+            "graphql": "_code_graphql-light-pink"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -880,7 +888,8 @@
             "makefile": "build_circle-light-darkgrey",
             "dockerfile": "_code_docker-fill-light-darkblue",
             "dockercompose": "_code_docker-fill-light-darkblue",
-            "scala": "_code_scala-light-red"
+            "scala": "_code_scala-light-red",
+            "graphql": "_code_graphql-light-pink"
         },
         "fileNames": {
             ".prettierrc": "data_object-light-lightblue",
@@ -991,7 +1000,10 @@
             "dockerfile.prod": "_code_docker-fill-light-darkblue",
             "dockerfile.test": "_code_docker-fill-light-darkblue",
             "dockerfile.local": "_code_docker-fill-light-darkblue",
-            "dockerfile.production": "_code_docker-fill-light-darkblue"
+            "dockerfile.production": "_code_docker-fill-light-darkblue",
+            ".graphqlconfig.yml": "_code_graphql-light-darkgrey",
+            ".graphqlconfig.yaml": "_code_graphql-light-darkgrey",
+            ".graphqlconfig": "_code_graphql-light-darkgrey"
         }
     },
     "iconDefinitions": {
@@ -1310,6 +1322,12 @@
         "_code_scala-light-darkgrey": {
             "iconPath": "./svgs/light-mono/_code_scala-darkgrey.svg"
         },
+        "_code_graphql-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/_code_graphql-darkgrey.svg"
+        },
+        "_code_graphql-light-pink": {
+            "iconPath": "./svgs/light-mono/_code_graphql-pink.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
         },
@@ -1624,6 +1642,12 @@
         },
         "_code_scala-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/_code_scala-darkgrey.svg"
+        },
+        "_code_graphql-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/_code_graphql-darkgrey.svg"
+        },
+        "_code_graphql-dark-pink": {
+            "iconPath": "./svgs/dark-mono/_code_graphql-pink.svg"
         }
     }
 }
