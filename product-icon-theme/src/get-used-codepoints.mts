@@ -6,6 +6,6 @@ console.log(
     set(
         Object.values(codiconMapping)
             .filter(s => s !== null)
-            .map(s => iconToChar(s))
+            .map(iconToChar)
     ).join(" ")
 );

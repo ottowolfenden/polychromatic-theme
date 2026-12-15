@@ -7,12 +7,10 @@ import { toJSON } from "../../defs.mjs";
 
 export const iconToChar = (icon: string) => {
     icon = icon.replace("fill:", "");
-    if (icon.startsWith("\\")) return icon;
-    else if (icon in ligatureCodepoints)
-        return (ligatureCodepoints as Record<string, string>)
-            [icon]!.replace("U+", "\\")
-            .toLowerCase();
-    throw Error(`invalid icon: ${icon}`);
+    if (!(icon in ligatureCodepoints)) throw Error(`invalid icon: ${icon}`);
+    return (ligatureCodepoints as Record<string, string>)
+        [icon]!.replace("U+", "\\")
+        .toLowerCase();
 };
 
 const getAliases = (name: string) =>
