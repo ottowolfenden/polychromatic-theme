@@ -1,10 +1,11 @@
 import { set } from "../../defs.mjs";
-import codiconMaterialSymbols from "./codicon-material-symbols.json" with { type: "json" };
+import codiconMapping from "./codicon-mapping.json" with { type: "json" };
+import { iconToChar } from "./generator.mjs";
 
 console.log(
     set(
-        Object.values(codiconMaterialSymbols)
+        Object.values(codiconMapping)
             .filter(s => s !== null)
-            .map(s => s.replace("\\", "U+").replace("fill", "").toUpperCase())
+            .map(s => iconToChar(s))
     ).join(" ")
 );

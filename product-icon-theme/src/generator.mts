@@ -5,8 +5,15 @@ import codiconAliases from "./codicon-aliases.json" with { type: "json" };
 import ligatureCodepoints from "./ligature-codepoints.json" with { type: "json" };
 import { toJSON } from "../../defs.mjs";
 
-const getCodepoint = (lig: string) =>
-    (ligatureCodepoints as Record<string, string>)[lig]!.replace("U+", "\\").toLowerCase();
+export const iconToChar = (icon: string) => {
+    icon = icon.replace("fill:", "");
+    if (icon.startsWith("\\")) return icon;
+    else if (icon in ligatureCodepoints)
+        return (ligatureCodepoints as Record<string, string>)
+            [icon]!.replace("U+", "\\")
+            .toLowerCase();
+    throw Error(`invalid icon: ${icon}`);
+};
 
 const getAliases = (name: string) =>
     name in codiconAliases ? codiconAliases[name as keyof typeof codiconAliases] : [];
@@ -17,17 +24,11 @@ const getIconDef = (id: string) =>
         : {};
 
 productIconTheme.iconDefinitions = Object.fromEntries(
-    Object.entries(codiconMapping).flatMap(([codicon, iconData]) =>
+    Object.entries(codiconMapping).flatMap(([codicon, icon]) =>
         [...getAliases(codicon), codicon].map(id => {
-            if (!iconData) return [];
-            const fontId = iconData.startsWith("fill:") ? "fill" : "normal";
-            const icon = iconData.replace("fill:", "");
-            let hex: string;
-            if (icon.startsWith("\\")) hex = icon;
-            else if (icon in ligatureCodepoints) hex = getCodepoint(icon);
-            else throw Error(`invalid icon: ${icon}`);
-            if (!hex.startsWith("\\") || hex.length < 5) throw Error(`invalid: ${id}`);
-            const def = { fontCharacter: hex, fontId };
+            if (!icon) return [];
+            const fontId = icon.startsWith("fill:") ? "fill" : "normal";
+            const def = { fontCharacter: iconToChar(icon), fontId };
             if (toJSON(getIconDef(id)) !== toJSON(def))
                 console.log(`${id} <- ${icon} (${fontId})`);
             return [id, def];
