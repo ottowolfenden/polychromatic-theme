@@ -1022,7 +1022,7 @@
         "panelTitle.activeForeground": "#505050",
         "editor.lineHighlightBackground": "#fff0",
         "editorIndentGuide.background": "#0000000d",
-        "editorIndentGuide.activeBackground": "#e0e0e0",
+        "editorIndentGuide.activeBackground": "#0000001a",
         "activityBar.border": "#fff0",
         "activityBar.foreground": "#505050",
         "activityBar.inactiveForeground": "#9f9f9f",
