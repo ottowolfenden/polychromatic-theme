@@ -3,11 +3,12 @@
 cd "$(dirname "${BASH_SOURCE[0]}")"/../dist || exit
 
 fonts=(material-symbols-extended-24px.ttf material-symbols-extended-24px-fill.ttf)
-api="https://raw.githubusercontent.com/ottowolfenden/material-symbols-extended/refs/heads/main/fonts"
+msegithub="https://raw.githubusercontent.com/ottowolfenden/material-symbols-extended/refs/heads/main/"
+json="ligature-codepoints.json"
 
 for font in "${fonts[@]}"; do
     (
-        curl -fsSL "$api/$font" -o "$font" &&
+        curl -fsSL "$msegithub/fonts/$font" -o "$font" &&
         fonttools subset "$font" \
             --output-file="${font%.*}.woff2" \
             --unicodes="$(cd ../src && node get-used-codepoints.mjs)" \
@@ -17,5 +18,8 @@ for font in "${fonts[@]}"; do
         printf 'fetched and subsetted %s\n' "$font"
     ) &
 done
+
+curl -fsSL "$msegithub/$json" -o "../src/$json" &&
+printf 'fetched %s\n' "$json"
 
 wait
