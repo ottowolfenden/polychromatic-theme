@@ -328,7 +328,12 @@
         "coffee": "coffee-dark-orange",
         "ahk": "_code_ahk-fill-dark-green",
         "dockerfile": "_code_docker-fill-dark-darkblue",
-        "containerfile": "_code_docker-fill-dark-darkblue"
+        "containerfile": "_code_docker-fill-dark-darkblue",
+        "scala": "_code_scala-dark-red",
+        "sc": "_code_scala-dark-red",
+        "kojo": "_code_scala-dark-red",
+        "sbt": "_code_scala-dark-darkgrey",
+        "mill": "_code_scala-dark-darkgrey"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -377,7 +382,8 @@
         "coffeescript": "coffee-dark-orange",
         "makefile": "build_circle-dark-darkgrey",
         "dockerfile": "_code_docker-fill-dark-darkblue",
-        "dockercompose": "_code_docker-fill-dark-darkblue"
+        "dockercompose": "_code_docker-fill-dark-darkblue",
+        "scala": "_code_scala-dark-red"
     },
     "fileNames": {
         ".prettierrc": "data_object-dark-lightblue",
@@ -819,7 +825,12 @@
             "coffee": "coffee-light-orange",
             "ahk": "_code_ahk-fill-light-green",
             "dockerfile": "_code_docker-fill-light-darkblue",
-            "containerfile": "_code_docker-fill-light-darkblue"
+            "containerfile": "_code_docker-fill-light-darkblue",
+            "scala": "_code_scala-light-red",
+            "sc": "_code_scala-light-red",
+            "kojo": "_code_scala-light-red",
+            "sbt": "_code_scala-light-darkgrey",
+            "mill": "_code_scala-light-darkgrey"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -868,7 +879,8 @@
             "coffeescript": "coffee-light-orange",
             "makefile": "build_circle-light-darkgrey",
             "dockerfile": "_code_docker-fill-light-darkblue",
-            "dockercompose": "_code_docker-fill-light-darkblue"
+            "dockercompose": "_code_docker-fill-light-darkblue",
+            "scala": "_code_scala-light-red"
         },
         "fileNames": {
             ".prettierrc": "data_object-light-lightblue",
@@ -1292,6 +1304,12 @@
         "_code_docker-fill-light-darkblue": {
             "iconPath": "./svgs/light/_code_docker-fill-darkblue.svg"
         },
+        "_code_scala-light-red": {
+            "iconPath": "./svgs/light/_code_scala-red.svg"
+        },
+        "_code_scala-light-darkgrey": {
+            "iconPath": "./svgs/light/_code_scala-darkgrey.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1600,6 +1618,12 @@
         },
         "_code_docker-fill-dark-darkblue": {
             "iconPath": "./svgs/dark/_code_docker-fill-darkblue.svg"
+        },
+        "_code_scala-dark-red": {
+            "iconPath": "./svgs/dark/_code_scala-red.svg"
+        },
+        "_code_scala-dark-darkgrey": {
+            "iconPath": "./svgs/dark/_code_scala-darkgrey.svg"
         }
     }
 }

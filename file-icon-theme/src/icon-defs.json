@@ -862,5 +862,18 @@
             "fileExtensions": ["dockerfile", "containerfile"],
             "languageIds": ["dockerfile", "dockercompose"]
         }
+    },
+    {
+        "svg": "_code_scala",
+        "colour": "red",
+        "purpose": {
+            "fileExtensions": ["scala", "sc", "kojo"],
+            "languageIds": ["scala"]
+        }
+    },
+    {
+        "svg": "_code_scala",
+        "colour": "darkgrey",
+        "purpose": { "fileExtensions": ["sbt", "mill"] }
     }
 ]
