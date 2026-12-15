@@ -434,8 +434,6 @@
         ".prettierignore": "visibility_off-dark-darkgrey",
         ".jshintignore-sync": "visibility_off-dark-darkgrey",
         ".jshintignore": "visibility_off-dark-darkgrey",
-        ".eslintignore-sync": "visibility_off-dark-darkgrey",
-        ".eslintignore": "visibility_off-dark-darkgrey",
         ".buildignore-sync": "visibility_off-dark-darkgrey",
         ".buildignore": "visibility_off-dark-darkgrey",
         ".vscodeignore": "visibility_off-dark-darkgrey",
@@ -500,7 +498,20 @@
         "dockerfile.production": "_code_docker-fill-dark-darkblue",
         ".graphqlconfig.yml": "_code_graphql-dark-darkgrey",
         ".graphqlconfig.yaml": "_code_graphql-dark-darkgrey",
-        ".graphqlconfig": "_code_graphql-dark-darkgrey"
+        ".graphqlconfig": "_code_graphql-dark-darkgrey",
+        ".eslintrc": "_code_eslint-dark-purple",
+        ".eslintrc.js": "_code_eslint-dark-purple",
+        ".eslintrc.cjs": "_code_eslint-dark-purple",
+        ".eslintrc.json": "_code_eslint-dark-purple",
+        ".eslintrc.yml": "_code_eslint-dark-purple",
+        ".eslintrc.yaml": "_code_eslint-dark-purple",
+        "eslint.config.js": "_code_eslint-dark-purple",
+        "eslint.config.cjs": "_code_eslint-dark-purple",
+        "eslint.config.mjs": "_code_eslint-dark-purple",
+        "eslint.config.ts": "_code_eslint-dark-purple",
+        "eslint.config.json": "_code_eslint-dark-purple",
+        ".eslintignore": "_code_eslint-dark-darkgrey",
+        ".eslintignore-sync": "_code_eslint-dark-darkgrey"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -937,8 +948,6 @@
             ".prettierignore": "visibility_off-light-darkgrey",
             ".jshintignore-sync": "visibility_off-light-darkgrey",
             ".jshintignore": "visibility_off-light-darkgrey",
-            ".eslintignore-sync": "visibility_off-light-darkgrey",
-            ".eslintignore": "visibility_off-light-darkgrey",
             ".buildignore-sync": "visibility_off-light-darkgrey",
             ".buildignore": "visibility_off-light-darkgrey",
             ".vscodeignore": "visibility_off-light-darkgrey",
@@ -1003,7 +1012,20 @@
             "dockerfile.production": "_code_docker-fill-light-darkblue",
             ".graphqlconfig.yml": "_code_graphql-light-darkgrey",
             ".graphqlconfig.yaml": "_code_graphql-light-darkgrey",
-            ".graphqlconfig": "_code_graphql-light-darkgrey"
+            ".graphqlconfig": "_code_graphql-light-darkgrey",
+            ".eslintrc": "_code_eslint-light-purple",
+            ".eslintrc.js": "_code_eslint-light-purple",
+            ".eslintrc.cjs": "_code_eslint-light-purple",
+            ".eslintrc.json": "_code_eslint-light-purple",
+            ".eslintrc.yml": "_code_eslint-light-purple",
+            ".eslintrc.yaml": "_code_eslint-light-purple",
+            "eslint.config.js": "_code_eslint-light-purple",
+            "eslint.config.cjs": "_code_eslint-light-purple",
+            "eslint.config.mjs": "_code_eslint-light-purple",
+            "eslint.config.ts": "_code_eslint-light-purple",
+            "eslint.config.json": "_code_eslint-light-purple",
+            ".eslintignore": "_code_eslint-light-darkgrey",
+            ".eslintignore-sync": "_code_eslint-light-darkgrey"
         }
     },
     "iconDefinitions": {
@@ -1328,6 +1350,12 @@
         "_code_graphql-light-pink": {
             "iconPath": "./svgs/light-mono/_code_graphql-pink.svg"
         },
+        "_code_eslint-light-purple": {
+            "iconPath": "./svgs/light-mono/_code_eslint-purple.svg"
+        },
+        "_code_eslint-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/_code_eslint-darkgrey.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
         },
@@ -1648,6 +1676,12 @@
         },
         "_code_graphql-dark-pink": {
             "iconPath": "./svgs/dark-mono/_code_graphql-pink.svg"
+        },
+        "_code_eslint-dark-purple": {
+            "iconPath": "./svgs/dark-mono/_code_eslint-purple.svg"
+        },
+        "_code_eslint-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/_code_eslint-darkgrey.svg"
         }
     }
 }
