@@ -10,6 +10,7 @@ for arg do
     )
     [[ "$arg" == "file" ]] && (
         cd file-icon-theme/src &&
+        ./fetch-svgs.sh &&
         npx tsc && {
             node validate.mjs || exit 1
             rm -rf ../dist/svgs
