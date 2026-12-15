@@ -15,7 +15,7 @@ for arg do
             rm -rf ../dist/svgs
             mkdir -p ../dist/svgs/{dark,light,dark-mono,light-mono}
             node generate-svgs.mjs
-            node generate-theme.mjs
+            node generator.mjs
             ./generate-test-files.sh
         }
     )
