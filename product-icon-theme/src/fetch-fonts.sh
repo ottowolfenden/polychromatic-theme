@@ -11,7 +11,7 @@ for font in "${fonts[@]}"; do
         curl -fsSL "$msegithub/fonts/$font" -o "$font" &&
         fonttools subset "$font" \
             --output-file="${font%.*}.woff2" \
-            --unicodes="$(cd ../src && node get-used-codepoints.mjs)" \
+            --unicodes="$(cd ../src && npx tsc && node get-used-codepoints.mjs)" \
             --flavor=woff2 \
             --no-layout-closure &&
         rm -f "$font" &&
