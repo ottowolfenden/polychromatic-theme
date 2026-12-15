@@ -1750,12 +1750,12 @@
             "fontCharacter": "\\e6aa",
             "fontId": "normal"
         },
-        "timeline-unpin": {
-            "fontCharacter": "\\e6aa",
-            "fontId": "normal"
-        },
         "pinned": {
             "fontCharacter": "\\e6aa",
+            "fontId": "fill"
+        },
+        "timeline-unpin": {
+            "fontCharacter": "\\e017",
             "fontId": "normal"
         },
         "pinned-dirty": {

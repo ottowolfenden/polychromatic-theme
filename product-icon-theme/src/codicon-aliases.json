@@ -216,6 +216,5 @@
     "circle-outline": ["testing-unset-icon"],
     "history": ["timeline-open", "timeline-view-icon"],
     "pin": ["timeline-pin"],
-    "pinned": ["timeline-unpin"],
     "shield": ["workspace-trust-editor-label-icon"]
 }
