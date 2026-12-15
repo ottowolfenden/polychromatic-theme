@@ -21,6 +21,7 @@ for arg do
     )
     [[ "$arg" == "product" ]] && (
         cd product-icon-theme/src &&
+        ./fetch-fonts.sh &&
         npx tsc &&
         node generator.mjs
     ) || true
