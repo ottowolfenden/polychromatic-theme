@@ -906,5 +906,56 @@
         "svg": "_code_eslint",
         "colour": "darkgrey",
         "purpose": { "fileNames": [".eslintignore", ".eslintignore-sync"] }
+    },
+    {
+        "svg": "_code_angular-fill",
+        "colour": "darkgrey",
+        "purpose": { "fileNames": ["angular-cli.json", ".angular-cli.json"] }
+    },
+    {
+        "svg": "_code_angular-fill",
+        "colour": "pink",
+        "purpose": {
+            "fileExtensions": ["module.js", "module.ts", "ng-template"],
+            "languageIds": ["ng-template"]
+        }
+    },
+    {
+        "svg": "_code_angular-fill",
+        "colour": "red",
+        "purpose": {
+            "fileNames": ["directive.js", "directive.ts"],
+            "fileExtensions": ["directive.js", "directive.ts"]
+        }
+    },
+    {
+        "svg": "_code_angular-fill",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["component.js", "component.ts"] }
+    },
+    {
+        "svg": "_code_angular-fill",
+        "colour": "green",
+        "purpose": { "fileExtensions": ["guard.js", "guard.ts"] }
+    },
+    {
+        "svg": "_code_angular-fill",
+        "colour": "lightblue",
+        "purpose": { "fileExtensions": ["pipe.js", "pipe.ts"] }
+    },
+    {
+        "svg": "_code_angular-fill",
+        "colour": "orange",
+        "purpose": { "fileExtensions": ["resolver.js", "resolver.ts"] }
+    },
+    {
+        "svg": "_code_angular-fill",
+        "colour": "purple",
+        "purpose": { "fileExtensions": ["routing.js", "routing.ts"] }
+    },
+    {
+        "svg": "_code_angular-fill",
+        "colour": "yellow",
+        "purpose": { "fileExtensions": ["service.js", "service.ts"] }
     }
 ]

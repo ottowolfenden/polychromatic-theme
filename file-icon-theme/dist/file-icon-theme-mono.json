@@ -335,7 +335,24 @@
         "sbt": "_code_scala-dark-darkgrey",
         "mill": "_code_scala-dark-darkgrey",
         "gql": "_code_graphql-dark-pink",
-        "graphql": "_code_graphql-dark-pink"
+        "graphql": "_code_graphql-dark-pink",
+        "module.js": "_code_angular-fill-dark-pink",
+        "module.ts": "_code_angular-fill-dark-pink",
+        "ng-template": "_code_angular-fill-dark-pink",
+        "directive.js": "_code_angular-fill-dark-red",
+        "directive.ts": "_code_angular-fill-dark-red",
+        "component.js": "_code_angular-fill-dark-darkblue",
+        "component.ts": "_code_angular-fill-dark-darkblue",
+        "guard.js": "_code_angular-fill-dark-green",
+        "guard.ts": "_code_angular-fill-dark-green",
+        "pipe.js": "_code_angular-fill-dark-lightblue",
+        "pipe.ts": "_code_angular-fill-dark-lightblue",
+        "resolver.js": "_code_angular-fill-dark-orange",
+        "resolver.ts": "_code_angular-fill-dark-orange",
+        "routing.js": "_code_angular-fill-dark-purple",
+        "routing.ts": "_code_angular-fill-dark-purple",
+        "service.js": "_code_angular-fill-dark-yellow",
+        "service.ts": "_code_angular-fill-dark-yellow"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -386,7 +403,8 @@
         "dockerfile": "_code_docker-fill-dark-darkblue",
         "dockercompose": "_code_docker-fill-dark-darkblue",
         "scala": "_code_scala-dark-red",
-        "graphql": "_code_graphql-dark-pink"
+        "graphql": "_code_graphql-dark-pink",
+        "ng-template": "_code_angular-fill-dark-pink"
     },
     "fileNames": {
         ".prettierrc": "data_object-dark-lightblue",
@@ -511,7 +529,11 @@
         "eslint.config.ts": "_code_eslint-dark-purple",
         "eslint.config.json": "_code_eslint-dark-purple",
         ".eslintignore": "_code_eslint-dark-darkgrey",
-        ".eslintignore-sync": "_code_eslint-dark-darkgrey"
+        ".eslintignore-sync": "_code_eslint-dark-darkgrey",
+        "angular-cli.json": "_code_angular-fill-dark-darkgrey",
+        ".angular-cli.json": "_code_angular-fill-dark-darkgrey",
+        "directive.js": "_code_angular-fill-dark-red",
+        "directive.ts": "_code_angular-fill-dark-red"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -849,7 +871,24 @@
             "sbt": "_code_scala-light-darkgrey",
             "mill": "_code_scala-light-darkgrey",
             "gql": "_code_graphql-light-pink",
-            "graphql": "_code_graphql-light-pink"
+            "graphql": "_code_graphql-light-pink",
+            "module.js": "_code_angular-fill-light-pink",
+            "module.ts": "_code_angular-fill-light-pink",
+            "ng-template": "_code_angular-fill-light-pink",
+            "directive.js": "_code_angular-fill-light-red",
+            "directive.ts": "_code_angular-fill-light-red",
+            "component.js": "_code_angular-fill-light-darkblue",
+            "component.ts": "_code_angular-fill-light-darkblue",
+            "guard.js": "_code_angular-fill-light-green",
+            "guard.ts": "_code_angular-fill-light-green",
+            "pipe.js": "_code_angular-fill-light-lightblue",
+            "pipe.ts": "_code_angular-fill-light-lightblue",
+            "resolver.js": "_code_angular-fill-light-orange",
+            "resolver.ts": "_code_angular-fill-light-orange",
+            "routing.js": "_code_angular-fill-light-purple",
+            "routing.ts": "_code_angular-fill-light-purple",
+            "service.js": "_code_angular-fill-light-yellow",
+            "service.ts": "_code_angular-fill-light-yellow"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -900,7 +939,8 @@
             "dockerfile": "_code_docker-fill-light-darkblue",
             "dockercompose": "_code_docker-fill-light-darkblue",
             "scala": "_code_scala-light-red",
-            "graphql": "_code_graphql-light-pink"
+            "graphql": "_code_graphql-light-pink",
+            "ng-template": "_code_angular-fill-light-pink"
         },
         "fileNames": {
             ".prettierrc": "data_object-light-lightblue",
@@ -1025,7 +1065,11 @@
             "eslint.config.ts": "_code_eslint-light-purple",
             "eslint.config.json": "_code_eslint-light-purple",
             ".eslintignore": "_code_eslint-light-darkgrey",
-            ".eslintignore-sync": "_code_eslint-light-darkgrey"
+            ".eslintignore-sync": "_code_eslint-light-darkgrey",
+            "angular-cli.json": "_code_angular-fill-light-darkgrey",
+            ".angular-cli.json": "_code_angular-fill-light-darkgrey",
+            "directive.js": "_code_angular-fill-light-red",
+            "directive.ts": "_code_angular-fill-light-red"
         }
     },
     "iconDefinitions": {
@@ -1356,6 +1400,33 @@
         "_code_eslint-light-darkgrey": {
             "iconPath": "./svgs/light-mono/_code_eslint-darkgrey.svg"
         },
+        "_code_angular-fill-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/_code_angular-fill-darkgrey.svg"
+        },
+        "_code_angular-fill-light-pink": {
+            "iconPath": "./svgs/light-mono/_code_angular-fill-pink.svg"
+        },
+        "_code_angular-fill-light-red": {
+            "iconPath": "./svgs/light-mono/_code_angular-fill-red.svg"
+        },
+        "_code_angular-fill-light-darkblue": {
+            "iconPath": "./svgs/light-mono/_code_angular-fill-darkblue.svg"
+        },
+        "_code_angular-fill-light-green": {
+            "iconPath": "./svgs/light-mono/_code_angular-fill-green.svg"
+        },
+        "_code_angular-fill-light-lightblue": {
+            "iconPath": "./svgs/light-mono/_code_angular-fill-lightblue.svg"
+        },
+        "_code_angular-fill-light-orange": {
+            "iconPath": "./svgs/light-mono/_code_angular-fill-orange.svg"
+        },
+        "_code_angular-fill-light-purple": {
+            "iconPath": "./svgs/light-mono/_code_angular-fill-purple.svg"
+        },
+        "_code_angular-fill-light-yellow": {
+            "iconPath": "./svgs/light-mono/_code_angular-fill-yellow.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
         },
@@ -1682,6 +1753,33 @@
         },
         "_code_eslint-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/_code_eslint-darkgrey.svg"
+        },
+        "_code_angular-fill-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/_code_angular-fill-darkgrey.svg"
+        },
+        "_code_angular-fill-dark-pink": {
+            "iconPath": "./svgs/dark-mono/_code_angular-fill-pink.svg"
+        },
+        "_code_angular-fill-dark-red": {
+            "iconPath": "./svgs/dark-mono/_code_angular-fill-red.svg"
+        },
+        "_code_angular-fill-dark-darkblue": {
+            "iconPath": "./svgs/dark-mono/_code_angular-fill-darkblue.svg"
+        },
+        "_code_angular-fill-dark-green": {
+            "iconPath": "./svgs/dark-mono/_code_angular-fill-green.svg"
+        },
+        "_code_angular-fill-dark-lightblue": {
+            "iconPath": "./svgs/dark-mono/_code_angular-fill-lightblue.svg"
+        },
+        "_code_angular-fill-dark-orange": {
+            "iconPath": "./svgs/dark-mono/_code_angular-fill-orange.svg"
+        },
+        "_code_angular-fill-dark-purple": {
+            "iconPath": "./svgs/dark-mono/_code_angular-fill-purple.svg"
+        },
+        "_code_angular-fill-dark-yellow": {
+            "iconPath": "./svgs/dark-mono/_code_angular-fill-yellow.svg"
         }
     }
 }
