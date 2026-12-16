@@ -290,7 +290,7 @@
         "udf": "album-dark-darkgrey",
         "vcd": "album-dark-darkgrey",
         "zso": "album-dark-darkgrey",
-        "patch": "_git_box-dark-pink",
+        "patch": "_git_branch-dark-pink",
         "rs": "_code_rust-dark-orange",
         "jl": "workspaces-fill-dark-pink",
         "desktop": "desktop_windows-dark-darkgrey",
@@ -386,9 +386,9 @@
         "xml": "code_xml-dark-orange",
         "xsl": "code_xml-dark-orange",
         "diff": "_file_diff-dark-pink",
-        "git-commit": "_git_box-dark-pink",
-        "git-rebase": "_git_box-dark-pink",
-        "git": "_git_box-dark-pink",
+        "git-commit": "_git_branch-dark-pink",
+        "git-rebase": "_git_branch-dark-pink",
+        "git": "_git_branch-dark-pink",
         "ignore": "visibility_off-dark-darkgrey",
         "dotenv": "page_info-dark-darkgrey",
         "rust": "_code_rust-dark-orange",
@@ -440,13 +440,13 @@
         "androidmanifest.xml": "android-dark-green",
         ".mailmap": "mail-dark-darkblue",
         ".browserslistrc": "language-dark-darkgrey",
-        ".gitconfig": "_git_box-dark-pink",
-        ".gitattributes": "_git_box-dark-pink",
-        ".gitmodules": "_git_box-dark-pink",
-        ".gitkeep": "_git_box-dark-pink",
-        "git-history": "_git_box-dark-pink",
-        ".gitignore-sync": "_git_box-dark-darkgrey",
-        ".gitignore": "_git_box-dark-darkgrey",
+        ".gitconfig": "_git_branch-dark-pink",
+        ".gitattributes": "_git_branch-dark-pink",
+        ".gitmodules": "_git_branch-dark-pink",
+        ".gitkeep": "_git_branch-dark-pink",
+        "git-history": "_git_branch-dark-pink",
+        ".gitignore-sync": "_git_branch_off-dark-pink",
+        ".gitignore": "_git_branch_off-dark-pink",
         ".stylelintignore-sync": "visibility_off-dark-darkgrey",
         ".stylelintignore": "visibility_off-dark-darkgrey",
         ".prettierignore-sync": "visibility_off-dark-darkgrey",
@@ -467,8 +467,8 @@
         "rust-toolchain": "_code_rust-dark-red",
         "cargo.lock": "_code_rust_lock-dark-red",
         ".npmrc": "_code_npm-dark-red",
-        ".npmignore": "_code_npm-dark-darkgrey",
-        ".npmignore-sync": "_code_npm-dark-darkgrey",
+        ".npmignore": "_code_npm_off-dark-red",
+        ".npmignore-sync": "_code_npm_off-dark-red",
         "package-lock.json": "_code_npm_lock-dark-red",
         "package.json": "_object_package-dark-lightblue",
         "CMakeLists.txt": "_code_cmake-dark-darkblue",
@@ -511,7 +511,7 @@
         "docker-bake.override.hcl": "_code_docker-dark-darkblue",
         "docker-stack.yml": "_code_docker-dark-darkblue",
         "docker-stack.yaml": "_code_docker-dark-darkblue",
-        ".dockerignore": "_code_docker-dark-darkgrey",
+        ".dockerignore": "_code_docker_off-dark-darkblue",
         "dockerfile": "_code_docker-fill-dark-darkblue",
         "containerfile": "_code_docker-fill-dark-darkblue",
         "dockerfile.dev": "_code_docker-fill-dark-darkblue",
@@ -533,8 +533,8 @@
         "eslint.config.mjs": "_code_eslint-dark-purple",
         "eslint.config.ts": "_code_eslint-dark-purple",
         "eslint.config.json": "_code_eslint-dark-purple",
-        ".eslintignore": "_code_eslint-dark-darkgrey",
-        ".eslintignore-sync": "_code_eslint-dark-darkgrey",
+        ".eslintignore": "_code_eslint_off-dark-purple",
+        ".eslintignore-sync": "_code_eslint_off-dark-purple",
         "angular-cli.json": "_code_angular-fill-dark-darkgrey",
         ".angular-cli.json": "_code_angular-fill-dark-darkgrey",
         "directive.js": "_code_angular-fill-dark-red",
@@ -835,7 +835,7 @@
             "udf": "album-light-darkgrey",
             "vcd": "album-light-darkgrey",
             "zso": "album-light-darkgrey",
-            "patch": "_git_box-light-pink",
+            "patch": "_git_branch-light-pink",
             "rs": "_code_rust-light-orange",
             "jl": "workspaces-fill-light-pink",
             "desktop": "desktop_windows-light-darkgrey",
@@ -931,9 +931,9 @@
             "xml": "code_xml-light-orange",
             "xsl": "code_xml-light-orange",
             "diff": "_file_diff-light-pink",
-            "git-commit": "_git_box-light-pink",
-            "git-rebase": "_git_box-light-pink",
-            "git": "_git_box-light-pink",
+            "git-commit": "_git_branch-light-pink",
+            "git-rebase": "_git_branch-light-pink",
+            "git": "_git_branch-light-pink",
             "ignore": "visibility_off-light-darkgrey",
             "dotenv": "page_info-light-darkgrey",
             "rust": "_code_rust-light-orange",
@@ -985,13 +985,13 @@
             "androidmanifest.xml": "android-light-green",
             ".mailmap": "mail-light-darkblue",
             ".browserslistrc": "language-light-darkgrey",
-            ".gitconfig": "_git_box-light-pink",
-            ".gitattributes": "_git_box-light-pink",
-            ".gitmodules": "_git_box-light-pink",
-            ".gitkeep": "_git_box-light-pink",
-            "git-history": "_git_box-light-pink",
-            ".gitignore-sync": "_git_box-light-darkgrey",
-            ".gitignore": "_git_box-light-darkgrey",
+            ".gitconfig": "_git_branch-light-pink",
+            ".gitattributes": "_git_branch-light-pink",
+            ".gitmodules": "_git_branch-light-pink",
+            ".gitkeep": "_git_branch-light-pink",
+            "git-history": "_git_branch-light-pink",
+            ".gitignore-sync": "_git_branch_off-light-pink",
+            ".gitignore": "_git_branch_off-light-pink",
             ".stylelintignore-sync": "visibility_off-light-darkgrey",
             ".stylelintignore": "visibility_off-light-darkgrey",
             ".prettierignore-sync": "visibility_off-light-darkgrey",
@@ -1012,8 +1012,8 @@
             "rust-toolchain": "_code_rust-light-red",
             "cargo.lock": "_code_rust_lock-light-red",
             ".npmrc": "_code_npm-light-red",
-            ".npmignore": "_code_npm-light-darkgrey",
-            ".npmignore-sync": "_code_npm-light-darkgrey",
+            ".npmignore": "_code_npm_off-light-red",
+            ".npmignore-sync": "_code_npm_off-light-red",
             "package-lock.json": "_code_npm_lock-light-red",
             "package.json": "_object_package-light-lightblue",
             "CMakeLists.txt": "_code_cmake-light-darkblue",
@@ -1056,7 +1056,7 @@
             "docker-bake.override.hcl": "_code_docker-light-darkblue",
             "docker-stack.yml": "_code_docker-light-darkblue",
             "docker-stack.yaml": "_code_docker-light-darkblue",
-            ".dockerignore": "_code_docker-light-darkgrey",
+            ".dockerignore": "_code_docker_off-light-darkblue",
             "dockerfile": "_code_docker-fill-light-darkblue",
             "containerfile": "_code_docker-fill-light-darkblue",
             "dockerfile.dev": "_code_docker-fill-light-darkblue",
@@ -1078,8 +1078,8 @@
             "eslint.config.mjs": "_code_eslint-light-purple",
             "eslint.config.ts": "_code_eslint-light-purple",
             "eslint.config.json": "_code_eslint-light-purple",
-            ".eslintignore": "_code_eslint-light-darkgrey",
-            ".eslintignore-sync": "_code_eslint-light-darkgrey",
+            ".eslintignore": "_code_eslint_off-light-purple",
+            ".eslintignore-sync": "_code_eslint_off-light-purple",
             "angular-cli.json": "_code_angular-fill-light-darkgrey",
             ".angular-cli.json": "_code_angular-fill-light-darkgrey",
             "directive.js": "_code_angular-fill-light-red",
@@ -1301,11 +1301,11 @@
         "language-light-darkgrey": {
             "iconPath": "./svgs/light-mono/language-darkgrey.svg"
         },
-        "_git_box-light-pink": {
-            "iconPath": "./svgs/light-mono/_git_box-pink.svg"
+        "_git_branch-light-pink": {
+            "iconPath": "./svgs/light-mono/_git_branch-pink.svg"
         },
-        "_git_box-light-darkgrey": {
-            "iconPath": "./svgs/light-mono/_git_box-darkgrey.svg"
+        "_git_branch_off-light-pink": {
+            "iconPath": "./svgs/light-mono/_git_branch_off-pink.svg"
         },
         "visibility_off-light-darkgrey": {
             "iconPath": "./svgs/light-mono/visibility_off-darkgrey.svg"
@@ -1352,8 +1352,8 @@
         "_code_npm-light-red": {
             "iconPath": "./svgs/light-mono/_code_npm-red.svg"
         },
-        "_code_npm-light-darkgrey": {
-            "iconPath": "./svgs/light-mono/_code_npm-darkgrey.svg"
+        "_code_npm_off-light-red": {
+            "iconPath": "./svgs/light-mono/_code_npm_off-red.svg"
         },
         "_code_npm_lock-light-red": {
             "iconPath": "./svgs/light-mono/_code_npm_lock-red.svg"
@@ -1400,8 +1400,8 @@
         "_code_docker-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_docker-darkblue.svg"
         },
-        "_code_docker-light-darkgrey": {
-            "iconPath": "./svgs/light-mono/_code_docker-darkgrey.svg"
+        "_code_docker_off-light-darkblue": {
+            "iconPath": "./svgs/light-mono/_code_docker_off-darkblue.svg"
         },
         "_code_docker-fill-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_docker-fill-darkblue.svg"
@@ -1421,8 +1421,8 @@
         "_code_eslint-light-purple": {
             "iconPath": "./svgs/light-mono/_code_eslint-purple.svg"
         },
-        "_code_eslint-light-darkgrey": {
-            "iconPath": "./svgs/light-mono/_code_eslint-darkgrey.svg"
+        "_code_eslint_off-light-purple": {
+            "iconPath": "./svgs/light-mono/_code_eslint_off-purple.svg"
         },
         "_code_angular-fill-light-darkgrey": {
             "iconPath": "./svgs/light-mono/_code_angular-fill-darkgrey.svg"
@@ -1670,11 +1670,11 @@
         "language-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/language-darkgrey.svg"
         },
-        "_git_box-dark-pink": {
-            "iconPath": "./svgs/dark-mono/_git_box-pink.svg"
+        "_git_branch-dark-pink": {
+            "iconPath": "./svgs/dark-mono/_git_branch-pink.svg"
         },
-        "_git_box-dark-darkgrey": {
-            "iconPath": "./svgs/dark-mono/_git_box-darkgrey.svg"
+        "_git_branch_off-dark-pink": {
+            "iconPath": "./svgs/dark-mono/_git_branch_off-pink.svg"
         },
         "visibility_off-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/visibility_off-darkgrey.svg"
@@ -1721,8 +1721,8 @@
         "_code_npm-dark-red": {
             "iconPath": "./svgs/dark-mono/_code_npm-red.svg"
         },
-        "_code_npm-dark-darkgrey": {
-            "iconPath": "./svgs/dark-mono/_code_npm-darkgrey.svg"
+        "_code_npm_off-dark-red": {
+            "iconPath": "./svgs/dark-mono/_code_npm_off-red.svg"
         },
         "_code_npm_lock-dark-red": {
             "iconPath": "./svgs/dark-mono/_code_npm_lock-red.svg"
@@ -1769,8 +1769,8 @@
         "_code_docker-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_docker-darkblue.svg"
         },
-        "_code_docker-dark-darkgrey": {
-            "iconPath": "./svgs/dark-mono/_code_docker-darkgrey.svg"
+        "_code_docker_off-dark-darkblue": {
+            "iconPath": "./svgs/dark-mono/_code_docker_off-darkblue.svg"
         },
         "_code_docker-fill-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_docker-fill-darkblue.svg"
@@ -1790,8 +1790,8 @@
         "_code_eslint-dark-purple": {
             "iconPath": "./svgs/dark-mono/_code_eslint-purple.svg"
         },
-        "_code_eslint-dark-darkgrey": {
-            "iconPath": "./svgs/dark-mono/_code_eslint-darkgrey.svg"
+        "_code_eslint_off-dark-purple": {
+            "iconPath": "./svgs/dark-mono/_code_eslint_off-purple.svg"
         },
         "_code_angular-fill-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/_code_angular-fill-darkgrey.svg"

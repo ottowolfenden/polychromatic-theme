@@ -19,7 +19,17 @@ _code_python, _code_asm, _code_r, _protobuf, _code_npm,
 _code_npm_lock, _code_cmake, _code_ahk, _code_ts_config,
 _code_webpack, _code_docker, _code_scala, _code_graphql,
 _code_eslint, _code_angular, _code_rust_lock, _code_bun,
-_code_bun_lock
+_code_bun_lock, _code_eslint_off, _code_npm_off,
+_code_docker_off, _git_branch, _git_branch_off,
+_git_branch_changes, _git_branch_conflicts, _folder_git
+_git_branch_staged, _frame_git, _frame__git_off, _git_box,
+_git_unstaged_untracked, _git_unstaged_added,
+_git_unstaged_copied, _git_unstaged_deleted,
+_git_unstaged_modified, _git_unstaged_renamed,
+_git_unstaged_typechanged, _git_staged_added,
+_git_staged_copied, _git_staged_deleted,
+_git_staged_modified, _git_staged_renamed,
+_git_staged_typechanged
 
 These icons, as well as the rest of the icons in this project are
 not replicas, traced or copied versions; all are custom,

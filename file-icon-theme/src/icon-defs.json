@@ -598,7 +598,7 @@
         "purpose": { "fileNames": [".browserslistrc"] }
     },
     {
-        "svg": "_git_box",
+        "svg": "_git_branch",
         "colour": "pink",
         "purpose": {
             "fileExtensions": ["patch"],
@@ -613,8 +613,8 @@
         }
     },
     {
-        "svg": "_git_box",
-        "colour": "darkgrey",
+        "svg": "_git_branch_off",
+        "colour": "pink",
         "purpose": { "fileNames": [".gitignore-sync", ".gitignore"] }
     },
     {
@@ -734,8 +734,8 @@
         "purpose": { "fileNames": [".npmrc"] }
     },
     {
-        "svg": "_code_npm",
-        "colour": "darkgrey",
+        "svg": "_code_npm_off",
+        "colour": "red",
         "purpose": { "fileNames": [".npmignore", ".npmignore-sync"] }
     },
     {
@@ -850,8 +850,8 @@
         }
     },
     {
-        "svg": "_code_docker",
-        "colour": "darkgrey",
+        "svg": "_code_docker_off",
+        "colour": "darkblue",
         "purpose": { "fileNames": [".dockerignore"] }
     },
     {
@@ -913,8 +913,8 @@
         }
     },
     {
-        "svg": "_code_eslint",
-        "colour": "darkgrey",
+        "svg": "_code_eslint_off",
+        "colour": "purple",
         "purpose": { "fileNames": [".eslintignore", ".eslintignore-sync"] }
     },
     {
