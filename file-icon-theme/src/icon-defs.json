@@ -656,6 +656,16 @@
         "purpose": { "languageIds": ["rust"], "fileExtensions": ["rs"] }
     },
     {
+        "svg": "_code_rust",
+        "colour": "red",
+        "purpose": { "fileNames": ["cargo.toml", "rust-toolchain.toml", "rust-toolchain"] }
+    },
+    {
+        "svg": "_code_rust_lock",
+        "colour": "red",
+        "purpose": { "fileNames": ["cargo.lock"] }
+    },
+    {
         "svg": "workspaces-fill",
         "colour": "pink",
         "purpose": { "languageIds": ["julia"], "fileExtensions": ["jl"] }

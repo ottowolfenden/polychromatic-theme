@@ -461,6 +461,10 @@
         ".env.staging": "page_info-dark-darkgrey",
         ".env.production": "page_info-dark-darkgrey",
         ".env.local": "page_info-dark-darkgrey",
+        "cargo.toml": "_code_rust-dark-red",
+        "rust-toolchain.toml": "_code_rust-dark-red",
+        "rust-toolchain": "_code_rust-dark-red",
+        "cargo.lock": "_code_rust_lock-dark-red",
         ".npmrc": "_code_npm-dark-red",
         ".npmignore": "_code_npm-dark-darkgrey",
         ".npmignore-sync": "_code_npm-dark-darkgrey",
@@ -997,6 +1001,10 @@
             ".env.staging": "page_info-light-darkgrey",
             ".env.production": "page_info-light-darkgrey",
             ".env.local": "page_info-light-darkgrey",
+            "cargo.toml": "_code_rust-light-red",
+            "rust-toolchain.toml": "_code_rust-light-red",
+            "rust-toolchain": "_code_rust-light-red",
+            "cargo.lock": "_code_rust_lock-light-red",
             ".npmrc": "_code_npm-light-red",
             ".npmignore": "_code_npm-light-darkgrey",
             ".npmignore-sync": "_code_npm-light-darkgrey",
@@ -1297,6 +1305,12 @@
         },
         "_code_rust-light-orange": {
             "iconPath": "./svgs/light-mono/_code_rust-orange.svg"
+        },
+        "_code_rust-light-red": {
+            "iconPath": "./svgs/light-mono/_code_rust-red.svg"
+        },
+        "_code_rust_lock-light-red": {
+            "iconPath": "./svgs/light-mono/_code_rust_lock-red.svg"
         },
         "workspaces-fill-light-pink": {
             "iconPath": "./svgs/light-mono/workspaces-fill-pink.svg"
@@ -1651,6 +1665,12 @@
         },
         "_code_rust-dark-orange": {
             "iconPath": "./svgs/dark-mono/_code_rust-orange.svg"
+        },
+        "_code_rust-dark-red": {
+            "iconPath": "./svgs/dark-mono/_code_rust-red.svg"
+        },
+        "_code_rust_lock-dark-red": {
+            "iconPath": "./svgs/dark-mono/_code_rust_lock-red.svg"
         },
         "workspaces-fill-dark-pink": {
             "iconPath": "./svgs/dark-mono/workspaces-fill-pink.svg"
