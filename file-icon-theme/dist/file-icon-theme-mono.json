@@ -198,7 +198,6 @@
         "livemd": "_book_code-dark-orange",
         "knb": "_book_code-dark-orange",
         "erb": "diamond-dark-red",
-        "lock": "diamond-dark-red",
         "rb": "diamond-dark-red",
         "rails": "diamond-fill-dark-red",
         "conf": "settings_applications-dark-darkgrey",
@@ -352,7 +351,9 @@
         "routing.js": "_code_angular-fill-dark-purple",
         "routing.ts": "_code_angular-fill-dark-purple",
         "service.js": "_code_angular-fill-dark-yellow",
-        "service.ts": "_code_angular-fill-dark-yellow"
+        "service.ts": "_code_angular-fill-dark-yellow",
+        "lockb": "_code_bun_lock-fill-dark-palegrey",
+        "lock": "lock-dark-darkgrey"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -537,7 +538,11 @@
         "angular-cli.json": "_code_angular-fill-dark-darkgrey",
         ".angular-cli.json": "_code_angular-fill-dark-darkgrey",
         "directive.js": "_code_angular-fill-dark-red",
-        "directive.ts": "_code_angular-fill-dark-red"
+        "directive.ts": "_code_angular-fill-dark-red",
+        "bunfig.toml": "_code_bun-fill-dark-palegrey",
+        ".bunfig.toml": "_code_bun-fill-dark-palegrey",
+        "bun.lock": "_code_bun_lock-fill-dark-palegrey",
+        "bun.lockb": "_code_bun_lock-fill-dark-palegrey"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -738,7 +743,6 @@
             "livemd": "_book_code-light-orange",
             "knb": "_book_code-light-orange",
             "erb": "diamond-light-red",
-            "lock": "diamond-light-red",
             "rb": "diamond-light-red",
             "rails": "diamond-fill-light-red",
             "conf": "settings_applications-light-darkgrey",
@@ -892,7 +896,9 @@
             "routing.js": "_code_angular-fill-light-purple",
             "routing.ts": "_code_angular-fill-light-purple",
             "service.js": "_code_angular-fill-light-yellow",
-            "service.ts": "_code_angular-fill-light-yellow"
+            "service.ts": "_code_angular-fill-light-yellow",
+            "lockb": "_code_bun_lock-fill-light-palegrey",
+            "lock": "lock-light-darkgrey"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -1077,7 +1083,11 @@
             "angular-cli.json": "_code_angular-fill-light-darkgrey",
             ".angular-cli.json": "_code_angular-fill-light-darkgrey",
             "directive.js": "_code_angular-fill-light-red",
-            "directive.ts": "_code_angular-fill-light-red"
+            "directive.ts": "_code_angular-fill-light-red",
+            "bunfig.toml": "_code_bun-fill-light-palegrey",
+            ".bunfig.toml": "_code_bun-fill-light-palegrey",
+            "bun.lock": "_code_bun_lock-fill-light-palegrey",
+            "bun.lockb": "_code_bun_lock-fill-light-palegrey"
         }
     },
     "iconDefinitions": {
@@ -1441,6 +1451,15 @@
         "_code_angular-fill-light-yellow": {
             "iconPath": "./svgs/light-mono/_code_angular-fill-yellow.svg"
         },
+        "_code_bun-fill-light-palegrey": {
+            "iconPath": "./svgs/light-mono/_code_bun-fill-palegrey.svg"
+        },
+        "_code_bun_lock-fill-light-palegrey": {
+            "iconPath": "./svgs/light-mono/_code_bun_lock-fill-palegrey.svg"
+        },
+        "lock-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/lock-darkgrey.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
         },
@@ -1800,6 +1819,15 @@
         },
         "_code_angular-fill-dark-yellow": {
             "iconPath": "./svgs/dark-mono/_code_angular-fill-yellow.svg"
+        },
+        "_code_bun-fill-dark-palegrey": {
+            "iconPath": "./svgs/dark-mono/_code_bun-fill-palegrey.svg"
+        },
+        "_code_bun_lock-fill-dark-palegrey": {
+            "iconPath": "./svgs/dark-mono/_code_bun_lock-fill-palegrey.svg"
+        },
+        "lock-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/lock-darkgrey.svg"
         }
     }
 }

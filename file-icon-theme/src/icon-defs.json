@@ -416,7 +416,7 @@
     {
         "svg": "diamond",
         "colour": "red",
-        "purpose": { "fileExtensions": ["erb", "lock", "rb"], "languageIds": ["ruby"] }
+        "purpose": { "fileExtensions": ["erb", "rb"], "languageIds": ["ruby"] }
     },
     {
         "svg": "diamond-fill",
@@ -967,5 +967,20 @@
         "svg": "_code_angular-fill",
         "colour": "yellow",
         "purpose": { "fileExtensions": ["service.js", "service.ts"] }
+    },
+    {
+        "svg": "_code_bun-fill",
+        "colour": "palegrey",
+        "purpose": { "fileNames": ["bunfig.toml", ".bunfig.toml"] }
+    },
+    {
+        "svg": "_code_bun_lock-fill",
+        "colour": "palegrey",
+        "purpose": { "fileNames": ["bun.lock", "bun.lockb"], "fileExtensions": ["lockb"] }
+    },
+    {
+        "svg": "lock",
+        "colour": "darkgrey",
+        "purpose": { "fileExtensions": ["lock"] }
     }
 ]
