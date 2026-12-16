@@ -34,7 +34,7 @@ Polychromatic Theme is supported on the web version of VS Code on the web ([vsco
 ## Applying the theme
 On first install, the theme should be set automatically, but if this fails, launch the command palette with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> and search for "Polychromatic Theme: Apply Theme Settings". To set each theme individually, click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme".
 
-The full list of themes provided by this extension and the settings values are below. A colour theme sets the colours of the interface and colours of code in the editor. A file icon theme sets the icons representing different files in editor tabs and the explorer, such as the TypeScript icon and the JSON icon. A product icon theme sets the icons in the interface, such as the explorer, search and settings icon in the activity bar. You can set all or just one of these as described above.
+The full list of themes provided by this extension and the settings values are below. A colour theme sets the colours of the interface and colours of code in the editor. A file icon theme sets the icons representing different files in editor tabs and the explorer, such as the TypeScript icon and the JSON icon. A product icon theme sets the icons in the interface, such as the explorer, search and settings icon in the activity bar. You can set all or just one of these as described above. Both file icon themes also have light and dark variants, which switch automatically based on whether the colour theme applied is light or dark.
 - Color Themes
     - Polychromatic Dark Colour Theme (`polychromatic-dark-colour-theme`)
     - Polychromatic Light Colour Theme (`polychromatic-light-colour-theme`)
