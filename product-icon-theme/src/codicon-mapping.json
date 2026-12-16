@@ -162,7 +162,7 @@
     "feedback": "feedback",
     "file": "draft",
     "file-add": "note_add",
-    "file-binary": "draft",
+    "file-binary": "_bin_box",
     "file-code": "code_blocks",
     "file-directory": "folder",
     "file-directory-create": "create_new_folder",

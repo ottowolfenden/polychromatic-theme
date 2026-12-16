@@ -975,7 +975,7 @@
             "fontId": "normal"
         },
         "file-binary": {
-            "fontCharacter": "\\e06f",
+            "fontCharacter": "\\10ffba",
             "fontId": "normal"
         },
         "notebook-open-as-text": {
