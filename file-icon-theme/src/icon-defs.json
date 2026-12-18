@@ -52,7 +52,7 @@
     },
     {
         "svg": "terminal",
-        "colour": "lightblue",
+        "colour": "darkblue",
         "match": {
             "fileExtensions": [
                 "awk",
@@ -618,7 +618,7 @@
         "match": { "fileNames": [".gitignore-sync", ".gitignore"] }
     },
     {
-        "svg": "visibility_off",
+        "svg": "block",
         "colour": "darkgrey",
         "match": {
             "languageIds": ["ignore"],

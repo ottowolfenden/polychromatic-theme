@@ -22,17 +22,17 @@
         "md": "markdown-dark-orange",
         "rst": "markdown-dark-orange",
         "mdx": "markdown-fill-dark-purple",
-        "awk": "terminal-dark-lightblue",
-        "bash": "terminal-dark-lightblue",
-        "bat": "terminal-dark-lightblue",
-        "cmd": "terminal-dark-lightblue",
-        "csh": "terminal-dark-lightblue",
-        "fish": "terminal-dark-lightblue",
-        "ksh": "terminal-dark-lightblue",
-        "ps1": "terminal-dark-lightblue",
-        "sh": "terminal-dark-lightblue",
-        "tcsh": "terminal-dark-lightblue",
-        "zsh": "terminal-dark-lightblue",
+        "awk": "terminal-dark-darkblue",
+        "bash": "terminal-dark-darkblue",
+        "bat": "terminal-dark-darkblue",
+        "cmd": "terminal-dark-darkblue",
+        "csh": "terminal-dark-darkblue",
+        "fish": "terminal-dark-darkblue",
+        "ksh": "terminal-dark-darkblue",
+        "ps1": "terminal-dark-darkblue",
+        "sh": "terminal-dark-darkblue",
+        "tcsh": "terminal-dark-darkblue",
+        "zsh": "terminal-dark-darkblue",
         "ami": "image-dark-green",
         "apx": "image-dark-green",
         "bmp": "image-dark-green",
@@ -361,9 +361,9 @@
         "jsonc": "data_object-dark-lightblue",
         "html": "_code_html-dark-orange",
         "markdown": "markdown-dark-orange",
-        "bat": "terminal-dark-lightblue",
-        "powershell": "terminal-dark-lightblue",
-        "shellscript": "terminal-dark-lightblue",
+        "bat": "terminal-dark-darkblue",
+        "powershell": "terminal-dark-darkblue",
+        "shellscript": "terminal-dark-darkblue",
         "c": "_code_c-dark-darkblue",
         "cpp": "_c_plus_plus-dark-darkblue",
         "objective-cpp": "_c_plus_plus-dark-darkblue",
@@ -390,7 +390,7 @@
         "git-commit": "_git_branch-dark-pink",
         "git-rebase": "_git_branch-dark-pink",
         "git": "_git_branch-dark-pink",
-        "ignore": "visibility_off-dark-darkgrey",
+        "ignore": "block-dark-darkgrey",
         "dotenv": "page_info-dark-darkgrey",
         "rust": "_code_rust-dark-orange",
         "julia": "workspaces-fill-dark-pink",
@@ -449,15 +449,15 @@
         "git-history": "_git_branch-dark-pink",
         ".gitignore-sync": "_git_branch_off-dark-pink",
         ".gitignore": "_git_branch_off-dark-pink",
-        ".stylelintignore-sync": "visibility_off-dark-darkgrey",
-        ".stylelintignore": "visibility_off-dark-darkgrey",
-        ".prettierignore-sync": "visibility_off-dark-darkgrey",
-        ".prettierignore": "visibility_off-dark-darkgrey",
-        ".jshintignore-sync": "visibility_off-dark-darkgrey",
-        ".jshintignore": "visibility_off-dark-darkgrey",
-        ".buildignore-sync": "visibility_off-dark-darkgrey",
-        ".buildignore": "visibility_off-dark-darkgrey",
-        ".vscodeignore": "visibility_off-dark-darkgrey",
+        ".stylelintignore-sync": "block-dark-darkgrey",
+        ".stylelintignore": "block-dark-darkgrey",
+        ".prettierignore-sync": "block-dark-darkgrey",
+        ".prettierignore": "block-dark-darkgrey",
+        ".jshintignore-sync": "block-dark-darkgrey",
+        ".jshintignore": "block-dark-darkgrey",
+        ".buildignore-sync": "block-dark-darkgrey",
+        ".buildignore": "block-dark-darkgrey",
+        ".vscodeignore": "block-dark-darkgrey",
         ".env": "page_info-dark-darkgrey",
         ".env.development": "page_info-dark-darkgrey",
         ".env.testing": "page_info-dark-darkgrey",
@@ -571,17 +571,17 @@
             "md": "markdown-light-orange",
             "rst": "markdown-light-orange",
             "mdx": "markdown-fill-light-purple",
-            "awk": "terminal-light-lightblue",
-            "bash": "terminal-light-lightblue",
-            "bat": "terminal-light-lightblue",
-            "cmd": "terminal-light-lightblue",
-            "csh": "terminal-light-lightblue",
-            "fish": "terminal-light-lightblue",
-            "ksh": "terminal-light-lightblue",
-            "ps1": "terminal-light-lightblue",
-            "sh": "terminal-light-lightblue",
-            "tcsh": "terminal-light-lightblue",
-            "zsh": "terminal-light-lightblue",
+            "awk": "terminal-light-darkblue",
+            "bash": "terminal-light-darkblue",
+            "bat": "terminal-light-darkblue",
+            "cmd": "terminal-light-darkblue",
+            "csh": "terminal-light-darkblue",
+            "fish": "terminal-light-darkblue",
+            "ksh": "terminal-light-darkblue",
+            "ps1": "terminal-light-darkblue",
+            "sh": "terminal-light-darkblue",
+            "tcsh": "terminal-light-darkblue",
+            "zsh": "terminal-light-darkblue",
             "ami": "image-light-green",
             "apx": "image-light-green",
             "bmp": "image-light-green",
@@ -910,9 +910,9 @@
             "jsonc": "data_object-light-lightblue",
             "html": "_code_html-light-orange",
             "markdown": "markdown-light-orange",
-            "bat": "terminal-light-lightblue",
-            "powershell": "terminal-light-lightblue",
-            "shellscript": "terminal-light-lightblue",
+            "bat": "terminal-light-darkblue",
+            "powershell": "terminal-light-darkblue",
+            "shellscript": "terminal-light-darkblue",
             "c": "_code_c-light-darkblue",
             "cpp": "_c_plus_plus-light-darkblue",
             "objective-cpp": "_c_plus_plus-light-darkblue",
@@ -939,7 +939,7 @@
             "git-commit": "_git_branch-light-pink",
             "git-rebase": "_git_branch-light-pink",
             "git": "_git_branch-light-pink",
-            "ignore": "visibility_off-light-darkgrey",
+            "ignore": "block-light-darkgrey",
             "dotenv": "page_info-light-darkgrey",
             "rust": "_code_rust-light-orange",
             "julia": "workspaces-fill-light-pink",
@@ -998,15 +998,15 @@
             "git-history": "_git_branch-light-pink",
             ".gitignore-sync": "_git_branch_off-light-pink",
             ".gitignore": "_git_branch_off-light-pink",
-            ".stylelintignore-sync": "visibility_off-light-darkgrey",
-            ".stylelintignore": "visibility_off-light-darkgrey",
-            ".prettierignore-sync": "visibility_off-light-darkgrey",
-            ".prettierignore": "visibility_off-light-darkgrey",
-            ".jshintignore-sync": "visibility_off-light-darkgrey",
-            ".jshintignore": "visibility_off-light-darkgrey",
-            ".buildignore-sync": "visibility_off-light-darkgrey",
-            ".buildignore": "visibility_off-light-darkgrey",
-            ".vscodeignore": "visibility_off-light-darkgrey",
+            ".stylelintignore-sync": "block-light-darkgrey",
+            ".stylelintignore": "block-light-darkgrey",
+            ".prettierignore-sync": "block-light-darkgrey",
+            ".prettierignore": "block-light-darkgrey",
+            ".jshintignore-sync": "block-light-darkgrey",
+            ".jshintignore": "block-light-darkgrey",
+            ".buildignore-sync": "block-light-darkgrey",
+            ".buildignore": "block-light-darkgrey",
+            ".vscodeignore": "block-light-darkgrey",
             ".env": "page_info-light-darkgrey",
             ".env.development": "page_info-light-darkgrey",
             ".env.testing": "page_info-light-darkgrey",
@@ -1120,8 +1120,8 @@
         "markdown-fill-light-purple": {
             "iconPath": "./svgs/light-mono/markdown-fill-purple.svg"
         },
-        "terminal-light-lightblue": {
-            "iconPath": "./svgs/light-mono/terminal-lightblue.svg"
+        "terminal-light-darkblue": {
+            "iconPath": "./svgs/light-mono/terminal-darkblue.svg"
         },
         "image-light-green": {
             "iconPath": "./svgs/light-mono/image-green.svg"
@@ -1315,8 +1315,8 @@
         "_git_branch_off-light-pink": {
             "iconPath": "./svgs/light-mono/_git_branch_off-pink.svg"
         },
-        "visibility_off-light-darkgrey": {
-            "iconPath": "./svgs/light-mono/visibility_off-darkgrey.svg"
+        "block-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/block-darkgrey.svg"
         },
         "page_info-light-darkgrey": {
             "iconPath": "./svgs/light-mono/page_info-darkgrey.svg"
@@ -1498,8 +1498,8 @@
         "markdown-fill-dark-purple": {
             "iconPath": "./svgs/dark-mono/markdown-fill-purple.svg"
         },
-        "terminal-dark-lightblue": {
-            "iconPath": "./svgs/dark-mono/terminal-lightblue.svg"
+        "terminal-dark-darkblue": {
+            "iconPath": "./svgs/dark-mono/terminal-darkblue.svg"
         },
         "image-dark-green": {
             "iconPath": "./svgs/dark-mono/image-green.svg"
@@ -1693,8 +1693,8 @@
         "_git_branch_off-dark-pink": {
             "iconPath": "./svgs/dark-mono/_git_branch_off-pink.svg"
         },
-        "visibility_off-dark-darkgrey": {
-            "iconPath": "./svgs/dark-mono/visibility_off-darkgrey.svg"
+        "block-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/block-darkgrey.svg"
         },
         "page_info-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/page_info-darkgrey.svg"
