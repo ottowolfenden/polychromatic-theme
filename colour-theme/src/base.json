@@ -506,9 +506,24 @@
             "settings": { "foreground": "fg1", "fontStyle": "bold" }
         },
         {
-            "name": "Shell Shebang",
+            "name": "Shell shebang",
             "scope": ["punctuation.definition.comment.shebang.shell", "meta.shebang.shell"],
+            "settings": { "foreground": "darkgrey", "fontStyle": "italic" }
+        },
+        {
+            "name": "Shell declare",
+            "scope": ["storage.modifier.declare.shell"],
             "settings": { "foreground": "lightblue", "fontStyle": "italic" }
+        },
+        {
+            "name": "Shell command",
+            "scope": ["entity.name.command.shell"],
+            "settings": { "foreground": "darkblue" }
+        },
+        {
+            "name": "Shell option",
+            "scope": ["constant.other.option"],
+            "settings": { "foreground": "yellow" }
         },
         {
             "name": "C++ types",

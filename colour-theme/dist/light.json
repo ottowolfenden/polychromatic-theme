@@ -775,14 +775,42 @@
             }
         },
         {
-            "name": "Shell Shebang",
+            "name": "Shell shebang",
             "scope": [
                 "punctuation.definition.comment.shebang.shell",
                 "meta.shebang.shell"
             ],
             "settings": {
+                "foreground": "#505050",
+                "fontStyle": "italic"
+            }
+        },
+        {
+            "name": "Shell declare",
+            "scope": [
+                "storage.modifier.declare.shell"
+            ],
+            "settings": {
                 "foreground": "#4285f4",
                 "fontStyle": "italic"
+            }
+        },
+        {
+            "name": "Shell command",
+            "scope": [
+                "entity.name.command.shell"
+            ],
+            "settings": {
+                "foreground": "#0057ca"
+            }
+        },
+        {
+            "name": "Shell option",
+            "scope": [
+                "constant.other.option"
+            ],
+            "settings": {
+                "foreground": "#e2931d"
             }
         },
         {
