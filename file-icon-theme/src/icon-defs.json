@@ -982,5 +982,20 @@
         "svg": "lock",
         "colour": "darkgrey",
         "purpose": { "fileExtensions": ["lock"] }
+    },
+    {
+        "svg": "_code_nix",
+        "colour": "darkblue",
+        "purpose": { "fileExtensions": ["nix"], "languageIds": ["nix"] }
+    },
+    {
+        "svg": "_code_nix",
+        "colour": "darkgrey",
+        "purpose": { "fileNames": ["nix.conf"] }
+    },
+    {
+        "svg": "_code_nix_lock",
+        "colour": "darkblue",
+        "purpose": { "fileNames": ["flake.lock"] }
     }
 ]
