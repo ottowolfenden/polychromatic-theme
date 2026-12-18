@@ -14,21 +14,21 @@ export const valuesMap = <T, U>(
     Object.fromEntries(Object.entries(obj).map(([k, v], i, arr) => [k, fn(v, i, arr)]));
 
 export const modes = ["light", "dark"] as const;
-export const purposeKeys = ["fileExtensions", "languageIds", "fileNames"] as const;
-export const specialPurposes = ["file", "folder", "folderExpanded"] as const;
+export const matchKeys = ["fileExtensions", "languageIds", "fileNames"] as const;
+export const specialMatches = ["file", "folder", "folderExpanded"] as const;
 export const colours = coloursJson;
 export const iconDefs = iconDefsJson.filter(
-    d => !specialPurposes.some(k => k == d.purpose)
+    d => !specialMatches.some(k => k == d.match)
 ) as IconDef[];
 export const allIconDefs = iconDefsJson as (IconDef & {
-    purpose: Partial<Purpose> | (typeof specialPurposes)[number];
+    match: Partial<Match> | (typeof specialMatches)[number];
 })[];
 
 export type ColourKey = keyof typeof colours;
 export type Mode = (typeof modes)[number];
-export type Purpose = Record<(typeof purposeKeys)[number], string[]>;
+export type Match = Record<(typeof matchKeys)[number], string[]>;
 export type IconDef = {
     svg: string;
     colour: ColourKey;
-    purpose: Partial<Purpose>;
+    match: Partial<Match>;
 };

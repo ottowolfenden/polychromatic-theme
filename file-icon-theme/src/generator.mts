@@ -1,6 +1,6 @@
 import { writeFile } from "node:fs/promises";
 import {
-    purposeKeys,
+    matchKeys,
     allIconDefs,
     modes,
     type IconDef,
@@ -24,17 +24,17 @@ const [colourIconDefs, monoIconDefs] = ["", "-mono"].map(type =>
 const [lightMapping, darkMapping] = modes.map(mode => ({
     ...Object.fromEntries(
         ["file", "folder", "folderExpanded"].map(k => {
-            const def = allIconDefs.find(d => d.purpose == k);
+            const def = allIconDefs.find(d => d.match == k);
             if (!def) throw new Error(`${k} missing`);
             return [k, getIconId(def, mode)];
         })
     ),
     ...Object.fromEntries(
-        purposeKeys.map(k => [
+        matchKeys.map(k => [
             k,
             Object.fromEntries(
                 allIconDefs.flatMap(d =>
-                    (Array.isArray(d.purpose[k]) ? d.purpose[k] : []).map(f => [
+                    (Array.isArray(d.match[k]) ? d.match[k] : []).map(f => [
                         f,
                         getIconId(d, mode)
                     ])

@@ -24,7 +24,7 @@ allIconDefs.forEach(async def => {
         "../dist/svgs/light": colours[def.colour].light,
         "../dist/svgs/dark": colours[def.colour].dark
     }).forEach(async ([path, colour]) => {
-        if (accentedFolderIconsInMono && def.purpose == "folderExpanded")
+        if (accentedFolderIconsInMono && def.match == "folderExpanded")
             colour = path.includes("dark") ? colours.lightblue.dark : colours.lightblue.light;
         await writeFile(
             `${path}/${def.svg}-${def.colour}.svg`,

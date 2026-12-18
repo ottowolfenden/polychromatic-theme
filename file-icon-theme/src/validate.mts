@@ -1,25 +1,24 @@
 import {
-    purposeKeys,
+    matchKeys,
     allIconDefs,
     set,
-    specialPurposes,
+    specialMatches,
     toJSON,
     entriesMap
 } from "../../defs.mjs";
 
 const dupes = Object.fromEntries(
-    purposeKeys
+    matchKeys
         .map(k => [
             k,
             set(
                 allIconDefs
-                    .filter(d => typeof d.purpose === "object" && k in d.purpose)
-                    .flatMap(d => d.purpose[k])
+                    .filter(d => typeof d.match === "object" && k in d.match)
+                    .flatMap(d => d.match[k])
                     .filter(
                         a =>
                             a &&
-                            allIconDefs.flatMap(d => d.purpose[k]).filter(b => a == b).length >
-                                1
+                            allIconDefs.flatMap(d => d.match[k]).filter(b => a == b).length > 1
                     )
             )
         ])
@@ -30,10 +29,10 @@ const incorrectTypes = allIconDefs.filter(
     d =>
         !d.svg ||
         !d.colour ||
-        !d.purpose ||
-        (!specialPurposes.some(sp => sp == d.purpose) &&
-            (Object.keys(d.purpose).some(k => !purposeKeys.some(pk => pk == k)) ||
-                !Object.values(d.purpose).every(v => Array.isArray(v))))
+        !d.match ||
+        (!specialMatches.some(sp => sp == d.match) &&
+            (Object.keys(d.match).some(k => !matchKeys.some(pk => pk == k)) ||
+                !Object.values(d.match).every(v => Array.isArray(v))))
 );
 
 const errors = {

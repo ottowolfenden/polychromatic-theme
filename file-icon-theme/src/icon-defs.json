@@ -2,22 +2,22 @@
     {
         "svg": "draft",
         "colour": "fg2",
-        "purpose": "file"
+        "match": "file"
     },
     {
         "svg": "folder",
         "colour": "fg2",
-        "purpose": "folder"
+        "match": "folder"
     },
     {
         "svg": "folder_open",
         "colour": "lightblue",
-        "purpose": "folderExpanded"
+        "match": "folderExpanded"
     },
     {
         "svg": "data_object",
         "colour": "lightblue",
-        "purpose": {
+        "match": {
             "fileNames": [
                 ".prettierrc",
                 ".jscsrc",
@@ -32,7 +32,7 @@
     {
         "svg": "_code_html",
         "colour": "orange",
-        "purpose": {
+        "match": {
             "fileExtensions": ["ascx", "asp", "aspx", "ejs", "html", "lit", "htm"],
             "languageIds": ["html"]
         }
@@ -40,7 +40,7 @@
     {
         "svg": "markdown",
         "colour": "orange",
-        "purpose": {
+        "match": {
             "fileExtensions": ["markdown.rendered", "markdown", "md.rendered", "md", "rst"],
             "languageIds": ["markdown"]
         }
@@ -48,12 +48,12 @@
     {
         "svg": "markdown-fill",
         "colour": "purple",
-        "purpose": { "fileExtensions": ["mdx"] }
+        "match": { "fileExtensions": ["mdx"] }
     },
     {
         "svg": "terminal",
         "colour": "lightblue",
-        "purpose": {
+        "match": {
             "fileExtensions": [
                 "awk",
                 "bash",
@@ -73,7 +73,7 @@
     {
         "svg": "image",
         "colour": "green",
-        "purpose": {
+        "match": {
             "fileExtensions": [
                 "ami",
                 "apx",
@@ -107,12 +107,12 @@
     {
         "svg": "_code_c",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["c", "h"], "languageIds": ["c"] }
+        "match": { "fileExtensions": ["c", "h"], "languageIds": ["c"] }
     },
     {
         "svg": "_c_plus_plus",
         "colour": "darkblue",
-        "purpose": {
+        "match": {
             "fileExtensions": ["cpp", "c++", "cc", "cxx", "mm"],
             "languageIds": ["cpp", "objective-cpp"]
         }
@@ -120,22 +120,22 @@
     {
         "svg": "_c_plus_plus",
         "colour": "purple",
-        "purpose": { "fileExtensions": ["hh", "hpp", "h++", "hxx"] }
+        "match": { "fileExtensions": ["hh", "hpp", "h++", "hxx"] }
     },
     {
         "svg": "_yaml",
         "colour": "yellow",
-        "purpose": { "fileExtensions": ["yaml", "yml"], "languageIds": ["yaml"] }
+        "match": { "fileExtensions": ["yaml", "yml"], "languageIds": ["yaml"] }
     },
     {
         "svg": "_code_css-fill",
         "colour": "purple",
-        "purpose": { "fileExtensions": ["css"], "languageIds": ["css"] }
+        "match": { "fileExtensions": ["css"], "languageIds": ["css"] }
     },
     {
         "svg": "_code_js-fill",
         "colour": "yellow",
-        "purpose": {
+        "match": {
             "fileExtensions": ["esx", "js", "cjs", "mjs"],
             "languageIds": ["javascript"]
         }
@@ -143,32 +143,32 @@
     {
         "svg": "_code_js_map-fill",
         "colour": "yellow",
-        "purpose": { "fileExtensions": ["js.map", "mjs.map"] }
+        "match": { "fileExtensions": ["js.map", "mjs.map"] }
     },
     {
         "svg": "_code_ts-fill",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["ts"], "languageIds": ["typescript"] }
+        "match": { "fileExtensions": ["ts"], "languageIds": ["typescript"] }
     },
     {
         "svg": "_code_ts",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["d.ts", "spec.ts"] }
+        "match": { "fileExtensions": ["d.ts", "spec.ts"] }
     },
     {
         "svg": "_spreadsheet",
         "colour": "green",
-        "purpose": { "fileExtensions": ["numbers", "gnumeric", "xls", "xlsm", "xlsx"] }
+        "match": { "fileExtensions": ["numbers", "gnumeric", "xls", "xlsm", "xlsx"] }
     },
     {
         "svg": "table",
         "colour": "green",
-        "purpose": { "fileExtensions": ["tsv", "csv"] }
+        "match": { "fileExtensions": ["tsv", "csv"] }
     },
     {
         "svg": "database",
         "colour": "yellow",
-        "purpose": {
+        "match": {
             "fileExtensions": ["sql", "sqlite", "accdb", "db", "mdb", "pdb"],
             "languageIds": ["sql"]
         }
@@ -176,32 +176,32 @@
     {
         "svg": "_code_vb",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["vb"], "languageIds": ["vb"] }
+        "match": { "fileExtensions": ["vb"], "languageIds": ["vb"] }
     },
     {
         "svg": "_toml",
         "colour": "red",
-        "purpose": { "fileExtensions": ["toml"], "languageIds": ["toml"] }
+        "match": { "fileExtensions": ["toml"], "languageIds": ["toml"] }
     },
     {
         "svg": "_code_php-fill",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["php"], "languageIds": ["php"] }
+        "match": { "fileExtensions": ["php"], "languageIds": ["php"] }
     },
     {
         "svg": "description",
         "colour": "red",
-        "purpose": { "fileExtensions": ["pdf"] }
+        "match": { "fileExtensions": ["pdf"] }
     },
     {
         "svg": "sticky_note_2",
         "colour": "darkgrey",
-        "purpose": { "fileExtensions": ["note"] }
+        "match": { "fileExtensions": ["note"] }
     },
     {
         "svg": "movie",
         "colour": "pink",
-        "purpose": {
+        "match": {
             "fileExtensions": [
                 "avi",
                 "flv",
@@ -230,7 +230,7 @@
     {
         "svg": "slab_serif",
         "colour": "purple",
-        "purpose": {
+        "match": {
             "fileExtensions": [
                 "bmap",
                 "eot",
@@ -253,52 +253,52 @@
     {
         "svg": "key",
         "colour": "purple",
-        "purpose": { "fileExtensions": ["asc", "key", "pem", "pub"] }
+        "match": { "fileExtensions": ["asc", "key", "pem", "pub"] }
     },
     {
         "svg": "description",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["doc", "docx", "rtf"] }
+        "match": { "fileExtensions": ["doc", "docx", "rtf"] }
     },
     {
         "svg": "_code_go",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["go"], "languageIds": ["go"] }
+        "match": { "fileExtensions": ["go"], "languageIds": ["go"] }
     },
     {
         "svg": "_vector_box",
         "colour": "green",
-        "purpose": { "fileExtensions": ["svg", "eps"] }
+        "match": { "fileExtensions": ["svg", "eps"] }
     },
     {
         "svg": "_code_csharp-fill",
         "colour": "purple",
-        "purpose": { "fileExtensions": ["cs", "csx"], "languageIds": ["csharp"] }
+        "match": { "fileExtensions": ["cs", "csx"], "languageIds": ["csharp"] }
     },
     {
         "svg": "_code_hs",
         "colour": "purple",
-        "purpose": { "fileExtensions": ["hs"], "languageIds": ["haskell"] }
+        "match": { "fileExtensions": ["hs"], "languageIds": ["haskell"] }
     },
     {
         "svg": "_code_hs",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["cabal"] }
+        "match": { "fileExtensions": ["cabal"] }
     },
     {
         "svg": "_code_java-fill",
         "colour": "orange",
-        "purpose": { "fileExtensions": ["java", "jsp"], "languageIds": ["java"] }
+        "match": { "fileExtensions": ["java", "jsp"], "languageIds": ["java"] }
     },
     {
         "svg": "_code_java_box",
         "colour": "orange",
-        "purpose": { "fileExtensions": ["jar"] }
+        "match": { "fileExtensions": ["jar"] }
     },
     {
         "svg": "folder_zip",
         "colour": "darkgrey",
-        "purpose": {
+        "match": {
             "fileExtensions": [
                 "7z",
                 "vsix",
@@ -319,17 +319,17 @@
     {
         "svg": "_code_xaml-fill",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["xaml"] }
+        "match": { "fileExtensions": ["xaml"] }
     },
     {
         "svg": "article",
         "colour": "darkgrey",
-        "purpose": { "fileExtensions": ["txt"], "languageIds": ["plaintext"] }
+        "match": { "fileExtensions": ["txt"], "languageIds": ["plaintext"] }
     },
     {
         "svg": "copyright",
         "colour": "darkgrey",
-        "purpose": {
+        "match": {
             "fileNames": [
                 "license",
                 "license.md",
@@ -345,19 +345,19 @@
     {
         "svg": "attribution",
         "colour": "darkgrey",
-        "purpose": {
+        "match": {
             "fileNames": ["CREDITS", "credits.txt", "credits.md", "credits.md.rendered"]
         }
     },
     {
         "svg": "link",
         "colour": "darkgrey",
-        "purpose": { "fileExtensions": ["url"] }
+        "match": { "fileExtensions": ["url"] }
     },
     {
         "svg": "_presentation",
         "colour": "orange",
-        "purpose": {
+        "match": {
             "fileExtensions": [
                 "pot",
                 "potm",
@@ -376,57 +376,57 @@
     {
         "svg": "_code_lua",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["lua"], "languageIds": ["lua"] }
+        "match": { "fileExtensions": ["lua"], "languageIds": ["lua"] }
     },
     {
         "svg": "music_note",
         "colour": "red",
-        "purpose": { "fileExtensions": ["aiff", "flac", "m4a", "mp3", "wma"] }
+        "match": { "fileExtensions": ["aiff", "flac", "m4a", "mp3", "wma"] }
     },
     {
         "svg": "info",
         "colour": "lightblue",
-        "purpose": { "fileNames": ["README", "readme.md", "readme.md.rendered"] }
+        "match": { "fileNames": ["README", "readme.md", "readme.md.rendered"] }
     },
     {
         "svg": "_tex",
         "colour": "green",
-        "purpose": { "fileExtensions": ["sty", "tex"] }
+        "match": { "fileExtensions": ["sty", "tex"] }
     },
     {
         "svg": "_code_kotlin-fill",
         "colour": "purple",
-        "purpose": { "fileExtensions": ["kt"] }
+        "match": { "fileExtensions": ["kt"] }
     },
     {
         "svg": "_code_qml-fill",
         "colour": "green",
-        "purpose": { "fileExtensions": ["qml"], "languageIds": ["qml"] }
+        "match": { "fileExtensions": ["qml"], "languageIds": ["qml"] }
     },
     {
         "svg": "_code_qml",
         "colour": "green",
-        "purpose": { "fileNames": ["qmldir"] }
+        "match": { "fileNames": ["qmldir"] }
     },
     {
         "svg": "_book_code",
         "colour": "orange",
-        "purpose": { "fileExtensions": ["ipynb", "qmd", "rmd", "nb", "mlx", "livemd", "knb"] }
+        "match": { "fileExtensions": ["ipynb", "qmd", "rmd", "nb", "mlx", "livemd", "knb"] }
     },
     {
         "svg": "diamond",
         "colour": "red",
-        "purpose": { "fileExtensions": ["erb", "rb"], "languageIds": ["ruby"] }
+        "match": { "fileExtensions": ["erb", "rb"], "languageIds": ["ruby"] }
     },
     {
         "svg": "diamond-fill",
         "colour": "red",
-        "purpose": { "fileExtensions": ["rails"] }
+        "match": { "fileExtensions": ["rails"] }
     },
     {
         "svg": "settings_applications",
         "colour": "darkgrey",
-        "purpose": {
+        "match": {
             "fileExtensions": [
                 "conf",
                 "config",
@@ -453,7 +453,7 @@
     {
         "svg": "deployed_code",
         "colour": "darkgrey",
-        "purpose": {
+        "match": {
             "fileExtensions": [
                 "appx",
                 "app",
@@ -475,7 +475,7 @@
     {
         "svg": "code_xml",
         "colour": "orange",
-        "purpose": {
+        "match": {
             "fileNames": [".htaccess"],
             "fileExtensions": [
                 "dtd",
@@ -498,47 +498,47 @@
     {
         "svg": "android",
         "colour": "green",
-        "purpose": { "fileNames": ["androidmanifest.xml"] }
+        "match": { "fileNames": ["androidmanifest.xml"] }
     },
     {
         "svg": "_file_diff",
         "colour": "pink",
-        "purpose": { "languageIds": ["diff"] }
+        "match": { "languageIds": ["diff"] }
     },
     {
         "svg": "arrow_selector_tool",
         "colour": "pink",
-        "purpose": { "fileExtensions": ["ani", "cur", "smes", "cursor"] }
+        "match": { "fileExtensions": ["ani", "cur", "smes", "cursor"] }
     },
     {
         "svg": "gif_box",
         "colour": "pink",
-        "purpose": { "fileExtensions": ["gif", "gifv"] }
+        "match": { "fileExtensions": ["gif", "gifv"] }
     },
     {
         "svg": "apk_document",
         "colour": "green",
-        "purpose": { "fileExtensions": ["apk", "aab"] }
+        "match": { "fileExtensions": ["apk", "aab"] }
     },
     {
         "svg": "check_circle",
         "colour": "darkgrey",
-        "purpose": { "fileExtensions": ["todo", "do"] }
+        "match": { "fileExtensions": ["todo", "do"] }
     },
     {
         "svg": "subtitles",
         "colour": "darkgrey",
-        "purpose": { "fileExtensions": ["ass", "ssa", "smi", "srt"] }
+        "match": { "fileExtensions": ["ass", "ssa", "smi", "srt"] }
     },
     {
         "svg": "web",
         "colour": "orange",
-        "purpose": { "fileExtensions": ["mhtml", "maff", "webarchive"] }
+        "match": { "fileExtensions": ["mhtml", "maff", "webarchive"] }
     },
     {
         "svg": "mail",
         "colour": "darkblue",
-        "purpose": {
+        "match": {
             "fileExtensions": ["eml", "msg", "mbox", "ics"],
             "fileNames": [".mailmap"]
         }
@@ -546,12 +546,12 @@
     {
         "svg": "downloading",
         "colour": "fg2",
-        "purpose": { "fileExtensions": ["!ut", "crdownload", "opdownload", "part", "partial"] }
+        "match": { "fileExtensions": ["!ut", "crdownload", "opdownload", "part", "partial"] }
     },
     {
         "svg": "_file_3d",
         "colour": "green",
-        "purpose": {
+        "match": {
             "fileExtensions": [
                 "stl",
                 "fbx",
@@ -571,7 +571,7 @@
     {
         "svg": "album",
         "colour": "darkgrey",
-        "purpose": {
+        "match": {
             "fileExtensions": [
                 "iso",
                 "rom",
@@ -595,12 +595,12 @@
     {
         "svg": "language",
         "colour": "darkgrey",
-        "purpose": { "fileNames": [".browserslistrc"] }
+        "match": { "fileNames": [".browserslistrc"] }
     },
     {
         "svg": "_git_branch",
         "colour": "pink",
-        "purpose": {
+        "match": {
             "fileExtensions": ["patch"],
             "languageIds": ["git-commit", "git-rebase", "git"],
             "fileNames": [
@@ -615,12 +615,12 @@
     {
         "svg": "_git_branch_off",
         "colour": "pink",
-        "purpose": { "fileNames": [".gitignore-sync", ".gitignore"] }
+        "match": { "fileNames": [".gitignore-sync", ".gitignore"] }
     },
     {
         "svg": "visibility_off",
         "colour": "darkgrey",
-        "purpose": {
+        "match": {
             "languageIds": ["ignore"],
             "fileNames": [
                 ".stylelintignore-sync",
@@ -638,7 +638,7 @@
     {
         "svg": "page_info",
         "colour": "darkgrey",
-        "purpose": {
+        "match": {
             "languageIds": ["dotenv"],
             "fileNames": [
                 ".env",
@@ -653,47 +653,47 @@
     {
         "svg": "_code_rust",
         "colour": "orange",
-        "purpose": { "languageIds": ["rust"], "fileExtensions": ["rs"] }
+        "match": { "languageIds": ["rust"], "fileExtensions": ["rs"] }
     },
     {
         "svg": "_code_rust",
         "colour": "red",
-        "purpose": { "fileNames": ["cargo.toml", "rust-toolchain.toml", "rust-toolchain"] }
+        "match": { "fileNames": ["cargo.toml", "rust-toolchain.toml", "rust-toolchain"] }
     },
     {
         "svg": "_code_rust_lock",
         "colour": "red",
-        "purpose": { "fileNames": ["cargo.lock"] }
+        "match": { "fileNames": ["cargo.lock"] }
     },
     {
         "svg": "workspaces-fill",
         "colour": "pink",
-        "purpose": { "languageIds": ["julia"], "fileExtensions": ["jl"] }
+        "match": { "languageIds": ["julia"], "fileExtensions": ["jl"] }
     },
     {
         "svg": "desktop_windows",
         "colour": "darkgrey",
-        "purpose": { "fileExtensions": ["desktop"] }
+        "match": { "fileExtensions": ["desktop"] }
     },
     {
         "svg": "_atom",
         "colour": "yellow",
-        "purpose": { "fileExtensions": ["jsx"], "languageIds": ["javascriptreact"] }
+        "match": { "fileExtensions": ["jsx"], "languageIds": ["javascriptreact"] }
     },
     {
         "svg": "_atom",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["tsx"], "languageIds": ["typescriptreact"] }
+        "match": { "fileExtensions": ["tsx"], "languageIds": ["typescriptreact"] }
     },
     {
         "svg": "_code_python",
         "colour": "lightblue",
-        "purpose": { "fileExtensions": ["py"], "languageIds": ["python"] }
+        "match": { "fileExtensions": ["py"], "languageIds": ["python"] }
     },
     {
         "svg": "_code_asm",
         "colour": "darkblue",
-        "purpose": {
+        "match": {
             "fileExtensions": [
                 "a51",
                 "aea",
@@ -713,12 +713,12 @@
     {
         "svg": "_code_r",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["r"], "languageIds": ["r"] }
+        "match": { "fileExtensions": ["r"], "languageIds": ["r"] }
     },
     {
         "svg": "_protobuf",
         "colour": "lightblue",
-        "purpose": {
+        "match": {
             "fileExtensions": ["proto", "pbtxt", "textproto", "prototxt"],
             "languageIds": ["proto3"]
         }
@@ -726,32 +726,32 @@
     {
         "svg": "_protobuf",
         "colour": "darkgrey",
-        "purpose": { "fileExtensions": ["binpb", "desc", "protoset"] }
+        "match": { "fileExtensions": ["binpb", "desc", "protoset"] }
     },
     {
         "svg": "_code_npm",
         "colour": "red",
-        "purpose": { "fileNames": [".npmrc"] }
+        "match": { "fileNames": [".npmrc"] }
     },
     {
         "svg": "_code_npm_off",
         "colour": "red",
-        "purpose": { "fileNames": [".npmignore", ".npmignore-sync"] }
+        "match": { "fileNames": [".npmignore", ".npmignore-sync"] }
     },
     {
         "svg": "_code_npm_lock",
         "colour": "red",
-        "purpose": { "fileNames": ["package-lock.json"] }
+        "match": { "fileNames": ["package-lock.json"] }
     },
     {
         "svg": "_object_package",
         "colour": "lightblue",
-        "purpose": { "fileNames": ["package.json"] }
+        "match": { "fileNames": ["package.json"] }
     },
     {
         "svg": "_code_cmake",
         "colour": "darkblue",
-        "purpose": {
+        "match": {
             "fileExtensions": ["cmake", "cmake.in"],
             "fileNames": ["CMakeLists.txt", "CMakeLists.txt.in"],
             "languageIds": ["cmake"]
@@ -760,57 +760,57 @@
     {
         "svg": "assignment_turned_in",
         "colour": "orange",
-        "purpose": { "fileNames": ["code_of_conduct.md", "code_of_conduct.md.rendered"] }
+        "match": { "fileNames": ["code_of_conduct.md", "code_of_conduct.md.rendered"] }
     },
     {
         "svg": "assignment",
         "colour": "orange",
-        "purpose": { "fileNames": ["contributing.md", "contributing.md.rendered"] }
+        "match": { "fileNames": ["contributing.md", "contributing.md.rendered"] }
     },
     {
         "svg": "history",
         "colour": "darkgrey",
-        "purpose": { "fileNames": ["changelog", "changelog.md", "changelog.md.rendered"] }
+        "match": { "fileNames": ["changelog", "changelog.md", "changelog.md.rendered"] }
     },
     {
         "svg": "pages",
         "colour": "green",
-        "purpose": { "fileNames": ["favicon.ico", "favicon.svg", "favicon.png"] }
+        "match": { "fileNames": ["favicon.ico", "favicon.svg", "favicon.png"] }
     },
     {
         "svg": "convert_to_text",
         "colour": "darkgrey",
-        "purpose": { "fileExtensions": ["bib", "lib"] }
+        "match": { "fileExtensions": ["bib", "lib"] }
     },
     {
         "svg": "verified",
         "colour": "purple",
-        "purpose": { "fileExtensions": ["cer", "cert", "crt"] }
+        "match": { "fileExtensions": ["cer", "cert", "crt"] }
     },
     {
         "svg": "coffee",
         "colour": "orange",
-        "purpose": { "fileExtensions": ["coffee"], "languageIds": ["coffeescript"] }
+        "match": { "fileExtensions": ["coffee"], "languageIds": ["coffeescript"] }
     },
     {
         "svg": "build_circle",
         "colour": "darkgrey",
-        "purpose": { "fileNames": ["makefile"], "languageIds": ["makefile"] }
+        "match": { "fileNames": ["makefile"], "languageIds": ["makefile"] }
     },
     {
         "svg": "_code_ts_config",
         "colour": "darkgrey",
-        "purpose": { "fileNames": ["tsconfig.json"] }
+        "match": { "fileNames": ["tsconfig.json"] }
     },
     {
         "svg": "_code_ahk-fill",
         "colour": "green",
-        "purpose": { "fileExtensions": ["ahk"] }
+        "match": { "fileExtensions": ["ahk"] }
     },
     {
         "svg": "_code_webpack",
         "colour": "darkblue",
-        "purpose": {
+        "match": {
             "fileNames": [
                 "webpack.js",
                 "webpack.config.js",
@@ -827,7 +827,7 @@
     {
         "svg": "_code_docker",
         "colour": "darkblue",
-        "purpose": {
+        "match": {
             "fileNames": [
                 "docker-compose.yml",
                 "docker-compose.yaml",
@@ -852,12 +852,12 @@
     {
         "svg": "_code_docker_off",
         "colour": "darkblue",
-        "purpose": { "fileNames": [".dockerignore"] }
+        "match": { "fileNames": [".dockerignore"] }
     },
     {
         "svg": "_code_docker-fill",
         "colour": "darkblue",
-        "purpose": {
+        "match": {
             "fileNames": [
                 "dockerfile",
                 "containerfile",
@@ -874,29 +874,29 @@
     {
         "svg": "_code_scala",
         "colour": "red",
-        "purpose": { "fileExtensions": ["scala", "sc", "kojo"], "languageIds": ["scala"] }
+        "match": { "fileExtensions": ["scala", "sc", "kojo"], "languageIds": ["scala"] }
     },
     {
         "svg": "_code_scala",
         "colour": "darkgrey",
-        "purpose": { "fileExtensions": ["sbt", "mill"] }
+        "match": { "fileExtensions": ["sbt", "mill"] }
     },
     {
         "svg": "_code_graphql",
         "colour": "darkgrey",
-        "purpose": {
+        "match": {
             "fileNames": [".graphqlconfig.yml", ".graphqlconfig.yaml", ".graphqlconfig"]
         }
     },
     {
         "svg": "_code_graphql",
         "colour": "pink",
-        "purpose": { "fileExtensions": ["gql", "graphql"], "languageIds": ["graphql"] }
+        "match": { "fileExtensions": ["gql", "graphql"], "languageIds": ["graphql"] }
     },
     {
         "svg": "_code_eslint",
         "colour": "purple",
-        "purpose": {
+        "match": {
             "fileNames": [
                 ".eslintrc",
                 ".eslintrc.js",
@@ -915,17 +915,17 @@
     {
         "svg": "_code_eslint_off",
         "colour": "purple",
-        "purpose": { "fileNames": [".eslintignore", ".eslintignore-sync"] }
+        "match": { "fileNames": [".eslintignore", ".eslintignore-sync"] }
     },
     {
         "svg": "_code_angular-fill",
         "colour": "darkgrey",
-        "purpose": { "fileNames": ["angular-cli.json", ".angular-cli.json"] }
+        "match": { "fileNames": ["angular-cli.json", ".angular-cli.json"] }
     },
     {
         "svg": "_code_angular-fill",
         "colour": "pink",
-        "purpose": {
+        "match": {
             "fileExtensions": ["module.js", "module.ts", "ng-template"],
             "languageIds": ["ng-template"]
         }
@@ -933,7 +933,7 @@
     {
         "svg": "_code_angular-fill",
         "colour": "red",
-        "purpose": {
+        "match": {
             "fileNames": ["directive.js", "directive.ts"],
             "fileExtensions": ["directive.js", "directive.ts"]
         }
@@ -941,61 +941,61 @@
     {
         "svg": "_code_angular-fill",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["component.js", "component.ts"] }
+        "match": { "fileExtensions": ["component.js", "component.ts"] }
     },
     {
         "svg": "_code_angular-fill",
         "colour": "green",
-        "purpose": { "fileExtensions": ["guard.js", "guard.ts"] }
+        "match": { "fileExtensions": ["guard.js", "guard.ts"] }
     },
     {
         "svg": "_code_angular-fill",
         "colour": "lightblue",
-        "purpose": { "fileExtensions": ["pipe.js", "pipe.ts"] }
+        "match": { "fileExtensions": ["pipe.js", "pipe.ts"] }
     },
     {
         "svg": "_code_angular-fill",
         "colour": "orange",
-        "purpose": { "fileExtensions": ["resolver.js", "resolver.ts"] }
+        "match": { "fileExtensions": ["resolver.js", "resolver.ts"] }
     },
     {
         "svg": "_code_angular-fill",
         "colour": "purple",
-        "purpose": { "fileExtensions": ["routing.js", "routing.ts"] }
+        "match": { "fileExtensions": ["routing.js", "routing.ts"] }
     },
     {
         "svg": "_code_angular-fill",
         "colour": "yellow",
-        "purpose": { "fileExtensions": ["service.js", "service.ts"] }
+        "match": { "fileExtensions": ["service.js", "service.ts"] }
     },
     {
         "svg": "_code_bun-fill",
         "colour": "palegrey",
-        "purpose": { "fileNames": ["bunfig.toml", ".bunfig.toml"] }
+        "match": { "fileNames": ["bunfig.toml", ".bunfig.toml"] }
     },
     {
         "svg": "_code_bun_lock-fill",
         "colour": "palegrey",
-        "purpose": { "fileNames": ["bun.lock", "bun.lockb"], "fileExtensions": ["lockb"] }
+        "match": { "fileNames": ["bun.lock", "bun.lockb"], "fileExtensions": ["lockb"] }
     },
     {
         "svg": "lock",
         "colour": "darkgrey",
-        "purpose": { "fileExtensions": ["lock"] }
+        "match": { "fileExtensions": ["lock"] }
     },
     {
         "svg": "_code_nix",
         "colour": "darkblue",
-        "purpose": { "fileExtensions": ["nix"], "languageIds": ["nix"] }
+        "match": { "fileExtensions": ["nix"], "languageIds": ["nix"] }
     },
     {
         "svg": "_code_nix",
         "colour": "darkgrey",
-        "purpose": { "fileNames": ["nix.conf"] }
+        "match": { "fileNames": ["nix.conf"] }
     },
     {
         "svg": "_code_nix_lock",
         "colour": "darkblue",
-        "purpose": { "fileNames": ["flake.lock"] }
+        "match": { "fileNames": ["flake.lock"] }
     }
 ]

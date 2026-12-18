@@ -2,7 +2,7 @@ import { allIconDefs } from "../../defs.mjs";
 
 allIconDefs
     .flatMap(d => [
-        ...(d.purpose.fileNames ?? []),
-        ...(d.purpose.fileExtensions ?? []).map(ext => `test.${ext}`)
+        ...(d.match.fileNames ?? []),
+        ...(d.match.fileExtensions ?? []).map(ext => `test.${ext}`)
     ])
     .forEach(a => console.log(a));
