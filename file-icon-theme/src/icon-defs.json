@@ -997,5 +997,13 @@
         "svg": "_code_nix_lock",
         "colour": "darkblue",
         "match": { "fileNames": ["flake.lock"] }
+    },
+    {
+        "svg": "_code_groovy",
+        "colour": "orange",
+        "match": {
+            "fileExtensions": ["groovy", "gvy", "gy", "gsh"],
+            "languageIds": ["groovy"]
+        }
     }
 ]

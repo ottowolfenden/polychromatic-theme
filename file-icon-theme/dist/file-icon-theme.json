@@ -354,7 +354,11 @@
         "service.ts": "_code_angular-fill-dark-yellow",
         "lockb": "_code_bun_lock-fill-dark-palegrey",
         "lock": "lock-dark-darkgrey",
-        "nix": "_code_nix-dark-darkblue"
+        "nix": "_code_nix-dark-darkblue",
+        "groovy": "_code_groovy-dark-orange",
+        "gvy": "_code_groovy-dark-orange",
+        "gy": "_code_groovy-dark-orange",
+        "gsh": "_code_groovy-dark-orange"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -407,7 +411,8 @@
         "scala": "_code_scala-dark-red",
         "graphql": "_code_graphql-dark-pink",
         "ng-template": "_code_angular-fill-dark-pink",
-        "nix": "_code_nix-dark-darkblue"
+        "nix": "_code_nix-dark-darkblue",
+        "groovy": "_code_groovy-dark-orange"
     },
     "fileNames": {
         ".prettierrc": "data_object-dark-lightblue",
@@ -903,7 +908,11 @@
             "service.ts": "_code_angular-fill-light-yellow",
             "lockb": "_code_bun_lock-fill-light-palegrey",
             "lock": "lock-light-darkgrey",
-            "nix": "_code_nix-light-darkblue"
+            "nix": "_code_nix-light-darkblue",
+            "groovy": "_code_groovy-light-orange",
+            "gvy": "_code_groovy-light-orange",
+            "gy": "_code_groovy-light-orange",
+            "gsh": "_code_groovy-light-orange"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -956,7 +965,8 @@
             "scala": "_code_scala-light-red",
             "graphql": "_code_graphql-light-pink",
             "ng-template": "_code_angular-fill-light-pink",
-            "nix": "_code_nix-light-darkblue"
+            "nix": "_code_nix-light-darkblue",
+            "groovy": "_code_groovy-light-orange"
         },
         "fileNames": {
             ".prettierrc": "data_object-light-lightblue",
@@ -1477,6 +1487,9 @@
         "_code_nix_lock-light-darkblue": {
             "iconPath": "./svgs/light/_code_nix_lock-darkblue.svg"
         },
+        "_code_groovy-light-orange": {
+            "iconPath": "./svgs/light/_code_groovy-orange.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1854,6 +1867,9 @@
         },
         "_code_nix_lock-dark-darkblue": {
             "iconPath": "./svgs/dark/_code_nix_lock-darkblue.svg"
+        },
+        "_code_groovy-dark-orange": {
+            "iconPath": "./svgs/dark/_code_groovy-orange.svg"
         }
     }
 }
