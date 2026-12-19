@@ -1019,8 +1019,7 @@
                 "code-workspace",
                 "code-profile",
                 "vstemplate"
-            ],
-            "fileNames": [".vscode-test.js", ".vscode-test.mjs"]
+            ]
         }
     },
     {

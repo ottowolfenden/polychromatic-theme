@@ -557,8 +557,6 @@
         "bun.lockb": "_code_bun_lock-fill-dark-palegrey",
         "nix.conf": "_code_nix-dark-darkgrey",
         "flake.lock": "_code_nix_lock-dark-darkblue",
-        ".vscode-test.js": "_vs_code-dark-darkblue",
-        ".vscode-test.mjs": "_vs_code-dark-darkblue",
         ".vscodeignore": "_vs_code_off-dark-darkblue",
         ".vscodeignore-sync": "_vs_code_off-dark-darkblue"
     },
@@ -1120,8 +1118,6 @@
             "bun.lockb": "_code_bun_lock-fill-light-palegrey",
             "nix.conf": "_code_nix-light-darkgrey",
             "flake.lock": "_code_nix_lock-light-darkblue",
-            ".vscode-test.js": "_vs_code-light-darkblue",
-            ".vscode-test.mjs": "_vs_code-light-darkblue",
             ".vscodeignore": "_vs_code_off-light-darkblue",
             ".vscodeignore-sync": "_vs_code_off-light-darkblue"
         }
