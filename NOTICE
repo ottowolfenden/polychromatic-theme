@@ -6,8 +6,8 @@ Google LLC.
 
 The following icons in this repository are intended to be used to
 identify programming languages, source code file formats or other
-programming-related projects (these icons can be viewed in the table
-above or in the
+related projects (these icons can be viewed in the table above or
+in the
 [svgs](https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs)
 directory).
 
@@ -30,7 +30,7 @@ _git_unstaged_typechanged, _git_staged_added,
 _git_staged_copied, _git_staged_deleted,
 _git_staged_modified, _git_staged_renamed,
 _git_staged_typechanged, _code_nix, _code_nix_lock,
-_code_groovy
+_code_groovy, _vs_code, _vs_code_off
 
 These icons, as well as the rest of the icons in this project are
 not replicas, traced or copied versions; all are custom,

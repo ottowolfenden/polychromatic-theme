@@ -276,6 +276,11 @@
         "match": { "fileExtensions": ["cs", "csx"], "languageIds": ["csharp"] }
     },
     {
+        "svg": "_code_csharp",
+        "colour": "darkgrey",
+        "match": { "fileExtensions": ["csproj"] }
+    },
+    {
         "svg": "_code_hs",
         "colour": "purple",
         "match": { "fileExtensions": ["hs"], "languageIds": ["haskell"] }
@@ -301,7 +306,6 @@
         "match": {
             "fileExtensions": [
                 "7z",
-                "vsix",
                 "7zip",
                 "bzip2",
                 "gz",
@@ -623,15 +627,14 @@
         "match": {
             "languageIds": ["ignore"],
             "fileNames": [
-                ".stylelintignore-sync",
                 ".stylelintignore",
-                ".prettierignore-sync",
+                ".stylelintignore-sync",
                 ".prettierignore",
-                ".jshintignore-sync",
+                ".prettierignore-sync",
                 ".jshintignore",
-                ".buildignore-sync",
+                ".jshintignore-sync",
                 ".buildignore",
-                ".vscodeignore"
+                ".buildignore-sync"
             ]
         }
     },
@@ -852,7 +855,7 @@
     {
         "svg": "_code_docker_off",
         "colour": "darkblue",
-        "match": { "fileNames": [".dockerignore"] }
+        "match": { "fileNames": [".dockerignore", ".dockerignore-sync"] }
     },
     {
         "svg": "_code_docker-fill",
@@ -1005,5 +1008,24 @@
             "fileExtensions": ["groovy", "gvy", "gy", "gsh"],
             "languageIds": ["groovy"]
         }
+    },
+    {
+        "svg": "_vs_code",
+        "colour": "darkblue",
+        "match": {
+            "fileExtensions": [
+                "vsix",
+                "vsixmanifest",
+                "code-workspace",
+                "code-profile",
+                "vstemplate"
+            ],
+            "fileNames": [".vscode-test.js", ".vscode-test.mjs"]
+        }
+    },
+    {
+        "svg": "_vs_code_off",
+        "colour": "darkblue",
+        "match": { "fileNames": [".vscodeignore", ".vscodeignore-sync"] }
     }
 ]

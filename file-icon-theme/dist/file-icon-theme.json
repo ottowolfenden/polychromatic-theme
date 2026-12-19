@@ -148,13 +148,13 @@
         "eps": "_vector_box-dark-green",
         "cs": "_code_csharp-fill-dark-purple",
         "csx": "_code_csharp-fill-dark-purple",
+        "csproj": "_code_csharp-dark-darkgrey",
         "hs": "_code_hs-dark-purple",
         "cabal": "_code_hs-dark-darkblue",
         "java": "_code_java-fill-dark-orange",
         "jsp": "_code_java-fill-dark-orange",
         "jar": "_code_java_box-dark-orange",
         "7z": "folder_zip-dark-darkgrey",
-        "vsix": "folder_zip-dark-darkgrey",
         "7zip": "folder_zip-dark-darkgrey",
         "bzip2": "folder_zip-dark-darkgrey",
         "gz": "folder_zip-dark-darkgrey",
@@ -358,7 +358,12 @@
         "groovy": "_code_groovy-dark-orange",
         "gvy": "_code_groovy-dark-orange",
         "gy": "_code_groovy-dark-orange",
-        "gsh": "_code_groovy-dark-orange"
+        "gsh": "_code_groovy-dark-orange",
+        "vsix": "_vs_code-dark-darkblue",
+        "vsixmanifest": "_vs_code-dark-darkblue",
+        "code-workspace": "_vs_code-dark-darkblue",
+        "code-profile": "_vs_code-dark-darkblue",
+        "vstemplate": "_vs_code-dark-darkblue"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -454,15 +459,14 @@
         "git-history": "_git_branch-dark-pink",
         ".gitignore-sync": "_git_branch_off-dark-pink",
         ".gitignore": "_git_branch_off-dark-pink",
-        ".stylelintignore-sync": "block-dark-darkgrey",
         ".stylelintignore": "block-dark-darkgrey",
-        ".prettierignore-sync": "block-dark-darkgrey",
+        ".stylelintignore-sync": "block-dark-darkgrey",
         ".prettierignore": "block-dark-darkgrey",
-        ".jshintignore-sync": "block-dark-darkgrey",
+        ".prettierignore-sync": "block-dark-darkgrey",
         ".jshintignore": "block-dark-darkgrey",
-        ".buildignore-sync": "block-dark-darkgrey",
+        ".jshintignore-sync": "block-dark-darkgrey",
         ".buildignore": "block-dark-darkgrey",
-        ".vscodeignore": "block-dark-darkgrey",
+        ".buildignore-sync": "block-dark-darkgrey",
         ".env": "page_info-dark-darkgrey",
         ".env.development": "page_info-dark-darkgrey",
         ".env.testing": "page_info-dark-darkgrey",
@@ -519,6 +523,7 @@
         "docker-stack.yml": "_code_docker-dark-darkblue",
         "docker-stack.yaml": "_code_docker-dark-darkblue",
         ".dockerignore": "_code_docker_off-dark-darkblue",
+        ".dockerignore-sync": "_code_docker_off-dark-darkblue",
         "dockerfile": "_code_docker-fill-dark-darkblue",
         "containerfile": "_code_docker-fill-dark-darkblue",
         "dockerfile.dev": "_code_docker-fill-dark-darkblue",
@@ -551,7 +556,11 @@
         "bun.lock": "_code_bun_lock-fill-dark-palegrey",
         "bun.lockb": "_code_bun_lock-fill-dark-palegrey",
         "nix.conf": "_code_nix-dark-darkgrey",
-        "flake.lock": "_code_nix_lock-dark-darkblue"
+        "flake.lock": "_code_nix_lock-dark-darkblue",
+        ".vscode-test.js": "_vs_code-dark-darkblue",
+        ".vscode-test.mjs": "_vs_code-dark-darkblue",
+        ".vscodeignore": "_vs_code_off-dark-darkblue",
+        ".vscodeignore-sync": "_vs_code_off-dark-darkblue"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -702,13 +711,13 @@
             "eps": "_vector_box-light-green",
             "cs": "_code_csharp-fill-light-purple",
             "csx": "_code_csharp-fill-light-purple",
+            "csproj": "_code_csharp-light-darkgrey",
             "hs": "_code_hs-light-purple",
             "cabal": "_code_hs-light-darkblue",
             "java": "_code_java-fill-light-orange",
             "jsp": "_code_java-fill-light-orange",
             "jar": "_code_java_box-light-orange",
             "7z": "folder_zip-light-darkgrey",
-            "vsix": "folder_zip-light-darkgrey",
             "7zip": "folder_zip-light-darkgrey",
             "bzip2": "folder_zip-light-darkgrey",
             "gz": "folder_zip-light-darkgrey",
@@ -912,7 +921,12 @@
             "groovy": "_code_groovy-light-orange",
             "gvy": "_code_groovy-light-orange",
             "gy": "_code_groovy-light-orange",
-            "gsh": "_code_groovy-light-orange"
+            "gsh": "_code_groovy-light-orange",
+            "vsix": "_vs_code-light-darkblue",
+            "vsixmanifest": "_vs_code-light-darkblue",
+            "code-workspace": "_vs_code-light-darkblue",
+            "code-profile": "_vs_code-light-darkblue",
+            "vstemplate": "_vs_code-light-darkblue"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -1008,15 +1022,14 @@
             "git-history": "_git_branch-light-pink",
             ".gitignore-sync": "_git_branch_off-light-pink",
             ".gitignore": "_git_branch_off-light-pink",
-            ".stylelintignore-sync": "block-light-darkgrey",
             ".stylelintignore": "block-light-darkgrey",
-            ".prettierignore-sync": "block-light-darkgrey",
+            ".stylelintignore-sync": "block-light-darkgrey",
             ".prettierignore": "block-light-darkgrey",
-            ".jshintignore-sync": "block-light-darkgrey",
+            ".prettierignore-sync": "block-light-darkgrey",
             ".jshintignore": "block-light-darkgrey",
-            ".buildignore-sync": "block-light-darkgrey",
+            ".jshintignore-sync": "block-light-darkgrey",
             ".buildignore": "block-light-darkgrey",
-            ".vscodeignore": "block-light-darkgrey",
+            ".buildignore-sync": "block-light-darkgrey",
             ".env": "page_info-light-darkgrey",
             ".env.development": "page_info-light-darkgrey",
             ".env.testing": "page_info-light-darkgrey",
@@ -1073,6 +1086,7 @@
             "docker-stack.yml": "_code_docker-light-darkblue",
             "docker-stack.yaml": "_code_docker-light-darkblue",
             ".dockerignore": "_code_docker_off-light-darkblue",
+            ".dockerignore-sync": "_code_docker_off-light-darkblue",
             "dockerfile": "_code_docker-fill-light-darkblue",
             "containerfile": "_code_docker-fill-light-darkblue",
             "dockerfile.dev": "_code_docker-fill-light-darkblue",
@@ -1105,7 +1119,11 @@
             "bun.lock": "_code_bun_lock-fill-light-palegrey",
             "bun.lockb": "_code_bun_lock-fill-light-palegrey",
             "nix.conf": "_code_nix-light-darkgrey",
-            "flake.lock": "_code_nix_lock-light-darkblue"
+            "flake.lock": "_code_nix_lock-light-darkblue",
+            ".vscode-test.js": "_vs_code-light-darkblue",
+            ".vscode-test.mjs": "_vs_code-light-darkblue",
+            ".vscodeignore": "_vs_code_off-light-darkblue",
+            ".vscodeignore-sync": "_vs_code_off-light-darkblue"
         }
     },
     "iconDefinitions": {
@@ -1207,6 +1225,9 @@
         },
         "_code_csharp-fill-light-purple": {
             "iconPath": "./svgs/light/_code_csharp-fill-purple.svg"
+        },
+        "_code_csharp-light-darkgrey": {
+            "iconPath": "./svgs/light/_code_csharp-darkgrey.svg"
         },
         "_code_hs-light-purple": {
             "iconPath": "./svgs/light/_code_hs-purple.svg"
@@ -1490,6 +1511,12 @@
         "_code_groovy-light-orange": {
             "iconPath": "./svgs/light/_code_groovy-orange.svg"
         },
+        "_vs_code-light-darkblue": {
+            "iconPath": "./svgs/light/_vs_code-darkblue.svg"
+        },
+        "_vs_code_off-light-darkblue": {
+            "iconPath": "./svgs/light/_vs_code_off-darkblue.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1588,6 +1615,9 @@
         },
         "_code_csharp-fill-dark-purple": {
             "iconPath": "./svgs/dark/_code_csharp-fill-purple.svg"
+        },
+        "_code_csharp-dark-darkgrey": {
+            "iconPath": "./svgs/dark/_code_csharp-darkgrey.svg"
         },
         "_code_hs-dark-purple": {
             "iconPath": "./svgs/dark/_code_hs-purple.svg"
@@ -1870,6 +1900,12 @@
         },
         "_code_groovy-dark-orange": {
             "iconPath": "./svgs/dark/_code_groovy-orange.svg"
+        },
+        "_vs_code-dark-darkblue": {
+            "iconPath": "./svgs/dark/_vs_code-darkblue.svg"
+        },
+        "_vs_code_off-dark-darkblue": {
+            "iconPath": "./svgs/dark/_vs_code_off-darkblue.svg"
         }
     }
 }
