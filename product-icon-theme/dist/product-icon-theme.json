@@ -3322,6 +3322,22 @@
             "fontCharacter": "\\e62e",
             "fontId": "normal"
         },
+        "vscode-insiders-outline": {
+            "fontCharacter": "\\10ff6a",
+            "fontId": "normal"
+        },
+        "vscode-insiders": {
+            "fontCharacter": "\\10ff6a",
+            "fontId": "normal"
+        },
+        "vscode-outline": {
+            "fontCharacter": "\\10ff6a",
+            "fontId": "normal"
+        },
+        "vscode": {
+            "fontCharacter": "\\10ff6a",
+            "fontId": "normal"
+        },
         "wand": {
             "fontCharacter": "\\f31f",
             "fontId": "normal"
