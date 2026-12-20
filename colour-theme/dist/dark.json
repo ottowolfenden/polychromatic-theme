@@ -781,7 +781,7 @@
                 "meta.shebang.shell"
             ],
             "settings": {
-                "foreground": "#b3b3b3",
+                "foreground": "#545454",
                 "fontStyle": "italic"
             }
         },
@@ -810,7 +810,7 @@
                 "constant.other.option"
             ],
             "settings": {
-                "foreground": "#ffcb6b"
+                "foreground": "#c3e88d"
             }
         },
         {

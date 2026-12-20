@@ -508,7 +508,7 @@
         {
             "name": "Shell shebang",
             "scope": ["punctuation.definition.comment.shebang.shell", "meta.shebang.shell"],
-            "settings": { "foreground": "darkgrey", "fontStyle": "italic" }
+            "settings": { "foreground": "lightgrey", "fontStyle": "italic" }
         },
         {
             "name": "Shell declare",
@@ -523,7 +523,7 @@
         {
             "name": "Shell option",
             "scope": ["constant.other.option"],
-            "settings": { "foreground": "yellow" }
+            "settings": { "foreground": "green" }
         },
         {
             "name": "C++ types",
