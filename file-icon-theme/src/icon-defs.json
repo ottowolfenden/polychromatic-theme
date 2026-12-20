@@ -1026,5 +1026,13 @@
         "svg": "_vs_code_off",
         "colour": "darkblue",
         "match": { "fileNames": [".vscodeignore", ".vscodeignore-sync"] }
+    },
+    {
+        "svg": "_code_csharp_blazor",
+        "colour": "orange",
+        "match": {
+            "fileExtensions": ["cshtml", "razor", "vbhtml"],
+            "languageIds": ["razor", "aspnetcorerazor"]
+        }
     }
 ]

@@ -363,7 +363,10 @@
         "vsixmanifest": "_vs_code-dark-darkblue",
         "code-workspace": "_vs_code-dark-darkblue",
         "code-profile": "_vs_code-dark-darkblue",
-        "vstemplate": "_vs_code-dark-darkblue"
+        "vstemplate": "_vs_code-dark-darkblue",
+        "cshtml": "_code_csharp_blazor-dark-orange",
+        "razor": "_code_csharp_blazor-dark-orange",
+        "vbhtml": "_code_csharp_blazor-dark-orange"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
@@ -417,7 +420,9 @@
         "graphql": "_code_graphql-dark-pink",
         "ng-template": "_code_angular-fill-dark-pink",
         "nix": "_code_nix-dark-darkblue",
-        "groovy": "_code_groovy-dark-orange"
+        "groovy": "_code_groovy-dark-orange",
+        "razor": "_code_csharp_blazor-dark-orange",
+        "aspnetcorerazor": "_code_csharp_blazor-dark-orange"
     },
     "fileNames": {
         ".prettierrc": "data_object-dark-lightblue",
@@ -924,7 +929,10 @@
             "vsixmanifest": "_vs_code-light-darkblue",
             "code-workspace": "_vs_code-light-darkblue",
             "code-profile": "_vs_code-light-darkblue",
-            "vstemplate": "_vs_code-light-darkblue"
+            "vstemplate": "_vs_code-light-darkblue",
+            "cshtml": "_code_csharp_blazor-light-orange",
+            "razor": "_code_csharp_blazor-light-orange",
+            "vbhtml": "_code_csharp_blazor-light-orange"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
@@ -978,7 +986,9 @@
             "graphql": "_code_graphql-light-pink",
             "ng-template": "_code_angular-fill-light-pink",
             "nix": "_code_nix-light-darkblue",
-            "groovy": "_code_groovy-light-orange"
+            "groovy": "_code_groovy-light-orange",
+            "razor": "_code_csharp_blazor-light-orange",
+            "aspnetcorerazor": "_code_csharp_blazor-light-orange"
         },
         "fileNames": {
             ".prettierrc": "data_object-light-lightblue",
@@ -1513,6 +1523,9 @@
         "_vs_code_off-light-darkblue": {
             "iconPath": "./svgs/light/_vs_code_off-darkblue.svg"
         },
+        "_code_csharp_blazor-light-orange": {
+            "iconPath": "./svgs/light/_code_csharp_blazor-orange.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1902,6 +1915,9 @@
         },
         "_vs_code_off-dark-darkblue": {
             "iconPath": "./svgs/dark/_vs_code_off-darkblue.svg"
+        },
+        "_code_csharp_blazor-dark-orange": {
+            "iconPath": "./svgs/dark/_code_csharp_blazor-orange.svg"
         }
     }
 }
