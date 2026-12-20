@@ -29,6 +29,8 @@ The following are the options for installing Polychromatic Theme (choose one).
 
 Polychromatic Theme is supported on the web version of VS Code on the web ([vscode.dev](https://vscode.dev/)) and can be installed from the Extensions tab.
 
+Support for VS Codium on [Open VSX](https://open-vsx.org/) is currently being approved.
+
 <!-- end githubonly -->
 
 ## Applying the theme
