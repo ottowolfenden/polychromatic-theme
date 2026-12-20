@@ -1,5 +1,7 @@
 #!/bin/bash
 
+cd "$(dirname "${BASH_SOURCE[0]}")"/..
+set -a; source .env; set +a
 set -e
 
 git checkout main
@@ -10,3 +12,4 @@ npm run package
 
 git push origin main
 git push origin --tags
+npx ovsx publish -p "$OVSX_TOKEN"
