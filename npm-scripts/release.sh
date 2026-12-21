@@ -4,6 +4,8 @@ cd "$(dirname "${BASH_SOURCE[0]}")"/..
 set -a; source .env; set +a
 set -e
 
+source set-pkg-readme.sh
+
 git checkout main
 git pull origin main
 
