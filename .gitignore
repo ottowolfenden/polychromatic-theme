@@ -4,4 +4,3 @@ old*.json
 file-icon-theme/src/svgs
 file-icon-theme/src/test
 **/*.mjs
-.env
