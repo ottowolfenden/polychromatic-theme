@@ -3,7 +3,7 @@
 cd "$(dirname "${BASH_SOURCE[0]}")"/../..
 set -e
 
-npm run package
+source set-pkg-readme.sh
 
 npx @vscode/vsce publish --oidc
 npx @vscode/vsce publish --target web --oidc
