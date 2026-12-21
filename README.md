@@ -61,3 +61,15 @@ The full list of themes provided by this extension and the settings values are b
 ## Credit
 - Product icon theme and file icon theme use [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) which uses [Material Symbols](https://fonts.google.com/icons) (both licensed under the Apache License 2.0).
 - Colour scheme for dark theme originally from [Material Theme](https://github.com/t3dotgg/vsc-material-but-i-wont-sue-you) (specifically Material Theme Darker).
+
+<br>
+<div align="center">
+    <img width="10%" src="assets/icon-red.png">&nbsp;&nbsp;
+    <img width="10%" src="assets/icon-orange.png">&nbsp;&nbsp;
+    <img width="10%" src="assets/icon-yellow.png">&nbsp;&nbsp;
+    <img width="10%" src="assets/icon-green.png">&nbsp;&nbsp;
+    <img width="10%" src="assets/icon-lightblue.png">&nbsp;&nbsp;
+    <img width="10%" src="assets/icon-darkblue.png">&nbsp;&nbsp;
+    <img width="10%" src="assets/icon-purple.png">&nbsp;&nbsp;
+    <img width="10%" src="assets/icon-pink.png">
+</div>
