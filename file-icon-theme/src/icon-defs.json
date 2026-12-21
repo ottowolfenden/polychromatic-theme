@@ -448,7 +448,6 @@
                 ".shellcheckrc",
                 ".nvmrc",
                 ".stylelintrc",
-                ".yarnrc",
                 "postcssrc"
             ],
             "languageIds": ["properties"]
@@ -1034,5 +1033,29 @@
             "fileExtensions": ["cshtml", "razor", "vbhtml"],
             "languageIds": ["razor", "aspnetcorerazor"]
         }
+    },
+    {
+        "svg": "_yarn_ball",
+        "colour": "lightblue",
+        "match": {
+            "fileNames": [
+                ".yarnrc",
+                ".yarnrc.yml",
+                ".yarnrc.yaml",
+                ".yarnrc.json",
+                ".yarnclean",
+                ".yarn-integrity",
+                "yarn-error.log",
+                "yarn.config.js",
+                "yarn.config.cjs",
+                "yarn.config.mjs",
+                "yarn.config.ts"
+            ]
+        }
+    },
+    {
+        "svg": "_yarn_ball_lock",
+        "colour": "lightblue",
+        "match": { "fileNames": ["yarn.lock"] }
     }
 ]

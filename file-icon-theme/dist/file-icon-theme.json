@@ -451,7 +451,6 @@
         ".shellcheckrc": "settings_applications-dark-darkgrey",
         ".nvmrc": "settings_applications-dark-darkgrey",
         ".stylelintrc": "settings_applications-dark-darkgrey",
-        ".yarnrc": "settings_applications-dark-darkgrey",
         "postcssrc": "settings_applications-dark-darkgrey",
         ".htaccess": "code_xml-dark-orange",
         "androidmanifest.xml": "android-dark-green",
@@ -563,7 +562,19 @@
         "nix.conf": "_code_nix-dark-darkgrey",
         "flake.lock": "_code_nix_lock-dark-darkblue",
         ".vscodeignore": "_vs_code_off-dark-darkblue",
-        ".vscodeignore-sync": "_vs_code_off-dark-darkblue"
+        ".vscodeignore-sync": "_vs_code_off-dark-darkblue",
+        ".yarnrc": "_yarn_ball-dark-lightblue",
+        ".yarnrc.yml": "_yarn_ball-dark-lightblue",
+        ".yarnrc.yaml": "_yarn_ball-dark-lightblue",
+        ".yarnrc.json": "_yarn_ball-dark-lightblue",
+        ".yarnclean": "_yarn_ball-dark-lightblue",
+        ".yarn-integrity": "_yarn_ball-dark-lightblue",
+        "yarn-error.log": "_yarn_ball-dark-lightblue",
+        "yarn.config.js": "_yarn_ball-dark-lightblue",
+        "yarn.config.cjs": "_yarn_ball-dark-lightblue",
+        "yarn.config.mjs": "_yarn_ball-dark-lightblue",
+        "yarn.config.ts": "_yarn_ball-dark-lightblue",
+        "yarn.lock": "_yarn_ball_lock-dark-lightblue"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -1017,7 +1028,6 @@
             ".shellcheckrc": "settings_applications-light-darkgrey",
             ".nvmrc": "settings_applications-light-darkgrey",
             ".stylelintrc": "settings_applications-light-darkgrey",
-            ".yarnrc": "settings_applications-light-darkgrey",
             "postcssrc": "settings_applications-light-darkgrey",
             ".htaccess": "code_xml-light-orange",
             "androidmanifest.xml": "android-light-green",
@@ -1129,7 +1139,19 @@
             "nix.conf": "_code_nix-light-darkgrey",
             "flake.lock": "_code_nix_lock-light-darkblue",
             ".vscodeignore": "_vs_code_off-light-darkblue",
-            ".vscodeignore-sync": "_vs_code_off-light-darkblue"
+            ".vscodeignore-sync": "_vs_code_off-light-darkblue",
+            ".yarnrc": "_yarn_ball-light-lightblue",
+            ".yarnrc.yml": "_yarn_ball-light-lightblue",
+            ".yarnrc.yaml": "_yarn_ball-light-lightblue",
+            ".yarnrc.json": "_yarn_ball-light-lightblue",
+            ".yarnclean": "_yarn_ball-light-lightblue",
+            ".yarn-integrity": "_yarn_ball-light-lightblue",
+            "yarn-error.log": "_yarn_ball-light-lightblue",
+            "yarn.config.js": "_yarn_ball-light-lightblue",
+            "yarn.config.cjs": "_yarn_ball-light-lightblue",
+            "yarn.config.mjs": "_yarn_ball-light-lightblue",
+            "yarn.config.ts": "_yarn_ball-light-lightblue",
+            "yarn.lock": "_yarn_ball_lock-light-lightblue"
         }
     },
     "iconDefinitions": {
@@ -1526,6 +1548,12 @@
         "_code_csharp_blazor-light-orange": {
             "iconPath": "./svgs/light/_code_csharp_blazor-orange.svg"
         },
+        "_yarn_ball-light-lightblue": {
+            "iconPath": "./svgs/light/_yarn_ball-lightblue.svg"
+        },
+        "_yarn_ball_lock-light-lightblue": {
+            "iconPath": "./svgs/light/_yarn_ball_lock-lightblue.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark/draft-fg2.svg"
         },
@@ -1918,6 +1946,12 @@
         },
         "_code_csharp_blazor-dark-orange": {
             "iconPath": "./svgs/dark/_code_csharp_blazor-orange.svg"
+        },
+        "_yarn_ball-dark-lightblue": {
+            "iconPath": "./svgs/dark/_yarn_ball-lightblue.svg"
+        },
+        "_yarn_ball_lock-dark-lightblue": {
+            "iconPath": "./svgs/dark/_yarn_ball_lock-lightblue.svg"
         }
     }
 }
