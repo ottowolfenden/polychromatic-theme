@@ -28,7 +28,7 @@ The following are the options for installing Polychromatic Theme (choose one).
 - Or install from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ottowolfenden.polychromatic-theme).
 - Or download the VSIX file from [Releases](https://github.com/ottowolfenden/polychromatic-theme/releases), then run "Extensions: Install from VSIX" in the command palette and select the VSIX file.
 
-Polychromatic Theme is supported on the web version of VS Code on the web ([vscode.dev](https://vscode.dev/)) and can be installed from the Extensions tab.
+Polychromatic Theme is supported on the web version of VS Code ([vscode.dev](https://vscode.dev/)) and can be installed from the Extensions tab or with the other options above.
 
 <!-- end githubonly -->
 
