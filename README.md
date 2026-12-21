@@ -12,7 +12,7 @@
             width="700"></source>
         <img src="assets/title-light.png" alt="Polychromatic Theme">
     </picture>
-    <h3>A colour theme, file icon theme and product icon theme for VS Code (and VS Code forks).</h3>
+    <h3>A colour theme, file icon theme and product icon theme for VS Code.</h3>
 </div>
 
 <br>
