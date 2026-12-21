@@ -1,11 +1,10 @@
 #!/bin/bash
 
+cd "$(dirname "${BASH_SOURCE[0]}")"/..
 set -e
 
-cd "$(dirname "${BASH_SOURCE[0]}")"/..
-
 oldvsixs=(polychromatic-theme-*.vsix)
-readme="README.md"
+readme=README.md
 oldreadme=$(mktemp)
 
 cp "$readme" "$oldreadme"
@@ -20,6 +19,5 @@ sed -i '/<!-- end githubonly -->/i -->' "$readme"
 npx @vscode/vsce package
 npx @vscode/vsce package --target web
 
-[[ $(ls -1 polychromatic-theme-*.vsix | wc -l) != 2 ]] &&
-    rm -f "${oldvsixs[@]}" ||
-    true
+[[ $(ls -1 polychromatic-theme-*.vsix | wc -l) == 2 ]] ||
+    rm -f "${oldvsixs[@]}"

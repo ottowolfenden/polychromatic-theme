@@ -71,9 +71,9 @@
         "vsce": "^2.15.0"
     },
     "scripts": {
-        "build": "scripts/build.sh",
-        "package": "scripts/package.sh",
-        "release": "scripts/release.sh",
-        "update": "scripts/update.sh"
+        "build": "npm-scripts/build.sh",
+        "package": "npm-scripts/package.sh",
+        "release": "npm-scripts/release.sh",
+        "update": "npm-scripts/update.sh"
     }
 }
