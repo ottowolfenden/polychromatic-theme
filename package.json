@@ -1,7 +1,7 @@
 {
     "name": "polychromatic-theme",
     "displayName": "Polychromatic Theme",
-    "description": "A colour theme, file icon theme and product icon theme for VS Code.",
+    "description": "A colour theme, file icon theme and product icon theme for VS Code (and VS Code forks).",
     "publisher": "ottowolfenden",
     "repository": {
         "type": "git",
