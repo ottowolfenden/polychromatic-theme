@@ -11,6 +11,7 @@ const settings = {
     "workbench.shadows": false,
     "workbench.experimental.modernUI": true,
     "workbench.modernUIFrostedGlass": false,
+    "window.autoDetectColorScheme": true,
     "workbench.experimental.modernUIEditorTabStyle": "connected"
 };
 
