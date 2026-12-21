@@ -4,8 +4,6 @@ cd "$(dirname "${BASH_SOURCE[0]}")"/..
 set -a; source .env; set +a
 set -e
 
-source set-pkg-readme.sh
-
 git checkout main
 git pull origin main
 
@@ -14,4 +12,6 @@ npm run package
 
 git push origin main
 git push origin --tags
+
+source set-pkg-readme.sh
 npx ovsx publish -p "$OVSX_TOKEN"
