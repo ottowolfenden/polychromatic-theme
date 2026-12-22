@@ -2,16 +2,8 @@ import fs from "fs";
 import productIconTheme from "../dist/product-icon-theme.json" with { type: "json" };
 import codiconMapping from "./codicon-mapping.json" with { type: "json" };
 import codiconAliases from "./codicon-aliases.json" with { type: "json" };
-import ligatureCodepoints from "./ligature-codepoints.json" with { type: "json" };
 import { toJSON } from "../../defs.mjs";
-
-export const iconToChar = (icon: string) => {
-    icon = icon.replace("fill:", "");
-    if (!(icon in ligatureCodepoints)) throw Error(`invalid icon: ${icon}`);
-    return (ligatureCodepoints as Record<string, string>)
-        [icon]!.replace("U+", "\\")
-        .toLowerCase();
-};
+import { iconToChar } from "../../defs.mjs";
 
 const getAliases = (name: string) =>
     name in codiconAliases ? codiconAliases[name as keyof typeof codiconAliases] : [];
