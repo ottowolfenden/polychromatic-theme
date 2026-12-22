@@ -282,7 +282,7 @@
     "log-in": "login",
     "log-out": "logout",
     "logo-github": null,
-    "magnet": "bring_your_own_ip",
+    "magnet": "_magnet",
     "mail": "mail",
     "mail-read": "drafts",
     "mail-reply": "reply",

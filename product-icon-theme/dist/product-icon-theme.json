@@ -1531,7 +1531,7 @@
             "fontId": "normal"
         },
         "magnet": {
-            "fontCharacter": "\\e016",
+            "fontCharacter": "\\10ff55",
             "fontId": "normal"
         },
         "mail": {
