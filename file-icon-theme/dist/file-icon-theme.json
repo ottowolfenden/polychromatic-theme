@@ -186,8 +186,15 @@
         "m4a": "music_note-dark-red",
         "mp3": "music_note-dark-red",
         "wma": "music_note-dark-red",
-        "sty": "_tex-dark-green",
-        "tex": "_tex-dark-green",
+        "tex": "_tex_alt-dark-green",
+        "sty": "_tex_alt-dark-green",
+        "cls": "_tex_alt-dark-green",
+        "ltx": "_tex_alt-dark-green",
+        "ctx": "_tex_alt-dark-green",
+        "bbx": "_tex_alt-dark-green",
+        "cbx": "_tex_alt-dark-green",
+        "dtx": "_tex_alt-dark-red",
+        "ins": "_tex_alt-dark-red",
         "kt": "_code_kotlin-fill-dark-purple",
         "qml": "_code_qml-fill-dark-green",
         "ipynb": "_book_code-dark-orange",
@@ -393,6 +400,16 @@
         "java": "_code_java-fill-dark-orange",
         "plaintext": "article-dark-darkgrey",
         "lua": "_code_lua-dark-darkblue",
+        "tex": "_tex_alt-dark-green",
+        "latex": "_tex_alt-dark-green",
+        "context": "_tex_alt-dark-green",
+        "latex-class": "_tex_alt-dark-green",
+        "latex-expl3": "_tex_alt-dark-green",
+        "latex-package": "_tex_alt-dark-green",
+        "cpp_embedded_latex": "_tex-dark-darkblue",
+        "markdown_latex_combined": "_tex-dark-orange",
+        "doctex": "_tex_alt-dark-red",
+        "doctex-installer": "_tex_alt-dark-red",
         "qml": "_code_qml-fill-dark-green",
         "ruby": "diamond-dark-red",
         "properties": "settings_applications-dark-darkgrey",
@@ -763,8 +780,15 @@
             "m4a": "music_note-light-red",
             "mp3": "music_note-light-red",
             "wma": "music_note-light-red",
-            "sty": "_tex-light-green",
-            "tex": "_tex-light-green",
+            "tex": "_tex_alt-light-green",
+            "sty": "_tex_alt-light-green",
+            "cls": "_tex_alt-light-green",
+            "ltx": "_tex_alt-light-green",
+            "ctx": "_tex_alt-light-green",
+            "bbx": "_tex_alt-light-green",
+            "cbx": "_tex_alt-light-green",
+            "dtx": "_tex_alt-light-red",
+            "ins": "_tex_alt-light-red",
             "kt": "_code_kotlin-fill-light-purple",
             "qml": "_code_qml-fill-light-green",
             "ipynb": "_book_code-light-orange",
@@ -970,6 +994,16 @@
             "java": "_code_java-fill-light-orange",
             "plaintext": "article-light-darkgrey",
             "lua": "_code_lua-light-darkblue",
+            "tex": "_tex_alt-light-green",
+            "latex": "_tex_alt-light-green",
+            "context": "_tex_alt-light-green",
+            "latex-class": "_tex_alt-light-green",
+            "latex-expl3": "_tex_alt-light-green",
+            "latex-package": "_tex_alt-light-green",
+            "cpp_embedded_latex": "_tex-light-darkblue",
+            "markdown_latex_combined": "_tex-light-orange",
+            "doctex": "_tex_alt-light-red",
+            "doctex-installer": "_tex_alt-light-red",
             "qml": "_code_qml-fill-light-green",
             "ruby": "diamond-light-red",
             "properties": "settings_applications-light-darkgrey",
@@ -1299,8 +1333,17 @@
         "info-light-lightblue": {
             "iconPath": "./svgs/light/info-lightblue.svg"
         },
-        "_tex-light-green": {
-            "iconPath": "./svgs/light/_tex-green.svg"
+        "_tex_alt-light-green": {
+            "iconPath": "./svgs/light/_tex_alt-green.svg"
+        },
+        "_tex-light-darkblue": {
+            "iconPath": "./svgs/light/_tex-darkblue.svg"
+        },
+        "_tex-light-orange": {
+            "iconPath": "./svgs/light/_tex-orange.svg"
+        },
+        "_tex_alt-light-red": {
+            "iconPath": "./svgs/light/_tex_alt-red.svg"
         },
         "_code_kotlin-fill-light-purple": {
             "iconPath": "./svgs/light/_code_kotlin-fill-purple.svg"
@@ -1698,8 +1741,17 @@
         "info-dark-lightblue": {
             "iconPath": "./svgs/dark/info-lightblue.svg"
         },
-        "_tex-dark-green": {
-            "iconPath": "./svgs/dark/_tex-green.svg"
+        "_tex_alt-dark-green": {
+            "iconPath": "./svgs/dark/_tex_alt-green.svg"
+        },
+        "_tex-dark-darkblue": {
+            "iconPath": "./svgs/dark/_tex-darkblue.svg"
+        },
+        "_tex-dark-orange": {
+            "iconPath": "./svgs/dark/_tex-orange.svg"
+        },
+        "_tex_alt-dark-red": {
+            "iconPath": "./svgs/dark/_tex_alt-red.svg"
         },
         "_code_kotlin-fill-dark-purple": {
             "iconPath": "./svgs/dark/_code_kotlin-fill-purple.svg"

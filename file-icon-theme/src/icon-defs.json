@@ -393,9 +393,37 @@
         "match": { "fileNames": ["README", "readme.md", "readme.md.rendered"] }
     },
     {
-        "svg": "_tex",
+        "svg": "_tex_alt",
         "colour": "green",
-        "match": { "fileExtensions": ["sty", "tex"] }
+        "match": {
+            "fileExtensions": ["tex", "sty", "cls", "ltx", "ctx", "bbx", "cbx"],
+            "languageIds": [
+                "tex",
+                "latex",
+                "context",
+                "latex-class",
+                "latex-expl3",
+                "latex-package"
+            ]
+        }
+    },
+    {
+        "svg": "_tex",
+        "colour": "darkblue",
+        "match": { "languageIds": ["cpp_embedded_latex"] }
+    },
+    {
+        "svg": "_tex",
+        "colour": "orange",
+        "match": { "languageIds": ["markdown_latex_combined"] }
+    },
+    {
+        "svg": "_tex_alt",
+        "colour": "red",
+        "match": {
+            "fileExtensions": ["dtx", "ins"],
+            "languageIds": ["doctex", "doctex-installer"]
+        }
     },
     {
         "svg": "_code_kotlin-fill",
