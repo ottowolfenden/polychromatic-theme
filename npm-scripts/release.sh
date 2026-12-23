@@ -3,12 +3,12 @@
 cd "$(dirname "${BASH_SOURCE[0]}")"/..
 set -e
 
-[[ $# -eq 1 && "$1" == "patch" || "$1" == "minor" || "$1" == "major" ]] || {
+[[ $# -eq 1 && "$1" =~ ^(patch|minor|major)$ ]] || {
     printf 'must provide one semver type\n'
     exit 1
 }
 
-read -rp 'publish new release? [Y/n] ' response
+read -rp "publish $1 release? [Y/n] " response
 [[ -z "$response" || "$response" =~ ^[Yy]([Ee][Ss])?$ ]] || {
     printf 'cancelled\n'
     exit 0
