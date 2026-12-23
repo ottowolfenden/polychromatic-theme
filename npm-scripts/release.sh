@@ -3,7 +3,10 @@
 cd "$(dirname "${BASH_SOURCE[0]}")"/..
 set -e
 
-[[ ! $# -eq 1 ]] && { printf 'must provide one semver type\n'; exit 1; }
+[[ $# -eq 1 && "$1" == "patch" || "$1" == "minor" || "$1" == "major" ]] || {
+    printf 'must provide one semver type\n'
+    exit 1
+}
 
 read -rp 'publish new release? [Y/n] ' response
 [[ -z "$response" || "$response" =~ ^[Yy]([Ee][Ss])?$ ]] || {
