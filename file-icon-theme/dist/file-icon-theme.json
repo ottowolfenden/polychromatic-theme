@@ -326,8 +326,9 @@
         "protoset": "_protobuf-dark-darkgrey",
         "cmake": "_code_cmake-dark-darkblue",
         "cmake.in": "_code_cmake-dark-darkblue",
-        "bib": "convert_to_text-dark-darkgrey",
-        "lib": "convert_to_text-dark-darkgrey",
+        "bib": "_lesson-dark-yellow",
+        "lib": "_lesson-dark-yellow",
+        "bst": "_lesson_settings-dark-darkgrey",
         "cer": "verified-dark-purple",
         "cert": "verified-dark-purple",
         "crt": "verified-dark-purple",
@@ -429,6 +430,9 @@
         "r": "_code_r-dark-darkblue",
         "proto3": "_protobuf-dark-lightblue",
         "cmake": "_code_cmake-dark-darkblue",
+        "bibtex": "_lesson-dark-yellow",
+        "biblatex": "_lesson-dark-yellow",
+        "bibtex-style": "_lesson_settings-dark-darkgrey",
         "coffeescript": "coffee-dark-orange",
         "makefile": "build_circle-dark-darkgrey",
         "dockerfile": "_code_docker-fill-dark-darkblue",
@@ -920,8 +924,9 @@
             "protoset": "_protobuf-light-darkgrey",
             "cmake": "_code_cmake-light-darkblue",
             "cmake.in": "_code_cmake-light-darkblue",
-            "bib": "convert_to_text-light-darkgrey",
-            "lib": "convert_to_text-light-darkgrey",
+            "bib": "_lesson-light-yellow",
+            "lib": "_lesson-light-yellow",
+            "bst": "_lesson_settings-light-darkgrey",
             "cer": "verified-light-purple",
             "cert": "verified-light-purple",
             "crt": "verified-light-purple",
@@ -1023,6 +1028,9 @@
             "r": "_code_r-light-darkblue",
             "proto3": "_protobuf-light-lightblue",
             "cmake": "_code_cmake-light-darkblue",
+            "bibtex": "_lesson-light-yellow",
+            "biblatex": "_lesson-light-yellow",
+            "bibtex-style": "_lesson_settings-light-darkgrey",
             "coffeescript": "coffee-light-orange",
             "makefile": "build_circle-light-darkgrey",
             "dockerfile": "_code_docker-fill-light-darkblue",
@@ -1486,8 +1494,11 @@
         "pages-light-green": {
             "iconPath": "./svgs/light/pages-green.svg"
         },
-        "convert_to_text-light-darkgrey": {
-            "iconPath": "./svgs/light/convert_to_text-darkgrey.svg"
+        "_lesson-light-yellow": {
+            "iconPath": "./svgs/light/_lesson-yellow.svg"
+        },
+        "_lesson_settings-light-darkgrey": {
+            "iconPath": "./svgs/light/_lesson_settings-darkgrey.svg"
         },
         "verified-light-purple": {
             "iconPath": "./svgs/light/verified-purple.svg"
@@ -1894,8 +1905,11 @@
         "pages-dark-green": {
             "iconPath": "./svgs/dark/pages-green.svg"
         },
-        "convert_to_text-dark-darkgrey": {
-            "iconPath": "./svgs/dark/convert_to_text-darkgrey.svg"
+        "_lesson-dark-yellow": {
+            "iconPath": "./svgs/dark/_lesson-yellow.svg"
+        },
+        "_lesson_settings-dark-darkgrey": {
+            "iconPath": "./svgs/dark/_lesson_settings-darkgrey.svg"
         },
         "verified-dark-purple": {
             "iconPath": "./svgs/dark/verified-purple.svg"

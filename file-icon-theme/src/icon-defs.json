@@ -808,9 +808,14 @@
         "match": { "fileNames": ["favicon.ico", "favicon.svg", "favicon.png"] }
     },
     {
-        "svg": "convert_to_text",
+        "svg": "_lesson",
+        "colour": "yellow",
+        "match": { "fileExtensions": ["bib", "lib"], "languageIds": ["bibtex", "biblatex"] }
+    },
+    {
+        "svg": "_lesson_settings",
         "colour": "darkgrey",
-        "match": { "fileExtensions": ["bib", "lib"] }
+        "match": { "fileExtensions": ["bst"], "languageIds": ["bibtex-style"] }
     },
     {
         "svg": "verified",
