@@ -671,47 +671,47 @@
             "fontId": "normal"
         },
         "debug-all": {
-            "fontCharacter": "\\10ffbf",
+            "fontCharacter": "\\10ff50",
             "fontId": "normal"
         },
         "disassembly-editor-label-icon": {
-            "fontCharacter": "\\10ffbf",
+            "fontCharacter": "\\10ff50",
             "fontId": "normal"
         },
         "debug": {
-            "fontCharacter": "\\10ffbf",
+            "fontCharacter": "\\10ff50",
             "fontId": "normal"
         },
         "breakpoints-view-icon": {
-            "fontCharacter": "\\10ffbf",
+            "fontCharacter": "\\10ff50",
             "fontId": "normal"
         },
         "callstack-view-icon": {
-            "fontCharacter": "\\10ffbf",
+            "fontCharacter": "\\10ff50",
             "fontId": "normal"
         },
         "loaded-scripts-view-icon": {
-            "fontCharacter": "\\10ffbf",
+            "fontCharacter": "\\10ff50",
             "fontId": "normal"
         },
         "run-view-icon": {
-            "fontCharacter": "\\10ffbf",
+            "fontCharacter": "\\10ff50",
             "fontId": "normal"
         },
         "testing-debug-icon": {
-            "fontCharacter": "\\10ffbf",
+            "fontCharacter": "\\10ff50",
             "fontId": "normal"
         },
         "variables-view-icon": {
-            "fontCharacter": "\\10ffbf",
+            "fontCharacter": "\\10ff50",
             "fontId": "normal"
         },
         "watch-view-icon": {
-            "fontCharacter": "\\10ffbf",
+            "fontCharacter": "\\10ff50",
             "fontId": "normal"
         },
         "debug-alt": {
-            "fontCharacter": "\\10ffbf",
+            "fontCharacter": "\\10ff50",
             "fontId": "normal"
         },
         "debug-alt-small": {
