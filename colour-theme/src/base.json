@@ -713,8 +713,6 @@
         "inputOption.activeForeground": "lightblue",
         "inputOption.hoverBackground": "fg0@4",
         "inputOption.activeBorder": "@0",
-        "textLink.foreground": "lightblue",
-        "textLink.activeForeground": "fg1",
         "sideBar.foreground": "fg2",
         "sideBar.background": "bg2",
         "sideBar.border": "bg2",
@@ -890,6 +888,18 @@
         "editorWidget.foreground": "fg1",
         "editorWidget.background": "bg2",
         "editorWidget.border": "@0",
-        "editorWidget.resizeBorder": "lightblue"
+        "editorWidget.resizeBorder": "lightblue",
+        "textBlockQuote.background": "bg3",
+        "textBlockQuote.border": "lightblue",
+        "textCodeBlock.background": "bg2",
+        "textLink.foreground": "lightblue",
+        "textLink.activeForeground": "fg1",
+        "textPreformat.foreground": "fg1",
+        "textPreformat.background": "bg3",
+        "markdownAlert.note.foreground": "lightblue",
+        "markdownAlert.tip.foreground": "green",
+        "markdownAlert.important.foreground": "purple",
+        "markdownAlert.warning.foreground": "yellow",
+        "markdownAlert.caution.foreground": "red"
     }
 }
