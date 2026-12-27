@@ -1,12 +1,14 @@
 **/src
 .vscode
 .github
-.gitignore
 npm-scripts
-assets/title*.png
+assets/title
+
+.gitignore
 colours.json
 old*.json
 **/tsconfig.json
 **/*.ts
 **/*.mts
 defs.mjs
+set-pkg-readme.sh

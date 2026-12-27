@@ -4,13 +4,13 @@
     <picture>
         <source
             media="(prefers-color-scheme: light)"
-            srcset="assets/title-light.png" 
+            srcset="assets/title/light.png" 
             width="700"></source>
         <source
             media="(prefers-color-scheme: dark)"
-            srcset="assets/title-dark.png" 
+            srcset="assets/title/dark.png" 
             width="700"></source>
-        <img src="assets/title-light.png" alt="Polychromatic Theme">
+        <img src="assets/title/light.png" alt="Polychromatic Theme">
     </picture>
     <h3>A colour theme, file icon theme and product icon theme for VS Code.</h3>
 </div>
@@ -41,14 +41,14 @@ To set each theme individually, click Settings in the bottom left corner, then T
 ## Screenshots
 The screenshots below are examples of the light and dark colour theme applied with the colour file icon theme and product icon theme (UI is scaled up in the screenshots).
 
-![typescript in dark theme](screenshots/1-dark.png)
-![typescript in light theme](screenshots/1-light.png)
+![typescript in dark theme](assets/screenshots/1-dark.png)
+![typescript in light theme](assets/screenshots/1-light.png)
 
-![csharp in dark theme](screenshots/2-dark.png)
-![csharp in light theme](screenshots/2-light.png)
+![csharp in dark theme](assets/screenshots/2-dark.png)
+![csharp in light theme](assets/screenshots/2-light.png)
 
-![latex in dark theme](screenshots/3-dark.png)
-![latex in light theme](screenshots/3-light.png)
+![latex in dark theme](assets/screenshots/3-dark.png)
+![latex in light theme](assets/screenshots/3-light.png)
 
 ## Themes provided
 The full list of themes provided by this extension and the settings values are below. A colour theme sets the colours of the interface and colours of code in the editor. A file icon theme sets the icons representing different files in editor tabs and the explorer, such as the TypeScript icon and the JSON icon. A product icon theme sets the icons in the interface, such as the settings icon in the activity bar and the run button. You can set all or just one of these as described above. Both file icon themes also have light and dark variants, which switch automatically based on whether the colour theme applied is light or dark.
@@ -67,12 +67,12 @@ The full list of themes provided by this extension and the settings values are b
 
 <br>
 <div align="center">
-    <img width="10%" src="assets/icon-red.png">&nbsp;&nbsp;
-    <img width="10%" src="assets/icon-orange.png">&nbsp;&nbsp;
-    <img width="10%" src="assets/icon-yellow.png">&nbsp;&nbsp;
-    <img width="10%" src="assets/icon-green.png">&nbsp;&nbsp;
-    <img width="10%" src="assets/icon-lightblue.png">&nbsp;&nbsp;
-    <img width="10%" src="assets/icon-darkblue.png">&nbsp;&nbsp;
-    <img width="10%" src="assets/icon-purple.png">&nbsp;&nbsp;
-    <img width="10%" src="assets/icon-pink.png">
+    <img width="9%" src="assets/icons/red.png">&nbsp;&nbsp;
+    <img width="9%" src="assets/icons/orange.png">&nbsp;&nbsp;
+    <img width="9%" src="assets/icons/yellow.png">&nbsp;&nbsp;
+    <img width="9%" src="assets/icons/green.png">&nbsp;&nbsp;
+    <img width="9%" src="assets/icons/lightblue.png">&nbsp;&nbsp;
+    <img width="9%" src="assets/icons/darkblue.png">&nbsp;&nbsp;
+    <img width="9%" src="assets/icons/purple.png">&nbsp;&nbsp;
+    <img width="9%" src="assets/icons/pink.png">
 </div>
