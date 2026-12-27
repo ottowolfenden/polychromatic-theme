@@ -34,7 +34,9 @@ Polychromatic Theme is supported on the web version of VS Code ([vscode.dev](htt
 <!-- end githubonly -->
 
 ## Applying the theme
-On first install, the themes should be set automatically, but if this fails, launch the command palette with Ctrl + Shift + P and search for "Polychromatic Theme: Apply Theme Settings". To set each theme individually, click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme" and select a theme. It is recommended to use the "Polychromatic Theme: Apply Theme Settings" command because it also fixes bracket colours in bash and makes other changes.
+On first install, the themes should be set automatically, but if this fails, launch the command palette with Ctrl + Shift + P and search for "Polychromatic Theme: Apply Theme Settings". It is recommended to use this command because it also fixes bracket colours in bash and makes other changes which won't be applied if setting themes individually.
+
+To set each theme individually, click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme" and select a theme.
 
 ## Screenshots
 The screenshots below are examples of the light and dark colour theme applied with the colour file icon theme and product icon theme (UI is scaled up in the screenshots).
