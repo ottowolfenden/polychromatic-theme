@@ -1,6 +1,6 @@
 const vscode = require("vscode");
 
-const settings = {
+const globalSettings = {
     "workbench.colorTheme": "polychromatic-dark-colour-theme",
     "workbench.preferredDarkColorTheme": "polychromatic-dark-colour-theme",
     "workbench.preferredLightColorTheme": "polychromatic-light-colour-theme",
@@ -15,13 +15,27 @@ const settings = {
     "workbench.experimental.modernUIEditorTabStyle": "connected"
 };
 
+const langSettings = {
+    "shellscript": {
+        "editor.defaultColorDecorators": "never",
+        "editor.bracketPairColorization.enabled": false
+    }
+};
+
 const applySettings = async () => {
     const config = vscode.workspace.getConfiguration();
-    await Promise.all(
-        Object.entries(settings).map(([key, val]) =>
+    await Promise.all([
+        ...Object.entries(globalSettings).map(([key, val]) =>
             config.update(key, val, vscode.ConfigurationTarget.Global)
+        ),
+        ...Object.entries(langSettings).flatMap(([languageId, settings]) =>
+            Object.entries(settings).map(([key, val]) =>
+                vscode.workspace
+                    .getConfiguration(undefined, { languageId })
+                    .update(key, val, vscode.ConfigurationTarget.Global, true)
+            )
         )
-    );
+    ]);
     vscode.window.showInformationMessage(
         `Polychromatic theme set as the colour theme, file icon theme and product icon theme. ` +
             `To apply again later, run "Polychromatic Theme: Apply Theme Settings"`
