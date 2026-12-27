@@ -75,5 +75,9 @@
         "package": "npm-scripts/package.sh",
         "release": "npm-scripts/release.sh",
         "update": "npm-scripts/update.sh"
+    },
+    "allowScripts": {
+        "@vscode/vsce-sign@2.1.1": true,
+        "keytar@7.9.0": true
     }
 }
