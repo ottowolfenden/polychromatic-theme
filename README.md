@@ -20,11 +20,12 @@
 ## Installation
 The following are the options for installing Polychromatic Theme (choose one).
 - Launch Quick Open (Ctrl + P), paste the following command, and press Enter.
+
     ```
     ext install ottowolfenden.polychromatic-theme
     ```
 - Or open the Extensions tab (Ctrl + Shift + X) and search for "Polychromatic Theme".
-- Or install from [Open VSX](https://open-vsx.org/extension/ottowolfenden/polychromatic-theme) (for VSCodium and other VS Code forks).
+- Or install from [Open VSX](https://open-vsx.org/extension/ottowolfenden/polychromatic-theme) (for VSCodium and other VS Code forks). The theme can also be installed from Open VSX via the Extensions tab in VS Code forks.
 - Or install from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ottowolfenden.polychromatic-theme).
 - Or download the VSIX file from [Releases](https://github.com/ottowolfenden/polychromatic-theme/releases), then run "Extensions: Install from VSIX" in the command palette and select the VSIX file.
 
@@ -33,7 +34,7 @@ Polychromatic Theme is supported on the web version of VS Code ([vscode.dev](htt
 <!-- end githubonly -->
 
 ## Applying the theme
-On first install, the themes should be set automatically, but if this fails, launch the command palette with Ctrl + Shift + P and search for "Polychromatic Theme: Apply Theme Settings". To set each theme individually, click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme" and select a theme.
+On first install, the themes should be set automatically, but if this fails, launch the command palette with Ctrl + Shift + P and search for "Polychromatic Theme: Apply Theme Settings". To set each theme individually, click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme" and select a theme. It is recommended to use the "Polychromatic Theme: Apply Theme Settings" command because it also fixes bracket colours in bash and makes other changes.
 
 ## Screenshots
 The screenshots below are examples of the light and dark colour theme applied with the colour file icon theme and product icon theme (UI is scaled up in the screenshots).
