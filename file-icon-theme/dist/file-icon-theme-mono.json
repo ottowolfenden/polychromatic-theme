@@ -9,6 +9,7 @@
         "json5": "data_object-dark-lightblue",
         "json1": "data_object-dark-lightblue",
         "ndjson": "data_object-dark-lightblue",
+        "jsonl": "view_headline-dark-lightblue",
         "ascx": "_code_html-dark-orange",
         "asp": "_code_html-dark-orange",
         "aspx": "_code_html-dark-orange",
@@ -150,6 +151,7 @@
         "csx": "_code_csharp-fill-dark-purple",
         "csproj": "_code_csharp-dark-darkgrey",
         "hs": "_code_hs-dark-purple",
+        "lhs": "_code_hs-dark-orange",
         "cabal": "_code_hs-dark-darkblue",
         "java": "_code_java-fill-dark-orange",
         "jsp": "_code_java-fill-dark-orange",
@@ -300,6 +302,7 @@
         "patch": "_git_branch-dark-pink",
         "rs": "_code_rust-dark-orange",
         "jl": "workspaces-fill-dark-pink",
+        "jmd": "workspaces-fill-dark-orange",
         "desktop": "desktop_windows-dark-darkgrey",
         "jsx": "_atom-dark-yellow",
         "tsx": "_atom-dark-darkblue",
@@ -374,11 +377,16 @@
         "vstemplate": "_vs_code-dark-darkblue",
         "cshtml": "_code_csharp_blazor-dark-orange",
         "razor": "_code_csharp_blazor-dark-orange",
-        "vbhtml": "_code_csharp_blazor-dark-orange"
+        "vbhtml": "_code_csharp_blazor-dark-orange",
+        "agent.md": "smart_toy-dark-orange",
+        "prompt.md": "smart_toy-dark-orange",
+        "instructions.md": "smart_toy-dark-orange",
+        "chatmode.md": "smart_toy-dark-orange"
     },
     "languageIds": {
         "json": "data_object-dark-lightblue",
         "jsonc": "data_object-dark-lightblue",
+        "jsonl": "view_headline-dark-lightblue",
         "html": "_code_html-dark-orange",
         "markdown": "markdown-dark-orange",
         "bat": "terminal-dark-darkblue",
@@ -387,6 +395,7 @@
         "c": "_code_c-dark-darkblue",
         "cpp": "_c_plus_plus-dark-darkblue",
         "objective-cpp": "_c_plus_plus-dark-darkblue",
+        "cuda-cpp": "_c_plus_plus-dark-green",
         "yaml": "_yaml-dark-yellow",
         "css": "_code_css-fill-dark-purple",
         "javascript": "_code_js-fill-dark-yellow",
@@ -398,6 +407,9 @@
         "go": "_code_go-dark-darkblue",
         "csharp": "_code_csharp-fill-dark-purple",
         "haskell": "_code_hs-dark-purple",
+        "literate haskell": "_code_hs-dark-orange",
+        "cabal": "_code_hs-dark-darkblue",
+        "cabal project": "_code_hs-dark-darkblue",
         "java": "_code_java-fill-dark-orange",
         "plaintext": "article-dark-darkgrey",
         "lua": "_code_lua-dark-darkblue",
@@ -414,6 +426,7 @@
         "qml": "_code_qml-fill-dark-green",
         "ruby": "diamond-dark-red",
         "properties": "settings_applications-dark-darkgrey",
+        "ini": "settings_applications-dark-darkgrey",
         "xml": "code_xml-dark-orange",
         "xsl": "code_xml-dark-orange",
         "diff": "_file_diff-dark-pink",
@@ -424,9 +437,11 @@
         "dotenv": "page_info-dark-darkgrey",
         "rust": "_code_rust-dark-orange",
         "julia": "workspaces-fill-dark-pink",
+        "juliamarkdown": "workspaces-fill-dark-orange",
         "javascriptreact": "_atom-dark-yellow",
         "typescriptreact": "_atom-dark-darkblue",
         "python": "_code_python-dark-lightblue",
+        "pip-requirements": "_code_python-dark-darkgrey",
         "r": "_code_r-dark-darkblue",
         "proto3": "_protobuf-dark-lightblue",
         "cmake": "_code_cmake-dark-darkblue",
@@ -443,7 +458,11 @@
         "nix": "_code_nix-dark-darkblue",
         "groovy": "_code_groovy-dark-orange",
         "razor": "_code_csharp_blazor-dark-orange",
-        "aspnetcorerazor": "_code_csharp_blazor-dark-orange"
+        "aspnetcorerazor": "_code_csharp_blazor-dark-orange",
+        "chatagent": "smart_toy-dark-orange",
+        "instructions": "smart_toy-dark-orange",
+        "prompt": "smart_toy-dark-orange",
+        "skill": "smart_toy-dark-orange"
     },
     "fileNames": {
         ".prettierrc": "data_object-dark-lightblue",
@@ -502,6 +521,7 @@
         "rust-toolchain.toml": "_code_rust-dark-red",
         "rust-toolchain": "_code_rust-dark-red",
         "cargo.lock": "_code_rust_lock-dark-red",
+        "requirements.txt": "_code_python-dark-darkgrey",
         ".npmrc": "_code_npm-dark-red",
         ".npmignore": "_code_npm_off-dark-red",
         ".npmignore-sync": "_code_npm_off-dark-red",
@@ -595,7 +615,13 @@
         "yarn.config.cjs": "_yarn_ball-dark-lightblue",
         "yarn.config.mjs": "_yarn_ball-dark-lightblue",
         "yarn.config.ts": "_yarn_ball-dark-lightblue",
-        "yarn.lock": "_yarn_ball_lock-dark-lightblue"
+        "yarn.lock": "_yarn_ball_lock-dark-lightblue",
+        "copilot-instructions.md": "smart_toy-dark-orange",
+        "AGENTS.md": "smart_toy-dark-orange",
+        "CLAUDE.md": "smart_toy-dark-orange",
+        "CLAUDE.local.md": "smart_toy-dark-orange",
+        "SKILL.md": "smart_toy-dark-orange",
+        "robots.txt": "robot-dark-darkgrey"
     },
     "light": {
         "file": "draft-light-fg2",
@@ -607,6 +633,7 @@
             "json5": "data_object-light-lightblue",
             "json1": "data_object-light-lightblue",
             "ndjson": "data_object-light-lightblue",
+            "jsonl": "view_headline-light-lightblue",
             "ascx": "_code_html-light-orange",
             "asp": "_code_html-light-orange",
             "aspx": "_code_html-light-orange",
@@ -748,6 +775,7 @@
             "csx": "_code_csharp-fill-light-purple",
             "csproj": "_code_csharp-light-darkgrey",
             "hs": "_code_hs-light-purple",
+            "lhs": "_code_hs-light-orange",
             "cabal": "_code_hs-light-darkblue",
             "java": "_code_java-fill-light-orange",
             "jsp": "_code_java-fill-light-orange",
@@ -898,6 +926,7 @@
             "patch": "_git_branch-light-pink",
             "rs": "_code_rust-light-orange",
             "jl": "workspaces-fill-light-pink",
+            "jmd": "workspaces-fill-light-orange",
             "desktop": "desktop_windows-light-darkgrey",
             "jsx": "_atom-light-yellow",
             "tsx": "_atom-light-darkblue",
@@ -972,11 +1001,16 @@
             "vstemplate": "_vs_code-light-darkblue",
             "cshtml": "_code_csharp_blazor-light-orange",
             "razor": "_code_csharp_blazor-light-orange",
-            "vbhtml": "_code_csharp_blazor-light-orange"
+            "vbhtml": "_code_csharp_blazor-light-orange",
+            "agent.md": "smart_toy-light-orange",
+            "prompt.md": "smart_toy-light-orange",
+            "instructions.md": "smart_toy-light-orange",
+            "chatmode.md": "smart_toy-light-orange"
         },
         "languageIds": {
             "json": "data_object-light-lightblue",
             "jsonc": "data_object-light-lightblue",
+            "jsonl": "view_headline-light-lightblue",
             "html": "_code_html-light-orange",
             "markdown": "markdown-light-orange",
             "bat": "terminal-light-darkblue",
@@ -985,6 +1019,7 @@
             "c": "_code_c-light-darkblue",
             "cpp": "_c_plus_plus-light-darkblue",
             "objective-cpp": "_c_plus_plus-light-darkblue",
+            "cuda-cpp": "_c_plus_plus-light-green",
             "yaml": "_yaml-light-yellow",
             "css": "_code_css-fill-light-purple",
             "javascript": "_code_js-fill-light-yellow",
@@ -996,6 +1031,9 @@
             "go": "_code_go-light-darkblue",
             "csharp": "_code_csharp-fill-light-purple",
             "haskell": "_code_hs-light-purple",
+            "literate haskell": "_code_hs-light-orange",
+            "cabal": "_code_hs-light-darkblue",
+            "cabal project": "_code_hs-light-darkblue",
             "java": "_code_java-fill-light-orange",
             "plaintext": "article-light-darkgrey",
             "lua": "_code_lua-light-darkblue",
@@ -1012,6 +1050,7 @@
             "qml": "_code_qml-fill-light-green",
             "ruby": "diamond-light-red",
             "properties": "settings_applications-light-darkgrey",
+            "ini": "settings_applications-light-darkgrey",
             "xml": "code_xml-light-orange",
             "xsl": "code_xml-light-orange",
             "diff": "_file_diff-light-pink",
@@ -1022,9 +1061,11 @@
             "dotenv": "page_info-light-darkgrey",
             "rust": "_code_rust-light-orange",
             "julia": "workspaces-fill-light-pink",
+            "juliamarkdown": "workspaces-fill-light-orange",
             "javascriptreact": "_atom-light-yellow",
             "typescriptreact": "_atom-light-darkblue",
             "python": "_code_python-light-lightblue",
+            "pip-requirements": "_code_python-light-darkgrey",
             "r": "_code_r-light-darkblue",
             "proto3": "_protobuf-light-lightblue",
             "cmake": "_code_cmake-light-darkblue",
@@ -1041,7 +1082,11 @@
             "nix": "_code_nix-light-darkblue",
             "groovy": "_code_groovy-light-orange",
             "razor": "_code_csharp_blazor-light-orange",
-            "aspnetcorerazor": "_code_csharp_blazor-light-orange"
+            "aspnetcorerazor": "_code_csharp_blazor-light-orange",
+            "chatagent": "smart_toy-light-orange",
+            "instructions": "smart_toy-light-orange",
+            "prompt": "smart_toy-light-orange",
+            "skill": "smart_toy-light-orange"
         },
         "fileNames": {
             ".prettierrc": "data_object-light-lightblue",
@@ -1100,6 +1145,7 @@
             "rust-toolchain.toml": "_code_rust-light-red",
             "rust-toolchain": "_code_rust-light-red",
             "cargo.lock": "_code_rust_lock-light-red",
+            "requirements.txt": "_code_python-light-darkgrey",
             ".npmrc": "_code_npm-light-red",
             ".npmignore": "_code_npm_off-light-red",
             ".npmignore-sync": "_code_npm_off-light-red",
@@ -1193,7 +1239,13 @@
             "yarn.config.cjs": "_yarn_ball-light-lightblue",
             "yarn.config.mjs": "_yarn_ball-light-lightblue",
             "yarn.config.ts": "_yarn_ball-light-lightblue",
-            "yarn.lock": "_yarn_ball_lock-light-lightblue"
+            "yarn.lock": "_yarn_ball_lock-light-lightblue",
+            "copilot-instructions.md": "smart_toy-light-orange",
+            "AGENTS.md": "smart_toy-light-orange",
+            "CLAUDE.md": "smart_toy-light-orange",
+            "CLAUDE.local.md": "smart_toy-light-orange",
+            "SKILL.md": "smart_toy-light-orange",
+            "robots.txt": "robot-light-darkgrey"
         }
     },
     "iconDefinitions": {
@@ -1208,6 +1260,9 @@
         },
         "data_object-light-lightblue": {
             "iconPath": "./svgs/light-mono/data_object-lightblue.svg"
+        },
+        "view_headline-light-lightblue": {
+            "iconPath": "./svgs/light-mono/view_headline-lightblue.svg"
         },
         "_code_html-light-orange": {
             "iconPath": "./svgs/light-mono/_code_html-orange.svg"
@@ -1232,6 +1287,9 @@
         },
         "_c_plus_plus-light-purple": {
             "iconPath": "./svgs/light-mono/_c_plus_plus-purple.svg"
+        },
+        "_c_plus_plus-light-green": {
+            "iconPath": "./svgs/light-mono/_c_plus_plus-green.svg"
         },
         "_yaml-light-yellow": {
             "iconPath": "./svgs/light-mono/_yaml-yellow.svg"
@@ -1301,6 +1359,9 @@
         },
         "_code_hs-light-purple": {
             "iconPath": "./svgs/light-mono/_code_hs-purple.svg"
+        },
+        "_code_hs-light-orange": {
+            "iconPath": "./svgs/light-mono/_code_hs-orange.svg"
         },
         "_code_hs-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_hs-darkblue.svg"
@@ -1443,6 +1504,9 @@
         "workspaces-fill-light-pink": {
             "iconPath": "./svgs/light-mono/workspaces-fill-pink.svg"
         },
+        "workspaces-fill-light-orange": {
+            "iconPath": "./svgs/light-mono/workspaces-fill-orange.svg"
+        },
         "desktop_windows-light-darkgrey": {
             "iconPath": "./svgs/light-mono/desktop_windows-darkgrey.svg"
         },
@@ -1454,6 +1518,9 @@
         },
         "_code_python-light-lightblue": {
             "iconPath": "./svgs/light-mono/_code_python-lightblue.svg"
+        },
+        "_code_python-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/_code_python-darkgrey.svg"
         },
         "_code_asm-light-darkblue": {
             "iconPath": "./svgs/light-mono/_code_asm-darkblue.svg"
@@ -1608,6 +1675,12 @@
         "_yarn_ball_lock-light-lightblue": {
             "iconPath": "./svgs/light-mono/_yarn_ball_lock-lightblue.svg"
         },
+        "smart_toy-light-orange": {
+            "iconPath": "./svgs/light-mono/smart_toy-orange.svg"
+        },
+        "robot-light-darkgrey": {
+            "iconPath": "./svgs/light-mono/robot-darkgrey.svg"
+        },
         "draft-dark-fg2": {
             "iconPath": "./svgs/dark-mono/draft-fg2.svg"
         },
@@ -1619,6 +1692,9 @@
         },
         "data_object-dark-lightblue": {
             "iconPath": "./svgs/dark-mono/data_object-lightblue.svg"
+        },
+        "view_headline-dark-lightblue": {
+            "iconPath": "./svgs/dark-mono/view_headline-lightblue.svg"
         },
         "_code_html-dark-orange": {
             "iconPath": "./svgs/dark-mono/_code_html-orange.svg"
@@ -1643,6 +1719,9 @@
         },
         "_c_plus_plus-dark-purple": {
             "iconPath": "./svgs/dark-mono/_c_plus_plus-purple.svg"
+        },
+        "_c_plus_plus-dark-green": {
+            "iconPath": "./svgs/dark-mono/_c_plus_plus-green.svg"
         },
         "_yaml-dark-yellow": {
             "iconPath": "./svgs/dark-mono/_yaml-yellow.svg"
@@ -1712,6 +1791,9 @@
         },
         "_code_hs-dark-purple": {
             "iconPath": "./svgs/dark-mono/_code_hs-purple.svg"
+        },
+        "_code_hs-dark-orange": {
+            "iconPath": "./svgs/dark-mono/_code_hs-orange.svg"
         },
         "_code_hs-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_hs-darkblue.svg"
@@ -1854,6 +1936,9 @@
         "workspaces-fill-dark-pink": {
             "iconPath": "./svgs/dark-mono/workspaces-fill-pink.svg"
         },
+        "workspaces-fill-dark-orange": {
+            "iconPath": "./svgs/dark-mono/workspaces-fill-orange.svg"
+        },
         "desktop_windows-dark-darkgrey": {
             "iconPath": "./svgs/dark-mono/desktop_windows-darkgrey.svg"
         },
@@ -1865,6 +1950,9 @@
         },
         "_code_python-dark-lightblue": {
             "iconPath": "./svgs/dark-mono/_code_python-lightblue.svg"
+        },
+        "_code_python-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/_code_python-darkgrey.svg"
         },
         "_code_asm-dark-darkblue": {
             "iconPath": "./svgs/dark-mono/_code_asm-darkblue.svg"
@@ -2018,6 +2106,12 @@
         },
         "_yarn_ball_lock-dark-lightblue": {
             "iconPath": "./svgs/dark-mono/_yarn_ball_lock-lightblue.svg"
+        },
+        "smart_toy-dark-orange": {
+            "iconPath": "./svgs/dark-mono/smart_toy-orange.svg"
+        },
+        "robot-dark-darkgrey": {
+            "iconPath": "./svgs/dark-mono/robot-darkgrey.svg"
         }
     }
 }
