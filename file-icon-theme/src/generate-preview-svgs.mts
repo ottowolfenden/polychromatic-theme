@@ -9,7 +9,7 @@ const padding = 16;
 
 await Promise.all(
     modes.map(async mode => {
-        const outName = `previews-${mode}.svg`;
+        const outName = `${mode}.svg`;
         const files = await readdir(`../dist/svgs/${mode}`);
         const rows = Math.ceil(files.length / cols);
         const actualCols = Math.min(files.length, cols);
@@ -44,7 +44,10 @@ await Promise.all(
             })
         );
 
-        await writeFile(`../dist/${outName}`, new XMLSerializer().serializeToString(doc));
-        console.log(`generated ${outName}`);
+        await writeFile(
+            `../dist/previews/${outName}`,
+            new XMLSerializer().serializeToString(doc)
+        );
+        console.log(`generated previews/${outName}`);
     })
 );

@@ -15,12 +15,15 @@ for arg do
             ./fetch-svgs.sh &&
             npx tsc && {
                 node validate.mjs || exit 1
-                rm -rf ../dist/svgs
-                mkdir -p ../dist/svgs/{dark,light,dark-mono,light-mono}
+                rm -rf ../dist/svgs ../dist/previews
+                mkdir -p ../dist/svgs/{dark,light,dark-mono,light-mono} ../dist/previews
                 node generate-svgs.mjs
                 node generator.mjs
                 ./generate-test-files.sh
-                node generate-preview-svgs.mjs
+                node generate-preview-svgs.mjs &&
+                for f in ../dist/previews/*.svg; do
+                    magick -density 400 "$f" "../dist/previews/$(basename "${f%.svg}").png"
+                done
             }
         ) ;;
 
