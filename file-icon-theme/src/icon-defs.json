@@ -30,6 +30,11 @@
         }
     },
     {
+        "svg": "view_headline",
+        "colour": "lightblue",
+        "match": { "languageIds": ["jsonl"], "fileExtensions": ["jsonl"] }
+    },
+    {
         "svg": "_code_html",
         "colour": "orange",
         "match": {
@@ -121,6 +126,11 @@
         "svg": "_c_plus_plus",
         "colour": "purple",
         "match": { "fileExtensions": ["hh", "hpp", "h++", "hxx"] }
+    },
+    {
+        "svg": "_c_plus_plus",
+        "colour": "green",
+        "match": { "languageIds": ["cuda-cpp"] }
     },
     {
         "svg": "_yaml",
@@ -287,8 +297,13 @@
     },
     {
         "svg": "_code_hs",
+        "colour": "orange",
+        "match": { "fileExtensions": ["lhs"], "languageIds": ["literate haskell"] }
+    },
+    {
+        "svg": "_code_hs",
         "colour": "darkblue",
-        "match": { "fileExtensions": ["cabal"] }
+        "match": { "fileExtensions": ["cabal"], "languageIds": ["cabal", "cabal project"] }
     },
     {
         "svg": "_code_java-fill",
@@ -478,7 +493,7 @@
                 ".stylelintrc",
                 "postcssrc"
             ],
-            "languageIds": ["properties"]
+            "languageIds": ["properties", "ini"]
         }
     },
     {
@@ -701,6 +716,11 @@
         "match": { "languageIds": ["julia"], "fileExtensions": ["jl"] }
     },
     {
+        "svg": "workspaces-fill",
+        "colour": "orange",
+        "match": { "languageIds": ["juliamarkdown"], "fileExtensions": ["jmd"] }
+    },
+    {
         "svg": "desktop_windows",
         "colour": "darkgrey",
         "match": { "fileExtensions": ["desktop"] }
@@ -719,6 +739,11 @@
         "svg": "_code_python",
         "colour": "lightblue",
         "match": { "fileExtensions": ["py"], "languageIds": ["python"] }
+    },
+    {
+        "svg": "_code_python",
+        "colour": "darkgrey",
+        "match": { "fileNames": ["requirements.txt"], "languageIds": ["pip-requirements"] }
     },
     {
         "svg": "_code_asm",
@@ -1090,5 +1115,25 @@
         "svg": "_yarn_ball_lock",
         "colour": "lightblue",
         "match": { "fileNames": ["yarn.lock"] }
+    },
+    {
+        "svg": "smart_toy",
+        "colour": "orange",
+        "match": {
+            "fileExtensions": ["agent.md", "prompt.md", "instructions.md", "chatmode.md"],
+            "fileNames": [
+                "copilot-instructions.md",
+                "AGENTS.md",
+                "CLAUDE.md",
+                "CLAUDE.local.md",
+                "SKILL.md"
+            ],
+            "languageIds": ["chatagent", "instructions", "prompt", "skill"]
+        }
+    },
+    {
+        "svg": "robot",
+        "colour": "darkgrey",
+        "match": { "fileNames": ["robots.txt"] }
     }
 ]
