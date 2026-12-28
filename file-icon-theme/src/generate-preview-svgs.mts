@@ -1,45 +1,50 @@
 import { readdir, readFile, writeFile } from "fs/promises";
 import { DOMParser, XMLSerializer } from "@xmldom/xmldom";
-import { colours } from "../../defs.mjs";
+import { colours, modes } from "../../defs.mjs";
 
-const files = await readdir("../dist/svgs/dark");
 const cols = 10;
 const size = 24;
 const gap = 16;
 const padding = 16;
-const rows = Math.ceil(files.length / cols);
-const actualCols = Math.min(files.length, cols);
-const width = actualCols * size + (actualCols - 1) * gap + padding * 2;
-const height = rows * size + (rows - 1) * gap + padding * 2;
-
-const doc = new DOMParser().parseFromString(
-    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">
-        <rect width="100%" height="100%" fill="${colours.bg2.dark}"/>
-    </svg>`,
-    "image/svg+xml"
-);
 
 await Promise.all(
-    files.map(async (file, i) => {
-        const svg = new DOMParser().parseFromString(
-            await readFile(`../dist/svgs/dark/${file}`, "utf8"),
+    modes.map(async mode => {
+        const outName = `previews-${mode}.svg`;
+        const files = await readdir(`../dist/svgs/${mode}`);
+        const rows = Math.ceil(files.length / cols);
+        const actualCols = Math.min(files.length, cols);
+        const width = actualCols * size + (actualCols - 1) * gap + padding * 2;
+        const height = rows * size + (rows - 1) * gap + padding * 2;
+        const doc = new DOMParser().parseFromString(
+            `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">
+                <rect width="100%" height="100%" fill="${colours.bg2[mode]}"/>
+            </svg>`,
             "image/svg+xml"
-        ).documentElement;
-        if (!svg) throw new Error(`failed to parse svg ${file}`);
-
-        const group = doc.createElementNS("http://www.w3.org/2000/svg", "g");
-        group.setAttribute(
-            "transform",
-            `translate(
-                ${padding + (i % cols) * (size + gap)},
-                ${padding + Math.floor(i / cols) * (size + gap)}
-            )`
         );
 
-        group.appendChild(doc.importNode(svg, true));
-        doc.documentElement?.appendChild(group);
+        await Promise.all(
+            files.map(async (file, i) => {
+                const svg = new DOMParser().parseFromString(
+                    await readFile(`../dist/svgs/${mode}/${file}`, "utf8"),
+                    "image/svg+xml"
+                ).documentElement;
+                if (!svg) throw new Error(`failed to parse svg ${file}`);
+
+                const group = doc.createElementNS("http://www.w3.org/2000/svg", "g");
+                group.setAttribute(
+                    "transform",
+                    `translate(
+                        ${padding + (i % cols) * (size + gap)},
+                        ${padding + Math.floor(i / cols) * (size + gap)}
+                    )`
+                );
+
+                group.appendChild(doc.importNode(svg, true));
+                doc.documentElement?.appendChild(group);
+            })
+        );
+
+        await writeFile(`../dist/${outName}`, new XMLSerializer().serializeToString(doc));
+        console.log(`generated ${outName}`);
     })
 );
-
-await writeFile("../dist/previews-dark.svg", new XMLSerializer().serializeToString(doc));
-console.log("generated previews-dark.svg");
