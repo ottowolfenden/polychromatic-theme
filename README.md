@@ -61,8 +61,40 @@ The full list of themes provided by this extension and the settings values are b
 - Product Icon Themes
     - Polychromatic Product Icon Theme (`polychromatic-product-icon-theme`)
 
+## Notes
+- The UI font in the screenshots is Google Sans Flex. It isn't possible to set the UI font via a theme or extension without modifying the VS Code installation and triggering a warning, so I haven't implemented that. To set the font on Linux simply download and install the font ([Google Fonts](https://fonts.google.com/specimen/Google+Sans+Flex?preview.script=Latn)) then run the following command (this works if you aren't using GNOME but `gsettings` must be installed).
+
+    ```bash
+    gsettings set org.gnome.desktop.interface font-name 'Google Sans Flex'
+    ```
+    Setting the font on Windows and macOS is more complex; refer to this Stack Overflow post: [How to change the font of Visual Studio Code's UI?](https://stackoverflow.com/questions/57008558/how-to-change-the-font-of-visual-studio-codes-ui).
+- The editor font family used in the screenshots is Consolas which is included in Windows but must be installed on Linux and macOS. Once installed it can be set by adding `"editor.fontFamily": "Consolas"` to settings.json.
+- On the first install or when running the "Polychromatic Theme: Apply Theme Settings" command, the settings below will be applied globally. If you edit these after installation, your changes will persist.
+
+    ```json
+    {
+        "workbench.colorTheme": "polychromatic-dark-colour-theme",
+        "workbench.preferredDarkColorTheme": "polychromatic-dark-colour-theme",
+        "workbench.preferredLightColorTheme": "polychromatic-light-colour-theme",
+        "workbench.preferredHighContrastColorTheme": "polychromatic-dark-colour-theme",
+        "workbench.preferredHighContrastLightColorTheme": "polychromatic-light-colour-theme",
+        "workbench.iconTheme": "polychromatic-file-icon-theme",
+        "workbench.productIconTheme": "polychromatic-product-icon-theme",
+        "workbench.shadows": false,
+        "workbench.experimental.modernUI": true,
+        "workbench.modernUIFrostedGlass": false,
+        "workbench.experimental.modernUIEditorTabStyle": "connected",
+        "markdown.preview.fontFamily": "'Google Sans Flex', sans-serif",
+        "window.autoDetectColorScheme": true,
+        "[shellscript]": {
+            "editor.defaultColorDecorators": "never",
+            "editor.bracketPairColorization.enabled": false
+        }
+    }
+    ```
+
 ## Credit
-- Product icon theme and file icon theme use [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) which uses [Material Symbols](https://fonts.google.com/icons) (both licensed under the Apache License 2.0).
+- The product icon theme and file icon theme use [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) which uses [Material Symbols](https://fonts.google.com/icons) (both licensed under the Apache License 2.0).
 - Colour scheme for dark theme originally from [Material Theme](https://github.com/t3dotgg/vsc-material-but-i-wont-sue-you) (specifically Material Theme Darker).
 
 <br>
