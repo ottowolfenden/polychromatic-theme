@@ -64,11 +64,9 @@ The full list of themes provided by this extension and the settings values are b
 ## File icon theme previews
 Below are previews of the icons included in the light and dark file icon theme (non-mono versions).
 
-<div align="center">
-    <img width="500px" src="file-icon-theme/dist/previews/dark.png">
-    <br><br>
-    <img width="500px" src="file-icon-theme/dist/previews/light.png">
-</div>
+![file icons preview in dark theme](file-icon-theme/dist/previews/dark.png)
+
+![file icons preview in light theme](file-icon-theme/dist/previews/light.png)
 
 ## Notes
 - The UI font in the screenshots is Google Sans Flex. It isn't possible to set the UI font via a theme or extension without modifying the VS Code installation and triggering a warning, so I haven't implemented that. To set the font on Linux simply download and install the font ([Google Fonts](https://fonts.google.com/specimen/Google+Sans+Flex?preview.script=Latn)) then run the following command (this works if you aren't using GNOME but `gsettings` must be installed).
