@@ -2,7 +2,7 @@ import { readdir, readFile, writeFile } from "fs/promises";
 import { DOMParser, XMLSerializer } from "@xmldom/xmldom";
 import { colours, modes } from "../../defs.mjs";
 
-const cols = 10;
+const cols = 15;
 const size = 24;
 const gap = 16;
 const padding = 16;
