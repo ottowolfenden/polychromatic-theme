@@ -172,7 +172,10 @@
         },
         {
             "name": "HTML tag attribute",
-            "scope": "entity.other.attribute-name",
+            "scope": [
+                "entity.other.attribute-name",
+                "invalid.deprecated.entity.other.attribute-name.html"
+            ],
             "settings": { "foreground": "purple" }
         },
         {
