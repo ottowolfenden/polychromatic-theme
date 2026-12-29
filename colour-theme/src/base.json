@@ -184,11 +184,6 @@
             "settings": { "foreground": "fg1" }
         },
         {
-            "name": "Markdown heading",
-            "scope": "markup.heading",
-            "settings": { "foreground": "lightblue" }
-        },
-        {
             "name": "Markdown link text",
             "scope": "text.html.markdown meta.link.inline, meta.link.reference",
             "settings": { "foreground": "red" }
@@ -614,13 +609,22 @@
         },
         {
             "name": "TS =>",
-            "scope": ["storage.type.function.arrow.ts", "storage.type.function.arrow.js"],
+            "scope": [
+                "storage.type.function.arrow.ts",
+                "storage.type.function.arrow.js",
+                "storage.type.ts meta.method.declaration.ts"
+            ],
             "settings": { "foreground": "lightblue", "fontStyle": "normal" }
         },
         {
-            "name": "TS =>",
-            "scope": ["storage.type.ts meta.method.declaration.ts"],
-            "settings": { "foreground": "lightblue", "fontStyle": "normal" }
+            "name": "Markdown heading",
+            "scope": ["entity.name.section.markdown", "markup.heading"],
+            "settings": { "foreground": "yellow", "fontStyle": "bold" }
+        },
+        {
+            "name": "Markdown link",
+            "scope": ["meta.link.inline.markdown", "markup.underline.link.markdown"],
+            "settings": { "foreground": "darkblue" }
         }
     ],
     "colors": {

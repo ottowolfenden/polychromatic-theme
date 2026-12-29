@@ -263,13 +263,6 @@
             }
         },
         {
-            "name": "Markdown heading",
-            "scope": "markup.heading",
-            "settings": {
-                "foreground": "#89ddff"
-            }
-        },
-        {
             "name": "Markdown link text",
             "scope": "text.html.markdown meta.link.inline, meta.link.reference",
             "settings": {
@@ -944,7 +937,8 @@
             "name": "TS =>",
             "scope": [
                 "storage.type.function.arrow.ts",
-                "storage.type.function.arrow.js"
+                "storage.type.function.arrow.js",
+                "storage.type.ts meta.method.declaration.ts"
             ],
             "settings": {
                 "foreground": "#89ddff",
@@ -952,13 +946,24 @@
             }
         },
         {
-            "name": "TS =>",
+            "name": "Markdown heading",
             "scope": [
-                "storage.type.ts meta.method.declaration.ts"
+                "entity.name.section.markdown",
+                "markup.heading"
             ],
             "settings": {
-                "foreground": "#89ddff",
-                "fontStyle": "normal"
+                "foreground": "#ffcb6b",
+                "fontStyle": "bold"
+            }
+        },
+        {
+            "name": "Markdown link",
+            "scope": [
+                "meta.link.inline.markdown",
+                "markup.underline.link.markdown"
+            ],
+            "settings": {
+                "foreground": "#82aaff"
             }
         }
     ],
