@@ -27,7 +27,7 @@ allIconDefs.forEach(async def => {
         if (accentedFolderIconsInMono && def.match == "folderExpanded")
             colour = path.includes("dark") ? colours.lightblue.dark : colours.lightblue.light;
         await writeFile(
-            `${path}/${def.svg}-${def.colour}.svg`,
+            `${path}/${def.svg}.${def.colour}.svg`,
             changeColour(original, colour)
         );
     });

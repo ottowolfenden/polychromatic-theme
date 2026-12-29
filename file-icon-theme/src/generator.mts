@@ -8,14 +8,14 @@ import {
     toJSON
 } from "../../defs.mjs";
 
-const getIconId = (def: IconDef, mode: Mode) => `${def.svg}-${mode}-${def.colour}`;
+const getIconId = (def: IconDef, mode: Mode) => `${def.svg}-${mode}.${def.colour}`;
 
 const [colourIconDefs, monoIconDefs] = ["", "-mono"].map(type =>
     Object.fromEntries(
         modes.flatMap(mode =>
             allIconDefs.map(d => [
                 getIconId(d, mode),
-                { iconPath: `./svgs/${mode}${type}/${d.svg}-${d.colour}.svg` }
+                { iconPath: `./svgs/${mode}${type}/${d.svg}.${d.colour}.svg` }
             ])
         )
     )
