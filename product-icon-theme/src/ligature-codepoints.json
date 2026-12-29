@@ -4325,6 +4325,7 @@
     "hourglass_check": "U+FFFED",
     "thermometer_alert": "U+FFFFB",
     "format_image_inline_right": "U+FFFFD",
+    "_local_parking_off": "U+10FF35",
     "_polygon": "U+10FF36",
     "_path": "U+10FF37",
     "_cut_and_fill": "U+10FF38",
