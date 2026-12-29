@@ -1,11 +1,4 @@
-import {
-    matchKeys,
-    allIconDefs,
-    set,
-    specialMatches,
-    toJSON,
-    entriesMap
-} from "../../defs.mjs";
+import { matchKeys, allIconDefs, set, specialMatches, entriesMap } from "../../defs.mjs";
 
 const dupes = Object.fromEntries(
     matchKeys
@@ -44,7 +37,8 @@ if (Object.keys(errors).length > 0)
     throw new Error(
         "errors found in icon-defs.json:\n" +
             Object.entries(errors).reduce(
-                (acc, [type, error]) => acc + `\n\x1b[31m${type}\x1b[0m:\n${toJSON(error)}\n`,
+                (acc, [type, error]) =>
+                    acc + `\n\x1b[31m${type}\x1b[0m:\n${JSON.stringify(error, null, 4)}\n`,
                 ""
             )
     );

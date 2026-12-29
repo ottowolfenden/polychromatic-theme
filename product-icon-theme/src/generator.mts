@@ -2,7 +2,6 @@ import fs from "fs";
 import productIconTheme from "../dist/product-icon-theme.json" with { type: "json" };
 import codiconMapping from "./codicon-mapping.json" with { type: "json" };
 import codiconAliases from "./codicon-aliases.json" with { type: "json" };
-import { toJSON } from "../../defs.mjs";
 import { iconToChar } from "../../defs.mjs";
 
 const getAliases = (name: string) =>
@@ -19,11 +18,11 @@ productIconTheme.iconDefinitions = Object.fromEntries(
             if (!icon) return [];
             const fontId = icon.startsWith("fill:") ? "fill" : "normal";
             const def = { fontCharacter: iconToChar(icon), fontId };
-            if (toJSON(getIconDef(id)) !== toJSON(def))
+            if (JSON.stringify(getIconDef(id)) !== JSON.stringify(def))
                 console.log(`${id} <- ${icon} (${fontId})`);
             return [id, def];
         })
     )
 );
 
-fs.writeFileSync("../dist/product-icon-theme.json", toJSON(productIconTheme));
+fs.writeFileSync("../dist/product-icon-theme.json", JSON.stringify(productIconTheme));

@@ -1,12 +1,5 @@
-import {
-    type ColourKey,
-    type Mode,
-    colours,
-    modes,
-    entriesMap,
-    valuesMap,
-    toJSON
-} from "../../defs.mjs";
+import type { ColourKey, Mode } from "../../defs.mjs";
+import { colours, modes, entriesMap, valuesMap } from "../../defs.mjs";
 import { writeFile } from "node:fs/promises";
 import base from "./base.json" with { type: "json" };
 import overrides from "./overrides.json" with { type: "json" };
@@ -39,5 +32,5 @@ const [lightTheme, darkTheme] = modes.map(mode => ({
     }
 }));
 
-await writeFile("../dist/light.json", toJSON(lightTheme));
-await writeFile("../dist/dark.json", toJSON(darkTheme));
+await writeFile("../dist/light.json", JSON.stringify(lightTheme));
+await writeFile("../dist/dark.json", JSON.stringify(darkTheme));

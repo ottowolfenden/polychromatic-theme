@@ -1,12 +1,5 @@
 import { writeFile } from "node:fs/promises";
-import {
-    matchKeys,
-    allIconDefs,
-    modes,
-    type IconDef,
-    type Mode,
-    toJSON
-} from "../../defs.mjs";
+import { matchKeys, allIconDefs, modes, type IconDef, type Mode } from "../../defs.mjs";
 
 const getIconId = (def: IconDef, mode: Mode) => `${def.svg}-${mode}.${def.colour}`;
 
@@ -51,5 +44,5 @@ const [monoTheme, colourTheme] = [monoIconDefs, colourIconDefs].map(iconDefiniti
     iconDefinitions
 }));
 
-await writeFile("../dist/file-icon-theme-mono.json", toJSON(monoTheme), "utf-8");
-await writeFile("../dist/file-icon-theme.json", toJSON(colourTheme), "utf-8");
+await writeFile("../dist/file-icon-theme-mono.json", JSON.stringify(monoTheme), "utf-8");
+await writeFile("../dist/file-icon-theme.json", JSON.stringify(colourTheme), "utf-8");
