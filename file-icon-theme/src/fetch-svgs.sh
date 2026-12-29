@@ -1,11 +1,13 @@
 #!/bin/bash
 
 cd "$(dirname "${BASH_SOURCE[0]}")"/.. || exit
+shopt -s nullglob
 
 mkdir -p src/svgs
 
 tmp=$(mktemp)
 mse="https://github.com/ottowolfenden/material-symbols-extended/raw/refs/heads/main"
+basesvgs=(src/svgs/[!_]*.svg)
 
 (
     curl -fsSL "$mse/svg-material-symbols-extended.zip" -o "$tmp"
@@ -15,8 +17,11 @@ mse="https://github.com/ottowolfenden/material-symbols-extended/raw/refs/heads/m
     curl -fsSL "$mse/NOTICE" -o "../NOTICE"
     printf 'fetched notice file\n'
 ) &
-[[ "$1" == "--fetch-base" ]] &&
+[[ ${#basesvgs[@]} -eq 0 ]] &&
     (
+        # TODO: make this much faster by stopping when 
+        #       detecting a log with rounded, or find
+        #       another way to fetch base icons
         npx @material-design-icons/scripts download svg \
             --symbols \
             --weight 400 \
