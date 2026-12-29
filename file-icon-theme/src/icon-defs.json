@@ -198,11 +198,6 @@
         "match": { "fileExtensions": ["php"], "languageIds": ["php"] }
     },
     {
-        "svg": "sticky_note_2",
-        "colour": "darkgrey",
-        "match": { "fileExtensions": ["note"] }
-    },
-    {
         "svg": "slab_serif",
         "colour": "purple",
         "match": {
@@ -322,6 +317,11 @@
         "svg": "pages",
         "colour": "green",
         "match": { "fileNames": ["favicon.ico", "favicon.svg", "favicon.png"] }
+    },
+    {
+        "svg": "arrow_selector_tool",
+        "colour": "green",
+        "match": { "fileExtensions": ["ani", "cur", "smes", "cursor"] }
     },
     {
         "svg": "_code_hs",
@@ -586,11 +586,6 @@
         "svg": "_code_kotlin-fill",
         "colour": "purple",
         "match": { "fileExtensions": ["kt"] }
-    },
-    {
-        "svg": "arrow_selector_tool",
-        "colour": "pink",
-        "match": { "fileExtensions": ["ani", "cur", "smes", "cursor"] }
     },
     {
         "svg": "check_circle",
@@ -1038,7 +1033,7 @@
         "match": { "fileExtensions": ["service.js", "service.ts"] }
     },
     {
-        "svg": "_code_angular-fill",
+        "svg": "_code_angular",
         "colour": "darkgrey",
         "match": { "fileNames": ["angular-cli.json", ".angular-cli.json"] }
     },
@@ -1130,6 +1125,11 @@
         "svg": "link",
         "colour": "darkgrey",
         "match": { "fileExtensions": ["url"] }
+    },
+    {
+        "svg": "sticky_note_2",
+        "colour": "darkgrey",
+        "match": { "fileExtensions": ["note"] }
     },
     {
         "svg": "downloading",

@@ -80,7 +80,6 @@
         "yaml": "_yaml-dark.yellow",
         "yml": "_yaml-dark.yellow",
         "php": "_code_php-fill-dark.darkblue",
-        "note": "sticky_note_2-dark.darkgrey",
         "bmap": "slab_serif-dark.purple",
         "eot": "slab_serif-dark.purple",
         "fnt": "slab_serif-dark.purple",
@@ -157,6 +156,10 @@
         "tif": "image-dark.green",
         "tiff": "image-dark.green",
         "webp": "image-dark.green",
+        "ani": "arrow_selector_tool-dark.green",
+        "cur": "arrow_selector_tool-dark.green",
+        "smes": "arrow_selector_tool-dark.green",
+        "cursor": "arrow_selector_tool-dark.green",
         "hs": "_code_hs-dark.purple",
         "lhs": "_code_hs-dark.orange",
         "cabal": "_code_hs-dark.darkblue",
@@ -248,10 +251,6 @@
         "apk": "apk_document-dark.green",
         "aab": "apk_document-dark.green",
         "kt": "_code_kotlin-fill-dark.purple",
-        "ani": "arrow_selector_tool-dark.pink",
-        "cur": "arrow_selector_tool-dark.pink",
-        "smes": "arrow_selector_tool-dark.pink",
-        "cursor": "arrow_selector_tool-dark.pink",
         "todo": "check_circle-dark.darkgrey",
         "do": "check_circle-dark.darkgrey",
         "ass": "subtitles-dark.darkgrey",
@@ -377,6 +376,7 @@
         "jsonl": "view_headline-dark.lightblue",
         "lock": "lock-dark.darkgrey",
         "url": "link-dark.darkgrey",
+        "note": "sticky_note_2-dark.darkgrey",
         "!ut": "downloading-dark.fg2",
         "crdownload": "downloading-dark.fg2",
         "opdownload": "downloading-dark.fg2",
@@ -596,8 +596,8 @@
         ".eslintignore-sync": "_code_eslint_off-dark.purple",
         "directive.js": "_code_angular-fill-dark.red",
         "directive.ts": "_code_angular-fill-dark.red",
-        "angular-cli.json": "_code_angular-fill-dark.darkgrey",
-        ".angular-cli.json": "_code_angular-fill-dark.darkgrey",
+        "angular-cli.json": "_code_angular-dark.darkgrey",
+        ".angular-cli.json": "_code_angular-dark.darkgrey",
         "bunfig.toml": "_code_bun-fill-dark.palegrey",
         ".bunfig.toml": "_code_bun-fill-dark.palegrey",
         "bun.lock": "_code_bun_lock-fill-dark.palegrey",
@@ -704,7 +704,6 @@
             "yaml": "_yaml-light.yellow",
             "yml": "_yaml-light.yellow",
             "php": "_code_php-fill-light.darkblue",
-            "note": "sticky_note_2-light.darkgrey",
             "bmap": "slab_serif-light.purple",
             "eot": "slab_serif-light.purple",
             "fnt": "slab_serif-light.purple",
@@ -781,6 +780,10 @@
             "tif": "image-light.green",
             "tiff": "image-light.green",
             "webp": "image-light.green",
+            "ani": "arrow_selector_tool-light.green",
+            "cur": "arrow_selector_tool-light.green",
+            "smes": "arrow_selector_tool-light.green",
+            "cursor": "arrow_selector_tool-light.green",
             "hs": "_code_hs-light.purple",
             "lhs": "_code_hs-light.orange",
             "cabal": "_code_hs-light.darkblue",
@@ -872,10 +875,6 @@
             "apk": "apk_document-light.green",
             "aab": "apk_document-light.green",
             "kt": "_code_kotlin-fill-light.purple",
-            "ani": "arrow_selector_tool-light.pink",
-            "cur": "arrow_selector_tool-light.pink",
-            "smes": "arrow_selector_tool-light.pink",
-            "cursor": "arrow_selector_tool-light.pink",
             "todo": "check_circle-light.darkgrey",
             "do": "check_circle-light.darkgrey",
             "ass": "subtitles-light.darkgrey",
@@ -1001,6 +1000,7 @@
             "jsonl": "view_headline-light.lightblue",
             "lock": "lock-light.darkgrey",
             "url": "link-light.darkgrey",
+            "note": "sticky_note_2-light.darkgrey",
             "!ut": "downloading-light.fg2",
             "crdownload": "downloading-light.fg2",
             "opdownload": "downloading-light.fg2",
@@ -1220,8 +1220,8 @@
             ".eslintignore-sync": "_code_eslint_off-light.purple",
             "directive.js": "_code_angular-fill-light.red",
             "directive.ts": "_code_angular-fill-light.red",
-            "angular-cli.json": "_code_angular-fill-light.darkgrey",
-            ".angular-cli.json": "_code_angular-fill-light.darkgrey",
+            "angular-cli.json": "_code_angular-light.darkgrey",
+            ".angular-cli.json": "_code_angular-light.darkgrey",
             "bunfig.toml": "_code_bun-fill-light.palegrey",
             ".bunfig.toml": "_code_bun-fill-light.palegrey",
             "bun.lock": "_code_bun_lock-fill-light.palegrey",
@@ -1342,9 +1342,6 @@
         "_code_php-fill-light.darkblue": {
             "iconPath": "./svgs/light/_code_php-fill.darkblue.svg"
         },
-        "sticky_note_2-light.darkgrey": {
-            "iconPath": "./svgs/light/sticky_note_2.darkgrey.svg"
-        },
         "slab_serif-light.purple": {
             "iconPath": "./svgs/light/slab_serif.purple.svg"
         },
@@ -1374,6 +1371,9 @@
         },
         "pages-light.green": {
             "iconPath": "./svgs/light/pages.green.svg"
+        },
+        "arrow_selector_tool-light.green": {
+            "iconPath": "./svgs/light/arrow_selector_tool.green.svg"
         },
         "_code_hs-light.purple": {
             "iconPath": "./svgs/light/_code_hs.purple.svg"
@@ -1464,9 +1464,6 @@
         },
         "_code_kotlin-fill-light.purple": {
             "iconPath": "./svgs/light/_code_kotlin-fill.purple.svg"
-        },
-        "arrow_selector_tool-light.pink": {
-            "iconPath": "./svgs/light/arrow_selector_tool.pink.svg"
         },
         "check_circle-light.darkgrey": {
             "iconPath": "./svgs/light/check_circle.darkgrey.svg"
@@ -1636,8 +1633,8 @@
         "_code_angular-fill-light.yellow": {
             "iconPath": "./svgs/light/_code_angular-fill.yellow.svg"
         },
-        "_code_angular-fill-light.darkgrey": {
-            "iconPath": "./svgs/light/_code_angular-fill.darkgrey.svg"
+        "_code_angular-light.darkgrey": {
+            "iconPath": "./svgs/light/_code_angular.darkgrey.svg"
         },
         "_code_bun-fill-light.palegrey": {
             "iconPath": "./svgs/light/_code_bun-fill.palegrey.svg"
@@ -1677,6 +1674,9 @@
         },
         "link-light.darkgrey": {
             "iconPath": "./svgs/light/link.darkgrey.svg"
+        },
+        "sticky_note_2-light.darkgrey": {
+            "iconPath": "./svgs/light/sticky_note_2.darkgrey.svg"
         },
         "downloading-light.fg2": {
             "iconPath": "./svgs/light/downloading.fg2.svg"
@@ -1774,9 +1774,6 @@
         "_code_php-fill-dark.darkblue": {
             "iconPath": "./svgs/dark/_code_php-fill.darkblue.svg"
         },
-        "sticky_note_2-dark.darkgrey": {
-            "iconPath": "./svgs/dark/sticky_note_2.darkgrey.svg"
-        },
         "slab_serif-dark.purple": {
             "iconPath": "./svgs/dark/slab_serif.purple.svg"
         },
@@ -1806,6 +1803,9 @@
         },
         "pages-dark.green": {
             "iconPath": "./svgs/dark/pages.green.svg"
+        },
+        "arrow_selector_tool-dark.green": {
+            "iconPath": "./svgs/dark/arrow_selector_tool.green.svg"
         },
         "_code_hs-dark.purple": {
             "iconPath": "./svgs/dark/_code_hs.purple.svg"
@@ -1896,9 +1896,6 @@
         },
         "_code_kotlin-fill-dark.purple": {
             "iconPath": "./svgs/dark/_code_kotlin-fill.purple.svg"
-        },
-        "arrow_selector_tool-dark.pink": {
-            "iconPath": "./svgs/dark/arrow_selector_tool.pink.svg"
         },
         "check_circle-dark.darkgrey": {
             "iconPath": "./svgs/dark/check_circle.darkgrey.svg"
@@ -2068,8 +2065,8 @@
         "_code_angular-fill-dark.yellow": {
             "iconPath": "./svgs/dark/_code_angular-fill.yellow.svg"
         },
-        "_code_angular-fill-dark.darkgrey": {
-            "iconPath": "./svgs/dark/_code_angular-fill.darkgrey.svg"
+        "_code_angular-dark.darkgrey": {
+            "iconPath": "./svgs/dark/_code_angular.darkgrey.svg"
         },
         "_code_bun-fill-dark.palegrey": {
             "iconPath": "./svgs/dark/_code_bun-fill.palegrey.svg"
@@ -2109,6 +2106,9 @@
         },
         "link-dark.darkgrey": {
             "iconPath": "./svgs/dark/link.darkgrey.svg"
+        },
+        "sticky_note_2-dark.darkgrey": {
+            "iconPath": "./svgs/dark/sticky_note_2.darkgrey.svg"
         },
         "downloading-dark.fg2": {
             "iconPath": "./svgs/dark/downloading.fg2.svg"
