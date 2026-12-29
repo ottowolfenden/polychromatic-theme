@@ -76,7 +76,8 @@
             "name": "Storage",
             "scope": "storage.type, storage.modifier, storage.control",
             "settings": {
-                "foreground": "#7248b9"
+                "foreground": "#7248b9",
+                "fontStyle": "normal"
             }
         },
         {
@@ -126,7 +127,7 @@
         },
         {
             "name": "Class",
-            "scope": "entity.name, entity.name.type.class, support.type, support.class, meta.use",
+            "scope": "entity.name.type.class, support.type, support.class, meta.use",
             "settings": {
                 "foreground": "#e2931d"
             }
@@ -175,7 +176,7 @@
         },
         {
             "name": "JSON key",
-            "scope": "meta.object-literal.key, meta.object-literal.key string, support.type.property-name.json",
+            "scope": "meta.object-literal.key string, support.type.property-name.json",
             "settings": {
                 "foreground": "#ea4335"
             }
@@ -184,7 +185,8 @@
             "name": "JSON constant",
             "scope": "constant.language.json",
             "settings": {
-                "foreground": "#4285f4"
+                "foreground": "#ff80ab",
+                "fontStyle": "italic"
             }
         },
         {
@@ -358,7 +360,26 @@
             "name": "C# type",
             "scope": "source.cs storage.type",
             "settings": {
-                "foreground": "#e2931d"
+                "foreground": "#7248b9",
+                "fontStyle": "normal"
+            }
+        },
+        {
+            "name": "C# keyword",
+            "scope": [
+                "keyword.operator.expression.await.cs",
+                "storage.modifier.async.cs",
+                "constant.language.null.cs",
+                "source.cs keyword.type",
+                "source.cs keyword.operator.expression",
+                "storage.type.accessor.get.cs",
+                "storage.type.accessor.set.cs",
+                "storage.type.accessor.init.cs",
+                "source.cs keyword.other.directive"
+            ],
+            "settings": {
+                "foreground": "#4285f4",
+                "fontStyle": "italic"
             }
         },
         {
@@ -379,7 +400,7 @@
             "name": "C# namespace",
             "scope": "source.cs entity.name.type.namespace",
             "settings": {
-                "foreground": "#505050"
+                "foreground": "#e2931d"
             }
         },
         {
@@ -421,7 +442,7 @@
             "name": "Blocks",
             "scope": "meta.block",
             "settings": {
-                "foreground": "#ea4335"
+                "foreground": "#505050"
             }
         },
         {
@@ -442,8 +463,8 @@
             "name": "Constant keywords",
             "scope": "constant.keyword",
             "settings": {
-                "foreground": "#4285f4",
-                "fontStyle": "italic"
+                "foreground": "#7248b9",
+                "fontStyle": "normal"
             }
         },
         {
@@ -649,8 +670,8 @@
                 "storage.type.js"
             ],
             "settings": {
-                "foreground": "#4285f4",
-                "fontStyle": "italic"
+                "foreground": "#7248b9",
+                "fontStyle": "normal"
             }
         },
         {
@@ -682,16 +703,6 @@
             }
         },
         {
-            "name": "JSON boolean",
-            "scope": [
-                "constant.language.json"
-            ],
-            "settings": {
-                "foreground": "#ff80ab",
-                "fontStyle": "italic"
-            }
-        },
-        {
             "name": "QML dots and colons",
             "scope": [
                 "source.qml"
@@ -712,7 +723,7 @@
         {
             "name": "QML property",
             "scope": [
-                "variable.other.property"
+                "variable.other.property source.qml"
             ],
             "settings": {
                 "foreground": "#505050"
@@ -908,6 +919,46 @@
             ],
             "settings": {
                 "foreground": "#f76d47"
+            }
+        },
+        {
+            "name": "TS keywords",
+            "scope": [
+                "keyword.operator.expression.import.ts",
+                "constant.language.null.ts",
+                "constant.language.undefined.ts",
+                "storage.modifier.ts",
+                "storage.modifier.async.ts",
+                "variable.language.this.js",
+                "keyword.operator.expression.instanceof.js",
+                "keyword.operator.expression.typeof.js",
+                "keyword.operator.new.js",
+                "constant.language.null.js"
+            ],
+            "settings": {
+                "foreground": "#4285f4",
+                "fontStyle": "italic"
+            }
+        },
+        {
+            "name": "TS =>",
+            "scope": [
+                "storage.type.function.arrow.ts",
+                "storage.type.function.arrow.js"
+            ],
+            "settings": {
+                "foreground": "#4285f4",
+                "fontStyle": "normal"
+            }
+        },
+        {
+            "name": "TS =>",
+            "scope": [
+                "storage.type.ts meta.method.declaration.ts"
+            ],
+            "settings": {
+                "foreground": "#4285f4",
+                "fontStyle": "normal"
             }
         }
     ],

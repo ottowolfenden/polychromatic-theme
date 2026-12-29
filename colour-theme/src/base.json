@@ -53,7 +53,7 @@
         {
             "name": "Storage",
             "scope": "storage.type, storage.modifier, storage.control",
-            "settings": { "foreground": "purple" }
+            "settings": { "foreground": "purple", "fontStyle": "normal" }
         },
         {
             "name": "Modules",
@@ -87,7 +87,7 @@
         },
         {
             "name": "Class",
-            "scope": "entity.name, entity.name.type.class, support.type, support.class, meta.use",
+            "scope": "entity.name.type.class, support.type, support.class, meta.use",
             "settings": { "foreground": "yellow" }
         },
         {
@@ -122,13 +122,13 @@
         },
         {
             "name": "JSON key",
-            "scope": "meta.object-literal.key, meta.object-literal.key string, support.type.property-name.json",
+            "scope": "meta.object-literal.key string, support.type.property-name.json",
             "settings": { "foreground": "red" }
         },
         {
             "name": "JSON constant",
             "scope": "constant.language.json",
-            "settings": { "foreground": "lightblue" }
+            "settings": { "foreground": "pink", "fontStyle": "italic" }
         },
         {
             "name": "CSS class",
@@ -251,7 +251,22 @@
         {
             "name": "C# type",
             "scope": "source.cs storage.type",
-            "settings": { "foreground": "yellow" }
+            "settings": { "foreground": "purple", "fontStyle": "normal" }
+        },
+        {
+            "name": "C# keyword",
+            "scope": [
+                "keyword.operator.expression.await.cs",
+                "storage.modifier.async.cs",
+                "constant.language.null.cs",
+                "source.cs keyword.type",
+                "source.cs keyword.operator.expression",
+                "storage.type.accessor.get.cs",
+                "storage.type.accessor.set.cs",
+                "storage.type.accessor.init.cs",
+                "source.cs keyword.other.directive"
+            ],
+            "settings": { "foreground": "lightblue", "fontStyle": "italic" }
         },
         {
             "name": "C# return type",
@@ -266,7 +281,7 @@
         {
             "name": "C# namespace",
             "scope": "source.cs entity.name.type.namespace",
-            "settings": { "foreground": "fg1" }
+            "settings": { "foreground": "yellow" }
         },
         {
             "name": "JSX Text",
@@ -296,7 +311,7 @@
         {
             "name": "Blocks",
             "scope": "meta.block",
-            "settings": { "foreground": "red" }
+            "settings": { "foreground": "fg1" }
         },
         {
             "name": "Function Call",
@@ -311,7 +326,7 @@
         {
             "name": "Constant keywords",
             "scope": "constant.keyword",
-            "settings": { "foreground": "lightblue", "fontStyle": "italic" }
+            "settings": { "foreground": "purple", "fontStyle": "normal" }
         },
         {
             "name": "Entity name",
@@ -441,7 +456,7 @@
         {
             "name": "JS storage type",
             "scope": ["storage.type.js"],
-            "settings": { "foreground": "lightblue", "fontStyle": "italic" }
+            "settings": { "foreground": "purple", "fontStyle": "normal" }
         },
         {
             "name": "JS arrow function",
@@ -459,11 +474,6 @@
             "settings": { "foreground": "lightblue", "fontStyle": "italic" }
         },
         {
-            "name": "JSON boolean",
-            "scope": ["constant.language.json"],
-            "settings": { "foreground": "pink", "fontStyle": "italic" }
-        },
-        {
             "name": "QML dots and colons",
             "scope": ["source.qml"],
             "settings": { "foreground": "lightblue" }
@@ -475,7 +485,7 @@
         },
         {
             "name": "QML property",
-            "scope": ["variable.other.property"],
+            "scope": ["variable.other.property source.qml"],
             "settings": { "foreground": "fg1" }
         },
         {
@@ -585,6 +595,32 @@
             "name": "Units",
             "scope": ["keyword.other.unit"],
             "settings": { "foreground": "orange" }
+        },
+        {
+            "name": "TS keywords",
+            "scope": [
+                "keyword.operator.expression.import.ts",
+                "constant.language.null.ts",
+                "constant.language.undefined.ts",
+                "storage.modifier.ts",
+                "storage.modifier.async.ts",
+                "variable.language.this.js",
+                "keyword.operator.expression.instanceof.js",
+                "keyword.operator.expression.typeof.js",
+                "keyword.operator.new.js",
+                "constant.language.null.js"
+            ],
+            "settings": { "foreground": "lightblue", "fontStyle": "italic" }
+        },
+        {
+            "name": "TS =>",
+            "scope": ["storage.type.function.arrow.ts", "storage.type.function.arrow.js"],
+            "settings": { "foreground": "lightblue", "fontStyle": "normal" }
+        },
+        {
+            "name": "TS =>",
+            "scope": ["storage.type.ts meta.method.declaration.ts"],
+            "settings": { "foreground": "lightblue", "fontStyle": "normal" }
         }
     ],
     "colors": {
