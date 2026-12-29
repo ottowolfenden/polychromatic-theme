@@ -14,7 +14,11 @@
                     "name": "GitHub Release",
                     "if": "startsWith(github.ref, 'refs/tags/')",
                     "uses": "softprops/action-gh-release@v3",
-                    "with": { "generate_release_notes": true, "files": "*.vsix" }
+                    "with": {
+                        "generate_release_notes": true,
+                        "files": "*.vsix",
+                        "fail_on_unmatched_files": true
+                    }
                 }
             ]
         }
