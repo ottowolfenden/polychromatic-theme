@@ -6,7 +6,7 @@ fonts=(material-symbols-extended-24px.ttf material-symbols-extended-24px-fill.tt
 msegithub="https://raw.githubusercontent.com/ottowolfenden/material-symbols-extended/refs/heads/main/"
 json="ligature-codepoints.json"
 
-(cd ../src && npx tsc)
+(cd ../src && npx --silent tsc)
 
 curl -fsSL "$msegithub/$json" -o "../src/$json" &&
 printf 'fetched %s\n' "$json"

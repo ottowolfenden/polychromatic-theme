@@ -2,20 +2,22 @@
 
 cd "$(dirname "${BASH_SOURCE[0]}")"/.. || exit
 
-for arg do
+[[ $# -eq 0 ]] && set -- c f p
+
+for arg in "$@"; do
     case "$arg" in
-        colour|c) (
+        colour|c) printf 'building colour theme\n'; (
             cd colour-theme/src &&
-            npx tsc &&
+            npx --silent tsc &&
             node generator.mjs
         ) ;;
 
-        file|f) (
+        file|f) printf 'building file icon theme\n'; (
             cd file-icon-theme/src &&
             ./fetch-svgs.sh &&
-            npx tsc && {
+            npx --silent tsc && {
                 node validate.mjs || exit 1
-                rm -rf ../dist/svgs ../dist/previews
+                rm -rf ../dist/{svgs,previews}
                 mkdir -p ../dist/svgs/{dark,light,dark-mono,light-mono} ../dist/previews
                 node generate-svgs.mjs
                 node generator.mjs
@@ -29,9 +31,9 @@ for arg do
             }
         ) ;;
 
-        product|p) (
+        product|p) printf 'building product icon theme\n'; (
             cd product-icon-theme/src &&
-            npx tsc &&
+            npx --silent tsc &&
             ./fetch-fonts.sh &&
             node generator.mjs
         ) ;;
