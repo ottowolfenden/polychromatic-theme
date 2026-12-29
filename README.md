@@ -33,11 +33,6 @@ Polychromatic Theme is supported on the web version of VS Code ([vscode.dev](htt
 
 <!-- end githubonly -->
 
-## Applying the theme
-On first install, the themes should be set automatically, but if this fails, launch the command palette with Ctrl + Shift + P and search for "Polychromatic Theme: Apply Theme Settings". It is recommended to use this command because it also fixes bracket colours in bash and makes other changes which won't be applied if setting themes individually.
-
-To set each theme individually, click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme" and select a theme.
-
 ## Screenshots
 The screenshots below are examples of the light and dark colour theme applied with the colour file icon theme and product icon theme (UI is scaled up in the screenshots).
 
@@ -47,15 +42,17 @@ The screenshots below are examples of the light and dark colour theme applied wi
 ![csharp in dark theme](assets/screenshots/2-dark.png)
 ![csharp in light theme](assets/screenshots/2-light.png)
 
-![latex in dark theme](assets/screenshots/3-dark.png)
-![latex in light theme](assets/screenshots/3-light.png)
-
-## File icon theme previews
-Below are previews of the icons included in the light and dark file icon theme (non-mono versions).
+## File icon theme preview
+Below are previews of the icons included in the light and dark file icon theme (non-mono versions). Refer to [icon-defs.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/file-icon-theme/src/icon-defs.json) for how icons are mapped to filenames, file extensions and language IDs.
 
 ![file icons preview in dark theme](file-icon-theme/dist/previews/dark.png)
 
 ![file icons preview in light theme](file-icon-theme/dist/previews/light.png)
+
+## Applying the theme
+On first install, the themes should be set automatically, but if this fails, launch the command palette with Ctrl + Shift + P and search for "Polychromatic Theme: Apply Theme Settings". It is recommended to use this command because it also fixes bracket colours in bash and makes other changes which won't be applied if setting themes individually.
+
+To set each theme individually, click Settings in the bottom left corner, then Themes, then "Color Theme", "File Icon Theme" or "Product Icon Theme" and select a theme.
 
 ## Themes provided
 The full list of themes provided by this extension and the settings values are below. A colour theme sets the colours of the interface and colours of code in the editor. A file icon theme sets the icons representing different files in editor tabs and the explorer, such as the TypeScript icon and the JSON icon. A product icon theme sets the icons in the interface, such as the settings icon in the activity bar and the run button. You can set all or just one of these as described above. Both file icon themes also have light and dark variants, which switch automatically based on whether the colour theme applied is light or dark.
