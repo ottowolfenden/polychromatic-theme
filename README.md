@@ -50,6 +50,13 @@ The screenshots below are examples of the light and dark colour theme applied wi
 ![latex in dark theme](assets/screenshots/3-dark.png)
 ![latex in light theme](assets/screenshots/3-light.png)
 
+## File icon theme previews
+Below are previews of the icons included in the light and dark file icon theme (non-mono versions).
+
+![file icons preview in dark theme](file-icon-theme/dist/previews/dark.png)
+
+![file icons preview in light theme](file-icon-theme/dist/previews/light.png)
+
 ## Themes provided
 The full list of themes provided by this extension and the settings values are below. A colour theme sets the colours of the interface and colours of code in the editor. A file icon theme sets the icons representing different files in editor tabs and the explorer, such as the TypeScript icon and the JSON icon. A product icon theme sets the icons in the interface, such as the settings icon in the activity bar and the run button. You can set all or just one of these as described above. Both file icon themes also have light and dark variants, which switch automatically based on whether the colour theme applied is light or dark.
 - Color Themes
@@ -60,13 +67,6 @@ The full list of themes provided by this extension and the settings values are b
     - Polychromatic File Icon Theme Monochrome (`polychromatic-file-icon-theme-mono`)
 - Product Icon Themes
     - Polychromatic Product Icon Theme (`polychromatic-product-icon-theme`)
-
-## File icon theme previews
-Below are previews of the icons included in the light and dark file icon theme (non-mono versions).
-
-![file icons preview in dark theme](file-icon-theme/dist/previews/dark.png)
-
-![file icons preview in light theme](file-icon-theme/dist/previews/light.png)
 
 ## Notes
 - The UI font in the screenshots is Google Sans Flex. It isn't possible to set the UI font via a theme or extension without modifying the VS Code installation and triggering a warning, so I haven't implemented that. To set the font on Linux simply download and install the font ([Google Fonts](https://fonts.google.com/specimen/Google+Sans+Flex?preview.script=Latn)) then run the following command (this works if you aren't using GNOME but `gsettings` must be installed).
