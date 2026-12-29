@@ -3,6 +3,7 @@
 cd "$(dirname "${BASH_SOURCE[0]}")"/.. || exit
 
 [[ $# -eq 0 ]] && set -- c f p
+[[ $# -eq 1  && $1 == "cancel" ]] && { printf 'cancelled\n'; exit; }
 
 for arg in "$@"; do
     case "$arg" in
@@ -16,12 +17,11 @@ for arg in "$@"; do
             cd file-icon-theme/src &&
             ./fetch-svgs.sh &&
             npx --silent tsc && {
-                node validate.mjs || exit 1
+                node validate.mjs || exit
                 rm -rf ../dist/svgs ../../assets/previews
                 mkdir -p ../dist/svgs/{dark,light,dark-mono,light-mono} ../../assets/previews
                 node generate-svgs.mjs
                 node generator.mjs
-                ./generate-test-files.sh
                 node generate-previews.mjs
             }
         ) ;;

@@ -74,8 +74,7 @@
     "scripts": {
         "build": "npm-scripts/build.sh",
         "package": "npm-scripts/package.sh",
-        "release": "npm-scripts/release.sh",
-        "update": "npm-scripts/update.sh"
+        "release": "npm-scripts/release.sh"
     },
     "allowScripts": {
         "@vscode/vsce-sign@2.1.1": true,

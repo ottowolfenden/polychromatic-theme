@@ -5,28 +5,21 @@
             "label": "Build themes",
             "type": "process",
             "command": "bash",
-            "args": ["-c", "npm run build ${input:build}"],
+            "args": ["-c", "npm run --silent build -- ${input:build}"],
             "problemMatcher": []
         },
         {
             "label": "Package to VSIX",
             "type": "process",
             "command": "bash",
-            "args": ["-c", "npm run package"],
+            "args": ["-c", "npm run --silent package"],
             "problemMatcher": []
         },
         {
             "label": "Publish release",
             "type": "process",
             "command": "bash",
-            "args": ["-c", "npm run release -- ${input:release}"],
-            "problemMatcher": []
-        },
-        {
-            "label": "Update source fonts and SVGs",
-            "type": "process",
-            "command": "bash",
-            "args": ["-c", "npm run update -- ${input:fetch}"],
+            "args": ["-c", "npm run --silent release -- ${input:release}"],
             "problemMatcher": []
         }
     ],
@@ -36,8 +29,6 @@
             "type": "command",
             "command": "extension.commandvariable.pickStringRemember",
             "args": {
-                "description": "",
-                "key": "build",
                 "multiPick": true,
                 "separator": " ",
                 "options": [
@@ -45,22 +36,7 @@
                     { "label": "File icon theme", "value": "file" },
                     { "label": "Product icon theme", "value": "product" }
                 ],
-                "default": ""
-            }
-        },
-        {
-            "id": "fetch",
-            "type": "command",
-            "command": "extension.commandvariable.pickStringRemember",
-            "args": {
-                "description": "",
-                "key": "fetch",
-                "multiPick": true,
-                "separator": " ",
-                "options": [
-                    { "label": "Fetch base Material Symbols SVGs", "value": "--fetch-base" }
-                ],
-                "default": ""
+                "default": "cancel"
             }
         },
         {
@@ -68,15 +44,13 @@
             "type": "command",
             "command": "extension.commandvariable.pickStringRemember",
             "args": {
-                "description": "",
-                "key": "release",
                 "separator": " ",
                 "options": [
                     { "label": "Patch", "value": "patch" },
                     { "label": "Minor", "value": "minor" },
                     { "label": "Major", "value": "major" }
                 ],
-                "default": ""
+                "default": "cancel"
             }
         }
     ]
