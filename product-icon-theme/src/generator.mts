@@ -1,5 +1,5 @@
 import fs from "fs";
-import productIconTheme from "../dist/product-icon-theme.json" with { type: "json" };
+import base from "./base.json" with { type: "json" };
 import codiconMapping from "./codicon-mapping.json" with { type: "json" };
 import codiconAliases from "./codicon-aliases.json" with { type: "json" };
 import { iconToChar } from "../../defs.mjs";
@@ -7,22 +7,18 @@ import { iconToChar } from "../../defs.mjs";
 const getAliases = (name: string) =>
     name in codiconAliases ? codiconAliases[name as keyof typeof codiconAliases] : [];
 
-const getIconDef = (id: string) =>
-    id in productIconTheme.iconDefinitions
-        ? productIconTheme.iconDefinitions[id as keyof typeof productIconTheme.iconDefinitions]
-        : {};
-
-productIconTheme.iconDefinitions = Object.fromEntries(
+const iconDefinitions = Object.fromEntries(
     Object.entries(codiconMapping).flatMap(([codicon, icon]) =>
         [...getAliases(codicon), codicon].map(id => {
             if (!icon) return [];
             const fontId = icon.startsWith("fill:") ? "fill" : "normal";
             const def = { fontCharacter: iconToChar(icon), fontId };
-            if (JSON.stringify(getIconDef(id)) !== JSON.stringify(def))
-                console.log(`${id} <- ${icon} (${fontId})`);
             return [id, def];
         })
     )
 );
 
-fs.writeFileSync("../dist/product-icon-theme.json", JSON.stringify(productIconTheme));
+fs.writeFileSync(
+    "../dist/product-icon-theme.json",
+    JSON.stringify({ ...base, iconDefinitions })
+);

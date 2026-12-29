@@ -1,0 +1,22 @@
+{
+    "id": "polychromatic-product-icon-theme",
+    "label": "Polychromatic Product Icon Theme",
+    "fonts": [
+        {
+            "id": "normal",
+            "src": [
+                { "path": "./material-symbols-extended-24px.woff2", "format": "truetype" }
+            ],
+            "weight": "normal",
+            "style": "normal"
+        },
+        {
+            "id": "fill",
+            "src": [
+                { "path": "./material-symbols-extended-24px-fill.woff2", "format": "truetype" }
+            ],
+            "weight": "normal",
+            "style": "normal"
+        }
+    ]
+}
