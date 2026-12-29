@@ -3381,6 +3381,10 @@
         "cmake-tools-build": {
             "fontCharacter": "\\e869",
             "fontId": "normal"
+        },
+        "latex-workshop-activity-bar": {
+            "fontCharacter": "\\10ff54",
+            "fontId": "normal"
         }
     }
 }

@@ -754,5 +754,6 @@
     "cmake-tools-cmake-view-2": "_code_cmake",
     "cmake-tools-clean-configure": "delete_sweep",
     "cmake-tools-configure": "file_export",
-    "cmake-tools-build": "tools_wrench"
+    "cmake-tools-build": "tools_wrench",
+    "latex-workshop-activity-bar": "_tex_alt"
 }
