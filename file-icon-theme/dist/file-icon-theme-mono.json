@@ -465,7 +465,6 @@
         "jsonl": "view_headline-dark.lightblue"
     },
     "fileNames": {
-        ".prettierrc": "data_object-dark.lightblue",
         ".jscsrc": "data_object-dark.lightblue",
         ".jshintrc": "data_object-dark.lightblue",
         "composer.lock": "data_object-dark.lightblue",
@@ -520,8 +519,6 @@
         ".gitignore": "_git_branch_off-dark.pink",
         ".stylelintignore": "block-dark.darkgrey",
         ".stylelintignore-sync": "block-dark.darkgrey",
-        ".prettierignore": "block-dark.darkgrey",
-        ".prettierignore-sync": "block-dark.darkgrey",
         ".jshintignore": "block-dark.darkgrey",
         ".jshintignore-sync": "block-dark.darkgrey",
         ".buildignore": "block-dark.darkgrey",
@@ -626,6 +623,26 @@
         "yarn.config.mjs": "_yarn_ball-dark.lightblue",
         "yarn.config.ts": "_yarn_ball-dark.lightblue",
         "yarn.lock": "_yarn_ball_lock-dark.lightblue",
+        ".prettierrc": "local_parking-dark.purple",
+        ".prettierrc.json": "local_parking-dark.purple",
+        ".prettierrc.json5": "local_parking-dark.purple",
+        ".prettierrc.toml": "local_parking-dark.purple",
+        ".prettierrc.js": "local_parking-dark.purple",
+        ".prettierrc.mjs": "local_parking-dark.purple",
+        ".prettierrc.cjs": "local_parking-dark.purple",
+        ".prettierrc.ts": "local_parking-dark.purple",
+        ".prettierrc.mts": "local_parking-dark.purple",
+        ".prettierrc.cts": "local_parking-dark.purple",
+        ".prettierrc.yml": "local_parking-dark.purple",
+        ".prettierrc.yaml": "local_parking-dark.purple",
+        "prettier.config.js": "local_parking-dark.purple",
+        "prettier.config.mjs": "local_parking-dark.purple",
+        "prettier.config.cjs": "local_parking-dark.purple",
+        "prettier.config.ts": "local_parking-dark.purple",
+        "prettier.config.mts": "local_parking-dark.purple",
+        "prettier.config.cts": "local_parking-dark.purple",
+        ".prettierignore": "_local_parking_off-dark.purple",
+        ".prettierignore-sync": "_local_parking_off-dark.purple",
         "copilot-instructions.md": "smart_toy-dark.orange",
         "AGENTS.md": "smart_toy-dark.orange",
         "CLAUDE.md": "smart_toy-dark.orange",
@@ -1099,7 +1116,6 @@
             "jsonl": "view_headline-light.lightblue"
         },
         "fileNames": {
-            ".prettierrc": "data_object-light.lightblue",
             ".jscsrc": "data_object-light.lightblue",
             ".jshintrc": "data_object-light.lightblue",
             "composer.lock": "data_object-light.lightblue",
@@ -1154,8 +1170,6 @@
             ".gitignore": "_git_branch_off-light.pink",
             ".stylelintignore": "block-light.darkgrey",
             ".stylelintignore-sync": "block-light.darkgrey",
-            ".prettierignore": "block-light.darkgrey",
-            ".prettierignore-sync": "block-light.darkgrey",
             ".jshintignore": "block-light.darkgrey",
             ".jshintignore-sync": "block-light.darkgrey",
             ".buildignore": "block-light.darkgrey",
@@ -1260,6 +1274,26 @@
             "yarn.config.mjs": "_yarn_ball-light.lightblue",
             "yarn.config.ts": "_yarn_ball-light.lightblue",
             "yarn.lock": "_yarn_ball_lock-light.lightblue",
+            ".prettierrc": "local_parking-light.purple",
+            ".prettierrc.json": "local_parking-light.purple",
+            ".prettierrc.json5": "local_parking-light.purple",
+            ".prettierrc.toml": "local_parking-light.purple",
+            ".prettierrc.js": "local_parking-light.purple",
+            ".prettierrc.mjs": "local_parking-light.purple",
+            ".prettierrc.cjs": "local_parking-light.purple",
+            ".prettierrc.ts": "local_parking-light.purple",
+            ".prettierrc.mts": "local_parking-light.purple",
+            ".prettierrc.cts": "local_parking-light.purple",
+            ".prettierrc.yml": "local_parking-light.purple",
+            ".prettierrc.yaml": "local_parking-light.purple",
+            "prettier.config.js": "local_parking-light.purple",
+            "prettier.config.mjs": "local_parking-light.purple",
+            "prettier.config.cjs": "local_parking-light.purple",
+            "prettier.config.ts": "local_parking-light.purple",
+            "prettier.config.mts": "local_parking-light.purple",
+            "prettier.config.cts": "local_parking-light.purple",
+            ".prettierignore": "_local_parking_off-light.purple",
+            ".prettierignore-sync": "_local_parking_off-light.purple",
             "copilot-instructions.md": "smart_toy-light.orange",
             "AGENTS.md": "smart_toy-light.orange",
             "CLAUDE.md": "smart_toy-light.orange",
@@ -1676,6 +1710,12 @@
         },
         "_yarn_ball_lock-light.lightblue": {
             "iconPath": "./svgs/light-mono/_yarn_ball_lock.lightblue.svg"
+        },
+        "local_parking-light.purple": {
+            "iconPath": "./svgs/light-mono/local_parking.purple.svg"
+        },
+        "_local_parking_off-light.purple": {
+            "iconPath": "./svgs/light-mono/_local_parking_off.purple.svg"
         },
         "smart_toy-light.orange": {
             "iconPath": "./svgs/light-mono/smart_toy.orange.svg"
@@ -2108,6 +2148,12 @@
         },
         "_yarn_ball_lock-dark.lightblue": {
             "iconPath": "./svgs/dark-mono/_yarn_ball_lock.lightblue.svg"
+        },
+        "local_parking-dark.purple": {
+            "iconPath": "./svgs/dark-mono/local_parking.purple.svg"
+        },
+        "_local_parking_off-dark.purple": {
+            "iconPath": "./svgs/dark-mono/_local_parking_off.purple.svg"
         },
         "smart_toy-dark.orange": {
             "iconPath": "./svgs/dark-mono/smart_toy.orange.svg"

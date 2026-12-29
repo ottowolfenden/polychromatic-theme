@@ -18,13 +18,7 @@
         "svg": "data_object",
         "colour": "lightblue",
         "match": {
-            "fileNames": [
-                ".prettierrc",
-                ".jscsrc",
-                ".jshintrc",
-                "composer.lock",
-                ".jsbeautifyrc"
-            ],
+            "fileNames": [".jscsrc", ".jshintrc", "composer.lock", ".jsbeautifyrc"],
             "fileExtensions": ["json", "jsonc", "json5", "json1", "ndjson"],
             "languageIds": ["json", "jsonc"]
         }
@@ -706,8 +700,6 @@
             "fileNames": [
                 ".stylelintignore",
                 ".stylelintignore-sync",
-                ".prettierignore",
-                ".prettierignore-sync",
                 ".jshintignore",
                 ".jshintignore-sync",
                 ".buildignore",
@@ -1099,6 +1091,37 @@
         "svg": "_yarn_ball_lock",
         "colour": "lightblue",
         "match": { "fileNames": ["yarn.lock"] }
+    },
+    {
+        "svg": "local_parking",
+        "colour": "purple",
+        "match": {
+            "fileNames": [
+                ".prettierrc",
+                ".prettierrc.json",
+                ".prettierrc.json5",
+                ".prettierrc.toml",
+                ".prettierrc.js",
+                ".prettierrc.mjs",
+                ".prettierrc.cjs",
+                ".prettierrc.ts",
+                ".prettierrc.mts",
+                ".prettierrc.cts",
+                ".prettierrc.yml",
+                ".prettierrc.yaml",
+                "prettier.config.js",
+                "prettier.config.mjs",
+                "prettier.config.cjs",
+                "prettier.config.ts",
+                "prettier.config.mts",
+                "prettier.config.cts"
+            ]
+        }
+    },
+    {
+        "svg": "_local_parking_off",
+        "colour": "purple",
+        "match": { "fileNames": [".prettierignore", ".prettierignore-sync"] }
     },
     {
         "svg": "smart_toy",
