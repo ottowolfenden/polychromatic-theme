@@ -1871,19 +1871,23 @@
             "fontId": "normal"
         },
         "extensions-remote": {
-            "fontCharacter": "\\e1e2",
+            "fontCharacter": "\\10ff27",
             "fontId": "normal"
         },
         "remote": {
-            "fontCharacter": "\\e1e2",
+            "fontCharacter": "\\10ff27",
+            "fontId": "normal"
+        },
+        "remote-compact": {
+            "fontCharacter": "\\10ff27",
             "fontId": "normal"
         },
         "remote-explorer-view-icon": {
-            "fontCharacter": "\\f3db",
+            "fontCharacter": "\\10ff28",
             "fontId": "normal"
         },
         "remote-explorer": {
-            "fontCharacter": "\\f3db",
+            "fontCharacter": "\\10ff28",
             "fontId": "normal"
         },
         "diff-remove": {
@@ -3134,10 +3138,6 @@
             "fontCharacter": "\\e5d5",
             "fontId": "normal"
         },
-        "remote-compact": {
-            "fontCharacter": "\\e1e2",
-            "fontId": "normal"
-        },
         "remove-small": {
             "fontCharacter": "\\e15b",
             "fontId": "normal"
@@ -3215,7 +3215,7 @@
             "fontId": "normal"
         },
         "send-to-remote-agent": {
-            "fontCharacter": "\\f521",
+            "fontCharacter": "\\10ff29",
             "fontId": "normal"
         },
         "session-in-progress-compact": {
