@@ -1,6 +1,8 @@
 node_modules
-*.vsix
-old*.json
+dist
 file-icon-theme/src/svgs
 file-icon-theme/src/test
+
+*.vsix
+old*.json
 **/*.mjs
