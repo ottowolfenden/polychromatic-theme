@@ -1,15 +1,16 @@
 import { readdir, readFile, writeFile } from "fs/promises";
 import { DOMParser, XMLSerializer } from "@xmldom/xmldom";
 import { colours, modes, allIconDefs } from "../../defs.mjs";
+import sharp from "sharp";
 
 const cols = 15;
 const size = 24;
 const gap = 16;
 const padding = 16;
+const outDir = "../../assets/previews";
 
 await Promise.all(
     modes.map(async mode => {
-        const outName = `${mode}.svg`;
         const files = (await readdir(`../dist/svgs/${mode}`)).sort((a, b) => {
             const [indexA, indexB] = [a, b]
                 .map(s => s.split("."))
@@ -51,10 +52,10 @@ await Promise.all(
             })
         );
 
-        await writeFile(
-            `../../assets/previews/${outName}`,
-            new XMLSerializer().serializeToString(doc)
-        );
-        console.log(`generated previews/${outName}`);
+        await writeFile(`${outDir}/${mode}.svg`, new XMLSerializer().serializeToString(doc));
+        await sharp(`${outDir}/${mode}.svg`, { density: 400 })
+            .webp()
+            .toFile(`${outDir}/${mode}.webp`);
+        console.log(`generated ${mode} file icon theme preview`);
     })
 );

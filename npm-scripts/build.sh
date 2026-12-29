@@ -22,12 +22,7 @@ for arg in "$@"; do
                 node generate-svgs.mjs
                 node generator.mjs
                 ./generate-test-files.sh
-                node generate-previews.mjs &&
-                for f in ../../assets/previews/*.svg; do
-                    base="$(basename "${f%.svg}")"
-                    magick -density 600 "$f" "../../assets/previews/$base.png" &&
-                    printf 'converted previews/%s.svg to previews/%s.png\n' "$base" "$base"
-                done
+                node generate-previews.mjs
             }
         ) ;;
 
