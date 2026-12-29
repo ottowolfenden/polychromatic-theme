@@ -30,9 +30,47 @@
         }
     },
     {
-        "svg": "view_headline",
-        "colour": "lightblue",
-        "match": { "languageIds": ["jsonl"], "fileExtensions": ["jsonl"] }
+        "svg": "_code_css-fill",
+        "colour": "purple",
+        "match": { "fileExtensions": ["css"], "languageIds": ["css"] }
+    },
+    {
+        "svg": "_code_js-fill",
+        "colour": "yellow",
+        "match": {
+            "fileExtensions": ["esx", "js", "cjs", "mjs"],
+            "languageIds": ["javascript"]
+        }
+    },
+    {
+        "svg": "_code_js_map-fill",
+        "colour": "yellow",
+        "match": { "fileExtensions": ["js.map", "mjs.map"] }
+    },
+    {
+        "svg": "_atom",
+        "colour": "yellow",
+        "match": { "fileExtensions": ["jsx"], "languageIds": ["javascriptreact"] }
+    },
+    {
+        "svg": "_code_ts-fill",
+        "colour": "darkblue",
+        "match": { "fileExtensions": ["ts"], "languageIds": ["typescript"] }
+    },
+    {
+        "svg": "_code_ts",
+        "colour": "darkblue",
+        "match": { "fileExtensions": ["d.ts", "spec.ts"] }
+    },
+    {
+        "svg": "_code_ts_config",
+        "colour": "darkgrey",
+        "match": { "fileNames": ["tsconfig.json"] }
+    },
+    {
+        "svg": "_atom",
+        "colour": "darkblue",
+        "match": { "fileExtensions": ["tsx"], "languageIds": ["typescriptreact"] }
     },
     {
         "svg": "_code_html",
@@ -76,6 +114,177 @@
         }
     },
     {
+        "svg": "_code_c",
+        "colour": "darkblue",
+        "match": { "fileExtensions": ["c", "h"], "languageIds": ["c"] }
+    },
+    {
+        "svg": "_c_plus_plus",
+        "colour": "darkblue",
+        "match": {
+            "fileExtensions": ["cpp", "c++", "cc", "cxx", "mm"],
+            "languageIds": ["cpp", "objective-cpp"]
+        }
+    },
+    {
+        "svg": "_c_plus_plus",
+        "colour": "purple",
+        "match": { "fileExtensions": ["hh", "hpp", "h++", "hxx"] }
+    },
+    {
+        "svg": "_c_plus_plus",
+        "colour": "green",
+        "match": { "languageIds": ["cuda-cpp"] }
+    },
+    {
+        "svg": "_code_csharp-fill",
+        "colour": "purple",
+        "match": { "fileExtensions": ["cs", "csx"], "languageIds": ["csharp"] }
+    },
+    {
+        "svg": "_code_csharp",
+        "colour": "darkgrey",
+        "match": { "fileExtensions": ["csproj"] }
+    },
+    {
+        "svg": "_code_csharp_blazor",
+        "colour": "orange",
+        "match": {
+            "fileExtensions": ["cshtml", "razor", "vbhtml"],
+            "languageIds": ["razor", "aspnetcorerazor"]
+        }
+    },
+    {
+        "svg": "_object_package",
+        "colour": "lightblue",
+        "match": { "fileNames": ["package.json"] }
+    },
+    {
+        "svg": "_spreadsheet",
+        "colour": "green",
+        "match": { "fileExtensions": ["numbers", "gnumeric", "xls", "xlsm", "xlsx"] }
+    },
+    {
+        "svg": "table",
+        "colour": "green",
+        "match": { "fileExtensions": ["tsv", "csv"] }
+    },
+    {
+        "svg": "database",
+        "colour": "yellow",
+        "match": {
+            "fileExtensions": ["sql", "sqlite", "accdb", "db", "mdb", "pdb"],
+            "languageIds": ["sql"]
+        }
+    },
+    {
+        "svg": "_code_vb",
+        "colour": "darkblue",
+        "match": { "fileExtensions": ["vb"], "languageIds": ["vb"] }
+    },
+    {
+        "svg": "_toml",
+        "colour": "red",
+        "match": { "fileExtensions": ["toml"], "languageIds": ["toml"] }
+    },
+    {
+        "svg": "_yaml",
+        "colour": "yellow",
+        "match": { "fileExtensions": ["yaml", "yml"], "languageIds": ["yaml"] }
+    },
+    {
+        "svg": "_code_php-fill",
+        "colour": "darkblue",
+        "match": { "fileExtensions": ["php"], "languageIds": ["php"] }
+    },
+    {
+        "svg": "sticky_note_2",
+        "colour": "darkgrey",
+        "match": { "fileExtensions": ["note"] }
+    },
+    {
+        "svg": "slab_serif",
+        "colour": "purple",
+        "match": {
+            "fileExtensions": [
+                "bmap",
+                "eot",
+                "fnt",
+                "font",
+                "fonts",
+                "mrf",
+                "ntf",
+                "odttf",
+                "otf",
+                "sui",
+                "suit",
+                "ttc",
+                "ttf",
+                "woff",
+                "woff2"
+            ]
+        }
+    },
+    {
+        "svg": "description",
+        "colour": "red",
+        "match": { "fileExtensions": ["pdf"] }
+    },
+    {
+        "svg": "description",
+        "colour": "darkblue",
+        "match": { "fileExtensions": ["doc", "docx", "rtf"] }
+    },
+    {
+        "svg": "_code_go",
+        "colour": "darkblue",
+        "match": { "fileExtensions": ["go"], "languageIds": ["go"] }
+    },
+    {
+        "svg": "movie",
+        "colour": "pink",
+        "match": {
+            "fileExtensions": [
+                "avi",
+                "flv",
+                "m2v",
+                "m4v",
+                "mkv",
+                "mov",
+                "mp2",
+                "mp4",
+                "mpe",
+                "mpeg",
+                "mpg",
+                "mpv",
+                "ogg",
+                "ogv",
+                "qt",
+                "rm",
+                "rmvb",
+                "vob",
+                "webm",
+                "wmv",
+                "yuv"
+            ]
+        }
+    },
+    {
+        "svg": "music_note",
+        "colour": "pink",
+        "match": { "fileExtensions": ["aiff", "flac", "m4a", "mp3", "wma"] }
+    },
+    {
+        "svg": "gif_box",
+        "colour": "green",
+        "match": { "fileExtensions": ["gif", "gifv"] }
+    },
+    {
+        "svg": "_vector_box",
+        "colour": "green",
+        "match": { "fileExtensions": ["svg", "eps"] }
+    },
+    {
         "svg": "image",
         "colour": "green",
         "match": {
@@ -110,185 +319,9 @@
         }
     },
     {
-        "svg": "_code_c",
-        "colour": "darkblue",
-        "match": { "fileExtensions": ["c", "h"], "languageIds": ["c"] }
-    },
-    {
-        "svg": "_c_plus_plus",
-        "colour": "darkblue",
-        "match": {
-            "fileExtensions": ["cpp", "c++", "cc", "cxx", "mm"],
-            "languageIds": ["cpp", "objective-cpp"]
-        }
-    },
-    {
-        "svg": "_c_plus_plus",
-        "colour": "purple",
-        "match": { "fileExtensions": ["hh", "hpp", "h++", "hxx"] }
-    },
-    {
-        "svg": "_c_plus_plus",
+        "svg": "pages",
         "colour": "green",
-        "match": { "languageIds": ["cuda-cpp"] }
-    },
-    {
-        "svg": "_yaml",
-        "colour": "yellow",
-        "match": { "fileExtensions": ["yaml", "yml"], "languageIds": ["yaml"] }
-    },
-    {
-        "svg": "_code_css-fill",
-        "colour": "purple",
-        "match": { "fileExtensions": ["css"], "languageIds": ["css"] }
-    },
-    {
-        "svg": "_code_js-fill",
-        "colour": "yellow",
-        "match": {
-            "fileExtensions": ["esx", "js", "cjs", "mjs"],
-            "languageIds": ["javascript"]
-        }
-    },
-    {
-        "svg": "_code_js_map-fill",
-        "colour": "yellow",
-        "match": { "fileExtensions": ["js.map", "mjs.map"] }
-    },
-    {
-        "svg": "_code_ts-fill",
-        "colour": "darkblue",
-        "match": { "fileExtensions": ["ts"], "languageIds": ["typescript"] }
-    },
-    {
-        "svg": "_code_ts",
-        "colour": "darkblue",
-        "match": { "fileExtensions": ["d.ts", "spec.ts"] }
-    },
-    {
-        "svg": "_spreadsheet",
-        "colour": "green",
-        "match": { "fileExtensions": ["numbers", "gnumeric", "xls", "xlsm", "xlsx"] }
-    },
-    {
-        "svg": "table",
-        "colour": "green",
-        "match": { "fileExtensions": ["tsv", "csv"] }
-    },
-    {
-        "svg": "database",
-        "colour": "yellow",
-        "match": {
-            "fileExtensions": ["sql", "sqlite", "accdb", "db", "mdb", "pdb"],
-            "languageIds": ["sql"]
-        }
-    },
-    {
-        "svg": "_code_vb",
-        "colour": "darkblue",
-        "match": { "fileExtensions": ["vb"], "languageIds": ["vb"] }
-    },
-    {
-        "svg": "_toml",
-        "colour": "red",
-        "match": { "fileExtensions": ["toml"], "languageIds": ["toml"] }
-    },
-    {
-        "svg": "_code_php-fill",
-        "colour": "darkblue",
-        "match": { "fileExtensions": ["php"], "languageIds": ["php"] }
-    },
-    {
-        "svg": "description",
-        "colour": "red",
-        "match": { "fileExtensions": ["pdf"] }
-    },
-    {
-        "svg": "sticky_note_2",
-        "colour": "darkgrey",
-        "match": { "fileExtensions": ["note"] }
-    },
-    {
-        "svg": "movie",
-        "colour": "pink",
-        "match": {
-            "fileExtensions": [
-                "avi",
-                "flv",
-                "m2v",
-                "m4v",
-                "mkv",
-                "mov",
-                "mp2",
-                "mp4",
-                "mpe",
-                "mpeg",
-                "mpg",
-                "mpv",
-                "ogg",
-                "ogv",
-                "qt",
-                "rm",
-                "rmvb",
-                "vob",
-                "webm",
-                "wmv",
-                "yuv"
-            ]
-        }
-    },
-    {
-        "svg": "slab_serif",
-        "colour": "purple",
-        "match": {
-            "fileExtensions": [
-                "bmap",
-                "eot",
-                "fnt",
-                "font",
-                "fonts",
-                "mrf",
-                "ntf",
-                "odttf",
-                "otf",
-                "sui",
-                "suit",
-                "ttc",
-                "ttf",
-                "woff",
-                "woff2"
-            ]
-        }
-    },
-    {
-        "svg": "key",
-        "colour": "purple",
-        "match": { "fileExtensions": ["asc", "key", "pem", "pub"] }
-    },
-    {
-        "svg": "description",
-        "colour": "darkblue",
-        "match": { "fileExtensions": ["doc", "docx", "rtf"] }
-    },
-    {
-        "svg": "_code_go",
-        "colour": "darkblue",
-        "match": { "fileExtensions": ["go"], "languageIds": ["go"] }
-    },
-    {
-        "svg": "_vector_box",
-        "colour": "green",
-        "match": { "fileExtensions": ["svg", "eps"] }
-    },
-    {
-        "svg": "_code_csharp-fill",
-        "colour": "purple",
-        "match": { "fileExtensions": ["cs", "csx"], "languageIds": ["csharp"] }
-    },
-    {
-        "svg": "_code_csharp",
-        "colour": "darkgrey",
-        "match": { "fileExtensions": ["csproj"] }
+        "match": { "fileNames": ["favicon.ico", "favicon.svg", "favicon.png"] }
     },
     {
         "svg": "_code_hs",
@@ -314,6 +347,14 @@
         "svg": "_code_java_box",
         "colour": "orange",
         "match": { "fileExtensions": ["jar"] }
+    },
+    {
+        "svg": "_code_groovy",
+        "colour": "orange",
+        "match": {
+            "fileExtensions": ["groovy", "gvy", "gy", "gsh"],
+            "languageIds": ["groovy"]
+        }
     },
     {
         "svg": "folder_zip",
@@ -369,11 +410,6 @@
         }
     },
     {
-        "svg": "link",
-        "colour": "darkgrey",
-        "match": { "fileExtensions": ["url"] }
-    },
-    {
         "svg": "_presentation",
         "colour": "orange",
         "match": {
@@ -398,11 +434,6 @@
         "match": { "fileExtensions": ["lua"], "languageIds": ["lua"] }
     },
     {
-        "svg": "music_note",
-        "colour": "red",
-        "match": { "fileExtensions": ["aiff", "flac", "m4a", "mp3", "wma"] }
-    },
-    {
         "svg": "info",
         "colour": "lightblue",
         "match": { "fileNames": ["README", "readme.md", "readme.md.rendered"] }
@@ -423,6 +454,14 @@
         }
     },
     {
+        "svg": "_tex_alt",
+        "colour": "red",
+        "match": {
+            "fileExtensions": ["dtx", "ins"],
+            "languageIds": ["doctex", "doctex-installer"]
+        }
+    },
+    {
         "svg": "_tex",
         "colour": "darkblue",
         "match": { "languageIds": ["cpp_embedded_latex"] }
@@ -433,17 +472,14 @@
         "match": { "languageIds": ["markdown_latex_combined"] }
     },
     {
-        "svg": "_tex_alt",
-        "colour": "red",
-        "match": {
-            "fileExtensions": ["dtx", "ins"],
-            "languageIds": ["doctex", "doctex-installer"]
-        }
+        "svg": "_lesson",
+        "colour": "yellow",
+        "match": { "fileExtensions": ["bib", "lib"], "languageIds": ["bibtex", "biblatex"] }
     },
     {
-        "svg": "_code_kotlin-fill",
-        "colour": "purple",
-        "match": { "fileExtensions": ["kt"] }
+        "svg": "_lesson_settings",
+        "colour": "darkgrey",
+        "match": { "fileExtensions": ["bst"], "languageIds": ["bibtex-style"] }
     },
     {
         "svg": "_code_qml-fill",
@@ -454,11 +490,6 @@
         "svg": "_code_qml",
         "colour": "green",
         "match": { "fileNames": ["qmldir"] }
-    },
-    {
-        "svg": "_book_code",
-        "colour": "orange",
-        "match": { "fileExtensions": ["ipynb", "qmd", "rmd", "nb", "mlx", "livemd", "knb"] }
     },
     {
         "svg": "diamond",
@@ -547,24 +578,19 @@
         "match": { "fileNames": ["androidmanifest.xml"] }
     },
     {
-        "svg": "_file_diff",
-        "colour": "pink",
-        "match": { "languageIds": ["diff"] }
+        "svg": "apk_document",
+        "colour": "green",
+        "match": { "fileExtensions": ["apk", "aab"] }
+    },
+    {
+        "svg": "_code_kotlin-fill",
+        "colour": "purple",
+        "match": { "fileExtensions": ["kt"] }
     },
     {
         "svg": "arrow_selector_tool",
         "colour": "pink",
         "match": { "fileExtensions": ["ani", "cur", "smes", "cursor"] }
-    },
-    {
-        "svg": "gif_box",
-        "colour": "pink",
-        "match": { "fileExtensions": ["gif", "gifv"] }
-    },
-    {
-        "svg": "apk_document",
-        "colour": "green",
-        "match": { "fileExtensions": ["apk", "aab"] }
     },
     {
         "svg": "check_circle",
@@ -578,7 +604,7 @@
     },
     {
         "svg": "web",
-        "colour": "orange",
+        "colour": "darkgrey",
         "match": { "fileExtensions": ["mhtml", "maff", "webarchive"] }
     },
     {
@@ -588,11 +614,6 @@
             "fileExtensions": ["eml", "msg", "mbox", "ics"],
             "fileNames": [".mailmap"]
         }
-    },
-    {
-        "svg": "downloading",
-        "colour": "fg2",
-        "match": { "fileExtensions": ["!ut", "crdownload", "opdownload", "part", "partial"] }
     },
     {
         "svg": "_file_3d",
@@ -664,6 +685,11 @@
         "match": { "fileNames": [".gitignore-sync", ".gitignore"] }
     },
     {
+        "svg": "_file_diff",
+        "colour": "pink",
+        "match": { "languageIds": ["diff"] }
+    },
+    {
         "svg": "block",
         "colour": "darkgrey",
         "match": {
@@ -724,16 +750,6 @@
         "svg": "desktop_windows",
         "colour": "darkgrey",
         "match": { "fileExtensions": ["desktop"] }
-    },
-    {
-        "svg": "_atom",
-        "colour": "yellow",
-        "match": { "fileExtensions": ["jsx"], "languageIds": ["javascriptreact"] }
-    },
-    {
-        "svg": "_atom",
-        "colour": "darkblue",
-        "match": { "fileExtensions": ["tsx"], "languageIds": ["typescriptreact"] }
     },
     {
         "svg": "_code_python",
@@ -799,11 +815,6 @@
         "match": { "fileNames": ["package-lock.json"] }
     },
     {
-        "svg": "_object_package",
-        "colour": "lightblue",
-        "match": { "fileNames": ["package.json"] }
-    },
-    {
         "svg": "_code_cmake",
         "colour": "darkblue",
         "match": {
@@ -811,6 +822,24 @@
             "fileNames": ["CMakeLists.txt", "CMakeLists.txt.in"],
             "languageIds": ["cmake"]
         }
+    },
+    {
+        "svg": "_vs_code",
+        "colour": "darkblue",
+        "match": {
+            "fileExtensions": [
+                "vsix",
+                "vsixmanifest",
+                "code-workspace",
+                "code-profile",
+                "vstemplate"
+            ]
+        }
+    },
+    {
+        "svg": "_vs_code_off",
+        "colour": "darkblue",
+        "match": { "fileNames": [".vscodeignore", ".vscodeignore-sync"] }
     },
     {
         "svg": "assignment_turned_in",
@@ -823,24 +852,14 @@
         "match": { "fileNames": ["contributing.md", "contributing.md.rendered"] }
     },
     {
+        "svg": "_book_code",
+        "colour": "orange",
+        "match": { "fileExtensions": ["ipynb", "qmd", "rmd", "nb", "mlx", "livemd", "knb"] }
+    },
+    {
         "svg": "history",
         "colour": "darkgrey",
         "match": { "fileNames": ["changelog", "changelog.md", "changelog.md.rendered"] }
-    },
-    {
-        "svg": "pages",
-        "colour": "green",
-        "match": { "fileNames": ["favicon.ico", "favicon.svg", "favicon.png"] }
-    },
-    {
-        "svg": "_lesson",
-        "colour": "yellow",
-        "match": { "fileExtensions": ["bib", "lib"], "languageIds": ["bibtex", "biblatex"] }
-    },
-    {
-        "svg": "_lesson_settings",
-        "colour": "darkgrey",
-        "match": { "fileExtensions": ["bst"], "languageIds": ["bibtex-style"] }
     },
     {
         "svg": "verified",
@@ -856,11 +875,6 @@
         "svg": "build_circle",
         "colour": "darkgrey",
         "match": { "fileNames": ["makefile"], "languageIds": ["makefile"] }
-    },
-    {
-        "svg": "_code_ts_config",
-        "colour": "darkgrey",
-        "match": { "fileNames": ["tsconfig.json"] }
     },
     {
         "svg": "_code_ahk-fill",
@@ -882,6 +896,23 @@
                 "webpack.common.js",
                 "webpackfile.js"
             ]
+        }
+    },
+    {
+        "svg": "_code_docker-fill",
+        "colour": "darkblue",
+        "match": {
+            "fileNames": [
+                "dockerfile",
+                "containerfile",
+                "dockerfile.dev",
+                "dockerfile.prod",
+                "dockerfile.test",
+                "dockerfile.local",
+                "dockerfile.production"
+            ],
+            "fileExtensions": ["dockerfile", "containerfile"],
+            "languageIds": ["dockerfile", "dockercompose"]
         }
     },
     {
@@ -915,23 +946,6 @@
         "match": { "fileNames": [".dockerignore", ".dockerignore-sync"] }
     },
     {
-        "svg": "_code_docker-fill",
-        "colour": "darkblue",
-        "match": {
-            "fileNames": [
-                "dockerfile",
-                "containerfile",
-                "dockerfile.dev",
-                "dockerfile.prod",
-                "dockerfile.test",
-                "dockerfile.local",
-                "dockerfile.production"
-            ],
-            "fileExtensions": ["dockerfile", "containerfile"],
-            "languageIds": ["dockerfile", "dockercompose"]
-        }
-    },
-    {
         "svg": "_code_scala",
         "colour": "red",
         "match": { "fileExtensions": ["scala", "sc", "kojo"], "languageIds": ["scala"] }
@@ -943,15 +957,15 @@
     },
     {
         "svg": "_code_graphql",
+        "colour": "pink",
+        "match": { "fileExtensions": ["gql", "graphql"], "languageIds": ["graphql"] }
+    },
+    {
+        "svg": "_code_graphql",
         "colour": "darkgrey",
         "match": {
             "fileNames": [".graphqlconfig.yml", ".graphqlconfig.yaml", ".graphqlconfig"]
         }
-    },
-    {
-        "svg": "_code_graphql",
-        "colour": "pink",
-        "match": { "fileExtensions": ["gql", "graphql"], "languageIds": ["graphql"] }
     },
     {
         "svg": "_code_eslint",
@@ -976,11 +990,6 @@
         "svg": "_code_eslint_off",
         "colour": "purple",
         "match": { "fileNames": [".eslintignore", ".eslintignore-sync"] }
-    },
-    {
-        "svg": "_code_angular-fill",
-        "colour": "darkgrey",
-        "match": { "fileNames": ["angular-cli.json", ".angular-cli.json"] }
     },
     {
         "svg": "_code_angular-fill",
@@ -1029,6 +1038,11 @@
         "match": { "fileExtensions": ["service.js", "service.ts"] }
     },
     {
+        "svg": "_code_angular-fill",
+        "colour": "darkgrey",
+        "match": { "fileNames": ["angular-cli.json", ".angular-cli.json"] }
+    },
+    {
         "svg": "_code_bun-fill",
         "colour": "palegrey",
         "match": { "fileNames": ["bunfig.toml", ".bunfig.toml"] }
@@ -1037,11 +1051,6 @@
         "svg": "_code_bun_lock-fill",
         "colour": "palegrey",
         "match": { "fileNames": ["bun.lock", "bun.lockb"], "fileExtensions": ["lockb"] }
-    },
-    {
-        "svg": "lock",
-        "colour": "darkgrey",
-        "match": { "fileExtensions": ["lock"] }
     },
     {
         "svg": "_code_nix",
@@ -1057,40 +1066,6 @@
         "svg": "_code_nix_lock",
         "colour": "darkblue",
         "match": { "fileNames": ["flake.lock"] }
-    },
-    {
-        "svg": "_code_groovy",
-        "colour": "orange",
-        "match": {
-            "fileExtensions": ["groovy", "gvy", "gy", "gsh"],
-            "languageIds": ["groovy"]
-        }
-    },
-    {
-        "svg": "_vs_code",
-        "colour": "darkblue",
-        "match": {
-            "fileExtensions": [
-                "vsix",
-                "vsixmanifest",
-                "code-workspace",
-                "code-profile",
-                "vstemplate"
-            ]
-        }
-    },
-    {
-        "svg": "_vs_code_off",
-        "colour": "darkblue",
-        "match": { "fileNames": [".vscodeignore", ".vscodeignore-sync"] }
-    },
-    {
-        "svg": "_code_csharp_blazor",
-        "colour": "orange",
-        "match": {
-            "fileExtensions": ["cshtml", "razor", "vbhtml"],
-            "languageIds": ["razor", "aspnetcorerazor"]
-        }
     },
     {
         "svg": "_yarn_ball",
@@ -1135,5 +1110,30 @@
         "svg": "robot",
         "colour": "darkgrey",
         "match": { "fileNames": ["robots.txt"] }
+    },
+    {
+        "svg": "key",
+        "colour": "purple",
+        "match": { "fileExtensions": ["asc", "key", "pem", "pub"] }
+    },
+    {
+        "svg": "view_headline",
+        "colour": "lightblue",
+        "match": { "languageIds": ["jsonl"], "fileExtensions": ["jsonl"] }
+    },
+    {
+        "svg": "lock",
+        "colour": "darkgrey",
+        "match": { "fileExtensions": ["lock"] }
+    },
+    {
+        "svg": "link",
+        "colour": "darkgrey",
+        "match": { "fileExtensions": ["url"] }
+    },
+    {
+        "svg": "downloading",
+        "colour": "fg2",
+        "match": { "fileExtensions": ["!ut", "crdownload", "opdownload", "part", "partial"] }
     }
 ]
