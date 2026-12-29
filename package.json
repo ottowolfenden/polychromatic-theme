@@ -9,7 +9,7 @@
     },
     "license": "Apache-2.0",
     "icon": "assets/icons/lightblue.png",
-    "version": "8.13.3",
+    "version": "8.13.4",
     "engines": {
         "vscode": "^1.61.0"
     },
