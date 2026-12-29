@@ -26,7 +26,7 @@ The following are the options for installing Polychromatic Theme (choose one).
     ```
 - Or open the Extensions tab (Ctrl + Shift + X) and search for "Polychromatic Theme".
 - Or install from [Open VSX](https://open-vsx.org/extension/ottowolfenden/polychromatic-theme) (for VSCodium and other VS Code forks). The theme can also be installed from Open VSX via the Extensions tab in VS Code forks.
-- Or install from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ottowolfenden.polychromatic-theme).
+- Or install from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ottowolfenden.polychromatic-theme).
 - Or download the VSIX file from [Releases](https://github.com/ottowolfenden/polychromatic-theme/releases), then run "Extensions: Install from VSIX" in the command palette and select the VSIX file.
 
 Polychromatic Theme is supported on the web version of VS Code ([vscode.dev](https://vscode.dev/)) and can be installed from the Extensions tab or with the other options above.
@@ -43,7 +43,7 @@ The screenshots below are examples of the light and dark colour theme applied wi
 ![csharp in light theme](assets/screenshots/2-light.png)
 
 ## File icon theme preview
-Below are previews of the icons included in the light and dark file icon theme (non-mono versions). Refer to [icon-defs.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/file-icon-theme/src/icon-defs.json) for how icons are mapped to filenames, file extensions and language IDs.
+Below are previews of the icons included in the light and dark file icon theme (non-mono versions). Refer to [icon-defs.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/file-icon-theme/src/icon-defs.json) for how icons are mapped to filenames, file extensions and language IDs (the icons below are in the same order as in the JSON file).
 
 ![file icons preview in dark theme](file-icon-theme/dist/previews/dark.png)
 
@@ -73,29 +73,9 @@ The full list of themes provided by this extension and the settings values are b
     ```
     Setting the font on Windows and macOS is more complex; refer to this Stack Overflow post: [How to change the font of Visual Studio Code's UI?](https://stackoverflow.com/questions/57008558/how-to-change-the-font-of-visual-studio-codes-ui).
 - The editor font family used in the screenshots is Consolas which is included in Windows but must be installed on Linux and macOS. Once installed it can be set by adding `"editor.fontFamily": "Consolas"` to settings.json.
-- On the first install or when running the "Polychromatic Theme: Apply Theme Settings" command, the settings below will be applied globally. If you edit these after installation, your changes will persist.
-
-    ```json
-    {
-        "workbench.colorTheme": "polychromatic-dark-colour-theme",
-        "workbench.preferredDarkColorTheme": "polychromatic-dark-colour-theme",
-        "workbench.preferredLightColorTheme": "polychromatic-light-colour-theme",
-        "workbench.preferredHighContrastColorTheme": "polychromatic-dark-colour-theme",
-        "workbench.preferredHighContrastLightColorTheme": "polychromatic-light-colour-theme",
-        "workbench.iconTheme": "polychromatic-file-icon-theme",
-        "workbench.productIconTheme": "polychromatic-product-icon-theme",
-        "workbench.shadows": false,
-        "workbench.experimental.modernUI": true,
-        "workbench.modernUIFrostedGlass": false,
-        "workbench.experimental.modernUIEditorTabStyle": "connected",
-        "markdown.preview.fontFamily": "'Google Sans Flex', sans-serif",
-        "window.autoDetectColorScheme": true,
-        "[shellscript]": {
-            "editor.defaultColorDecorators": "never",
-            "editor.bracketPairColorization.enabled": false
-        }
-    }
-    ```
+- On the first install or when running the "Polychromatic Theme: Apply Theme Settings" command, the settings in [settings.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/settings.json) (in this project's root) will be applied globally. If you edit these after installation, your changes will persist.
+- AI was not used for scripting, icons, text or any other purpose at all in this project.
+- To contribute icons to this project, first submit a PR with the icons in the [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) repository. When merged, add icon definitions to [file-icon-theme/src/icon-defs.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/file-icon-theme/src/icon-defs.json) or [product-icon-theme/src/codicon-mapping.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/product-icon-theme/src/codicon-mapping.json) depending on whether the icon is for the file icon theme or product icon theme. Finally, run `npm run build` and submit a PR to this repository.
 
 ## Credit
 - The product icon theme and file icon theme use [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) which uses [Material Symbols](https://fonts.google.com/icons) (both licensed under the Apache License 2.0).
