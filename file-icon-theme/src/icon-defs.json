@@ -65,7 +65,21 @@
     {
         "svg": "_code_ts_config",
         "colour": "darkgrey",
-        "match": { "fileNames": ["tsconfig.json"] }
+        "match": {
+            "fileNames": [
+                "tsconfig.json",
+                "tsconfig.app.json",
+                "tsconfig.node.json",
+                "tsconfig.eslint.json",
+                "tsconfig.test.json",
+                "tsconfig.spec.json",
+                "tsconfig.build.json",
+                "tsconfig.dev.json",
+                "tsconfig.lib.json",
+                "tsconfig.worker.json",
+                "tsconfig.types.json"
+            ]
+        }
     },
     {
         "svg": "_atom",
