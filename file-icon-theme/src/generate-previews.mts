@@ -52,7 +52,7 @@ await Promise.all(
         );
 
         await writeFile(
-            `../dist/previews/${outName}`,
+            `../../assets/previews/${outName}`,
             new XMLSerializer().serializeToString(doc)
         );
         console.log(`generated previews/${outName}`);

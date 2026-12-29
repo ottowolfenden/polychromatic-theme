@@ -45,9 +45,9 @@ The screenshots below are examples of the light and dark colour theme applied wi
 ## File icon theme preview
 Below are previews of the icons included in the light and dark file icon theme (non-mono versions). Refer to [icon-defs.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/file-icon-theme/src/icon-defs.json) for how icons are mapped to filenames, file extensions and language IDs (the icons below are in the same order as in the JSON file).
 
-![file icons preview in dark theme](file-icon-theme/dist/previews/dark.png)
+![file icons preview in dark theme](assets/previews/dark.png)
 
-![file icons preview in light theme](file-icon-theme/dist/previews/light.png)
+![file icons preview in light theme](assets/previews/light.png)
 
 ## Applying the theme
 On first install, the themes should be set automatically, but if this fails, launch the command palette with Ctrl + Shift + P and search for "Polychromatic Theme: Apply Theme Settings". It is recommended to use this command because it also fixes bracket colours in bash and makes other changes which won't be applied if setting themes individually.

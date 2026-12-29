@@ -17,15 +17,15 @@ for arg in "$@"; do
             ./fetch-svgs.sh &&
             npx --silent tsc && {
                 node validate.mjs || exit 1
-                rm -rf ../dist/{svgs,previews}
-                mkdir -p ../dist/svgs/{dark,light,dark-mono,light-mono} ../dist/previews
+                rm -rf ../dist/svgs ../../assets/previews
+                mkdir -p ../dist/svgs/{dark,light,dark-mono,light-mono} ../../assets/previews
                 node generate-svgs.mjs
                 node generator.mjs
                 ./generate-test-files.sh
                 node generate-previews.mjs &&
-                for f in ../dist/previews/*.svg; do
+                for f in ../../assets/previews/*.svg; do
                     base="$(basename "${f%.svg}")"
-                    magick -density 600 "$f" "../dist/previews/$base.png" &&
+                    magick -density 600 "$f" "../../assets/previews/$base.png" &&
                     printf 'converted previews/%s.svg to previews/%s.png\n' "$base" "$base"
                 done
             }

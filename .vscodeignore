@@ -12,4 +12,4 @@ old*.json
 **/*.mts
 defs.mjs
 set-pkg-readme.sh
-file-icon-theme/dist/previews/*.svg
+assets/previews/*.svg
