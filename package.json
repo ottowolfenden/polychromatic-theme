@@ -65,11 +65,11 @@
     "devDependencies": {
         "@material-design-icons/scripts": "^0.5.2",
         "@types/node": "^26.6.12",
+        "@vscode/vsce": "^4.1.1",
         "@xmldom/xmldom": "^0.9.12",
         "ovsx": "^1.5.0",
         "sharp": "^0.35.6",
-        "typescript": "^7.0.2",
-        "vsce": "^2.15.0"
+        "typescript": "^7.0.2"
     },
     "scripts": {
         "build": "npm-scripts/build.sh",
