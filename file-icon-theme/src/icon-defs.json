@@ -285,7 +285,7 @@
     {
         "svg": "_vector_box",
         "colour": "green",
-        "match": { "fileExtensions": ["svg", "eps"] }
+        "match": { "fileExtensions": ["svg", "eps", "glif"] }
     },
     {
         "svg": "image",
@@ -1152,6 +1152,11 @@
         "svg": "view_headline",
         "colour": "lightblue",
         "match": { "languageIds": ["jsonl"], "fileExtensions": ["jsonl"] }
+    },
+    {
+        "svg": "design_services",
+        "colour": "darkblue",
+        "match": { "fileExtensions": ["designspace"] }
     },
     {
         "svg": "lock",
