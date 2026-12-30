@@ -311,7 +311,7 @@
     "newline": "keyboard_return",
     "no-newline": "keyboard_tab_rtl",
     "note": "sticky_note_2",
-    "notebook": "collections_bookmark",
+    "notebook": "_book_code",
     "notebook-template": "auto_stories",
     "octoface": null,
     "open-preview": "split_scene",
