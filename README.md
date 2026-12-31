@@ -41,18 +41,18 @@ Polychromatic Theme is supported on the web version of VS Code ([vscode.dev](htt
 ## Screenshots
 The screenshots below are examples of the light and dark colour theme applied with the colour file icon theme and product icon theme (UI is scaled up in the screenshots).
 
-![typescript in dark theme](assets/screenshots/1-dark.png)
-![typescript in light theme](assets/screenshots/1-light.png)
+<img src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/screenshots/1-dark.png" alt="typescript in dark theme">
+<img src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/screenshots/1-light.png" alt="typescript in light theme">
 
-![csharp in dark theme](assets/screenshots/2-dark.png)
-![csharp in light theme](assets/screenshots/2-light.png)
+<img src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/screenshots/2-dark.png" alt="csharp in dark theme">
+<img src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/screenshots/2-light.png" alt="csharp in light theme">
 
 ## File icon theme preview
 Below are previews of the icons included in the light and dark file icon theme (non-mono versions). Refer to [icon-defs.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/file-icon-theme/src/icon-defs.json) for how icons are mapped to filenames, file extensions and language IDs (the icons below are in the same order as in the JSON file).
 
-![file icons preview in dark theme](assets/previews/dark.webp)
+<img src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/previews/dark.webp" alt="file icons preview in dark theme">
 
-![file icons preview in light theme](assets/previews/light.webp)
+<img src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/previews/light.webp" alt="file icons preview in light theme">
 
 ## Applying the theme
 On first install, the themes should be set automatically, but if this fails, launch the command palette with Ctrl + Shift + P and search for "Polychromatic Theme: Apply Theme Settings". It is recommended to use this command because it also fixes bracket colours in bash and makes other changes which won't be applied if setting themes individually.
@@ -89,12 +89,12 @@ The full list of themes provided by this extension and the settings values are b
 
 <br>
 <div align="center">
-    <img width="9%" src="assets/icons/red.png">&nbsp;&nbsp;
-    <img width="9%" src="assets/icons/orange.png">&nbsp;&nbsp;
-    <img width="9%" src="assets/icons/yellow.png">&nbsp;&nbsp;
-    <img width="9%" src="assets/icons/green.png">&nbsp;&nbsp;
-    <img width="9%" src="assets/icons/lightblue.png">&nbsp;&nbsp;
-    <img width="9%" src="assets/icons/darkblue.png">&nbsp;&nbsp;
-    <img width="9%" src="assets/icons/purple.png">&nbsp;&nbsp;
-    <img width="9%" src="assets/icons/pink.png">
+    <img width="9%" src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/icons/red.png">&nbsp;&nbsp;
+    <img width="9%" src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/icons/orange.png">&nbsp;&nbsp;
+    <img width="9%" src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/icons/yellow.png">&nbsp;&nbsp;
+    <img width="9%" src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/icons/green.png">&nbsp;&nbsp;
+    <img width="9%" src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/icons/lightblue.png">&nbsp;&nbsp;
+    <img width="9%" src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/icons/darkblue.png">&nbsp;&nbsp;
+    <img width="9%" src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/icons/purple.png">&nbsp;&nbsp;
+    <img width="9%" src="https://github.com/ottowolfenden/polychromatic-theme/raw/HEAD/assets/icons/pink.png">
 </div>

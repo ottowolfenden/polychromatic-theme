@@ -2,7 +2,7 @@
 .vscode
 .github
 npm-scripts
-assets/title
+assets
 
 .gitignore
 colours.json
@@ -12,4 +12,5 @@ old*.json
 **/*.mts
 defs.mjs
 set-pkg-readme.sh
-assets/previews/*.svg
+requirements.txt
+settings.json
