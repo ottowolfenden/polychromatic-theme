@@ -13,4 +13,3 @@ old*.json
 defs.mjs
 set-pkg-readme.sh
 requirements.txt
-settings.json
