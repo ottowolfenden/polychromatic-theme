@@ -12,7 +12,7 @@ cd "$(dirname "${BASH_SOURCE[0]}")"/../dist || exit
 )
 
 fonts=(material-symbols-extended-24px.ttf material-symbols-extended-24px-fill.ttf)
-msegithub="https://raw.githubusercontent.com/ottowolfenden/material-symbols-extended/refs/heads/main/"
+msegithub="https://raw.githubusercontent.com/ottowolfenden/material-symbols-extended-legacy/refs/heads/main/"
 json="ligature-codepoints.json"
 
 curl -fsSL "$msegithub/$json" -o "../src/$json" &&

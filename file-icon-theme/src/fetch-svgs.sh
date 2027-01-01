@@ -6,7 +6,7 @@ shopt -s nullglob
 mkdir -p src/svgs
 
 tmp=$(mktemp)
-mse="https://github.com/ottowolfenden/material-symbols-extended/raw/refs/heads/main"
+mse="https://github.com/ottowolfenden/material-symbols-extended-legacy/raw/refs/heads/main"
 basesvgs=(src/svgs/[!_]*.svg)
 
 (

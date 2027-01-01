@@ -71,7 +71,7 @@ The full list of themes provided by this extension and the settings values are b
     - Polychromatic Product Icon Theme (`polychromatic-product-icon-theme`)
 
 ## Contributing
-To contribute icons to this project, first submit a PR with the icons in the [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) repository. When merged, add icon definitions to [file-icon-theme/src/icon-defs.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/file-icon-theme/src/icon-defs.json) or [product-icon-theme/src/codicon-mapping.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/product-icon-theme/src/codicon-mapping.json) depending on whether the icon is for the file icon theme or product icon theme. Finally, run `npm run build` and submit a PR to this repository.
+To contribute icons to this project, first submit a PR with the icons in the [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended-legacy) repository. When merged, add icon definitions to [file-icon-theme/src/icon-defs.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/file-icon-theme/src/icon-defs.json) or [product-icon-theme/src/codicon-mapping.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/product-icon-theme/src/codicon-mapping.json) depending on whether the icon is for the file icon theme or product icon theme. Finally, run `npm run build` and submit a PR to this repository.
 
 To build the project from source, you must be using Linux, WSL or macOS (scripts have only been tested on Linux) because bash is used. First, install dependencies with `npm i`. Ensure python is installed with `python --version` as it is required for the font manipulation (dependencies are installed dynamically). Then, run `npm run build` to build all themes, or pass `colour`, `file`, `product` in any combination to build the colour, file icon and product icon themes respectively.
 
@@ -92,7 +92,7 @@ To package the extension, run `npm run package`. Once packaged, right click on t
 - AI was not used for scripting, icons, text or any other purpose at all in this project.
 
 ## Credit
-- The product icon theme and file icon theme use [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) which uses [Material Symbols](https://fonts.google.com/icons) (both licensed under the Apache License 2.0).
+- The product icon theme and file icon theme use [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended-legacy) which uses [Material Symbols](https://fonts.google.com/icons) (both licensed under the Apache License 2.0).
 - Colour scheme for dark theme originally from [Material Theme](https://github.com/t3dotgg/vsc-material-but-i-wont-sue-you) (specifically Material Theme Darker).
 
 <br>
