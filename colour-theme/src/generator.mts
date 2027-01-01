@@ -16,7 +16,7 @@ const normalise = (token: SemanticToken): Exclude<SemanticToken, ColourKey> =>
 const toHexString = (str: string, mode: Mode) => {
     if (str.endsWith("@0")) return "#fff0";
     const [key, percent] = str.split("@") as [ColourKey | undefined, string | undefined];
-    if (!key) throw new Error(`invalid colour ${key} ${str}`);
+    if (!key) throw new Error(`invalid colour ${key}`);
     const hex = key && key in colours ? colours[key][mode] : key;
     if (!percent) return hex;
     const alpha = Math.round(+percent * 2.55)
@@ -60,11 +60,8 @@ const [lightTheme, darkTheme] = modes.map(mode => ({
                 ? { foreground: toHexString(foreground, mode), fontStyle }
                 : toHexString(foreground, mode)
     ),
-    colors: mergeMap(
-        [colourTheme, colourThemeOverrides[mode]].map(o =>
-            valuesMap(o.colors ?? {}, normalise)
-        ),
-        colors => valuesMap(colors, v => toHexString(v, mode))
+    colors: mergeMap([colourTheme.colors ?? {}, colourThemeOverrides[mode].colors ?? {}], v =>
+        toHexString(v, mode)
     )
 }));
 
