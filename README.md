@@ -70,6 +70,16 @@ The full list of themes provided by this extension and the settings values are b
 - Product Icon Themes
     - Polychromatic Product Icon Theme (`polychromatic-product-icon-theme`)
 
+## Contributing
+To contribute icons to this project, first submit a PR with the icons in the [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) repository. When merged, add icon definitions to [file-icon-theme/src/icon-defs.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/file-icon-theme/src/icon-defs.json) or [product-icon-theme/src/codicon-mapping.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/product-icon-theme/src/codicon-mapping.json) depending on whether the icon is for the file icon theme or product icon theme. Finally, run `npm run build` and submit a PR to this repository.
+
+To build the project from source, you must be using Linux, WSL or macOS (scripts have only been tested on Linux) because bash is used. First, install dependencies with `npm i`. Ensure python is installed with `python --version` as it is required for the font manipulation (dependencies are installed dynamically). Then, run `npm run build` to build all themes, or pass `colour`, `file`, `product` in any combination to build the colour, file icon and product icon themes respectively.
+
+To test the extension, run "Debug: Select and Start Debugging" in the command palette (Ctrl + Shift + P) and selecting "Launch Extension".
+
+To package the extension, run `npm run package`. Once packaged, right click on the VSIX generated and select "Install Extension VSIX".
+
+
 ## Notes
 - The UI font in the screenshots is Google Sans Flex. It isn't possible to set the UI font via a theme or extension without modifying the VS Code installation and triggering a warning, so I haven't implemented that. To set the font on Linux simply download and install the font ([Google Fonts](https://fonts.google.com/specimen/Google+Sans+Flex?preview.script=Latn)) then run the following command (this works if you aren't using GNOME but `gsettings` must be installed).
 
@@ -80,8 +90,6 @@ The full list of themes provided by this extension and the settings values are b
 - The editor font family used in the screenshots is Consolas which is included in Windows but must be installed on Linux and macOS. Once installed it can be set by adding `"editor.fontFamily": "Consolas"` to settings.json.
 - On the first install or when running the "Polychromatic Theme: Apply Theme Settings" command, the settings in [settings.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/settings.json) (in this project's root) will be applied globally. If you edit these after installation, your changes will persist.
 - AI was not used for scripting, icons, text or any other purpose at all in this project.
-- To contribute icons to this project, first submit a PR with the icons in the [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) repository. When merged, add icon definitions to [file-icon-theme/src/icon-defs.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/file-icon-theme/src/icon-defs.json) or [product-icon-theme/src/codicon-mapping.json](https://github.com/ottowolfenden/polychromatic-theme/blob/main/product-icon-theme/src/codicon-mapping.json) depending on whether the icon is for the file icon theme or product icon theme. Finally, run `npm run build` and submit a PR to this repository.
-- To build the project, simply run `npm i` to install dependencies, then `npm run build` to build all themes, or `npm run build colour`, `npm run build file`, `npm run build product` to build the colour, file icon and product icon themes respectively. You can test the extension by running "Debug: Select and Start Debugging" in the command palette (Ctrl + Shift + P) and package it with `npm run package`. Once packaged, right click on the VSIX generated and select "Install Extension VSIX".
 
 ## Credit
 - The product icon theme and file icon theme use [Material Symbols Extended](https://github.com/ottowolfenden/material-symbols-extended) which uses [Material Symbols](https://fonts.google.com/icons) (both licensed under the Apache License 2.0).
