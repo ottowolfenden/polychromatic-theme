@@ -1,13 +1,22 @@
-import type { ColourKey, Mode } from "../../defs.mjs";
-import { colours, modes, entriesMap, valuesMap } from "../../defs.mjs";
 import { writeFile } from "node:fs/promises";
-import base from "./base.json" with { type: "json" };
-import overrides from "./overrides.json" with { type: "json" };
+import type { ColourKey, Mode, SemanticToken } from "../../defs.mjs";
+import {
+    colours,
+    modes,
+    entriesMap,
+    valuesMap,
+    mergeMap,
+    colourTheme,
+    colourThemeOverrides
+} from "../../defs.mjs";
 
-const toHexString = (str: string, mode: Mode, { strict } = { strict: true }) => {
+const normalise = (token: SemanticToken): Exclude<SemanticToken, ColourKey> =>
+    typeof token === "string" ? { foreground: token } : token;
+
+const toHexString = (str: string, mode: Mode) => {
     if (str.endsWith("@0")) return "#fff0";
     const [key, percent] = str.split("@") as [ColourKey | undefined, string | undefined];
-    if (!key || (!(key in colours) && strict)) throw new Error(`invalid colour ${key}`);
+    if (!key) throw new Error(`invalid colour ${key} ${str}`);
     const hex = key && key in colours ? colours[key][mode] : key;
     if (!percent) return hex;
     const alpha = Math.round(+percent * 2.55)
@@ -16,20 +25,47 @@ const toHexString = (str: string, mode: Mode, { strict } = { strict: true }) => 
     return `${hex}${alpha}`.toLowerCase();
 };
 
+[
+    ...Object.values(colourTheme.semanticTokenColors ?? {})
+        .map(normalise)
+        .map(v => v.foreground),
+    ...Object.values(colourTheme.tokenColors ?? []).flatMap(v => [
+        v.settings.foreground,
+        v.settings.foreground
+    ]),
+    ...Object.values(colourTheme.colors ?? {})
+]
+    .filter(v => v !== undefined)
+    .forEach(v => toHexString(v, "dark") + toHexString(v, "light"));
+
 const [lightTheme, darkTheme] = modes.map(mode => ({
-    ...overrides[mode],
-    ...base,
-    tokenColors: [...base.tokenColors, ...overrides[mode].tokenColors].map(obj => ({
+    ...colourThemeOverrides[mode],
+    ...colourTheme,
+    tokenColors: [
+        ...(colourTheme.tokenColors ?? []),
+        ...(colourThemeOverrides[mode].tokenColors ?? [])
+    ].map(obj => ({
         ...obj,
         settings: entriesMap(obj.settings, ([k, v]) => [
             k,
             ["foreground", "background"].includes(k) ? toHexString(v, mode) : v
         ])
     })),
-    colors: {
-        ...valuesMap(base.colors, v => toHexString(v, mode)),
-        ...valuesMap(overrides[mode].colors, v => toHexString(v, mode, { strict: false }))
-    }
+    semanticTokenColors: mergeMap(
+        [colourTheme, colourThemeOverrides[mode]].map(o =>
+            valuesMap(o.semanticTokenColors ?? {}, normalise)
+        ),
+        ({ foreground, fontStyle }) =>
+            fontStyle
+                ? { foreground: toHexString(foreground, mode), fontStyle }
+                : toHexString(foreground, mode)
+    ),
+    colors: mergeMap(
+        [colourTheme, colourThemeOverrides[mode]].map(o =>
+            valuesMap(o.colors ?? {}, normalise)
+        ),
+        colors => valuesMap(colors, v => toHexString(v, mode))
+    )
 }));
 
 await writeFile("../dist/light.json", JSON.stringify(lightTheme));
