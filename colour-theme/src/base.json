@@ -627,6 +627,7 @@
             "settings": { "foreground": "darkblue" }
         }
     ],
+    "semanticTokenColors": { "module": "yellow" },
     "colors": {
         "editorBracketHighlight.foreground1": "brightyellow",
         "editorBracketHighlight.foreground2": "brightpurple",

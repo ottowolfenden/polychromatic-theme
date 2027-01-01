@@ -1,7 +1,6 @@
 {
     "dark": {
         "name": "Polychromatic Theme Dark",
-        "tokenColors": [],
         "colors": {
             "input.background": "#28282880",
             "button.hoverBackground": "#6cc0e1",
@@ -10,7 +9,6 @@
     },
     "light": {
         "name": "Polychromatic Theme Light",
-        "tokenColors": [],
         "colors": {
             "input.background": "#e5e5e5b0",
             "button.hoverBackground": "#5497ff",
