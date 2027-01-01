@@ -10,6 +10,5 @@ old*.json
 **/tsconfig.json
 **/*.ts
 **/*.mts
-defs.mjs
 set-pkg-readme.sh
 requirements.txt

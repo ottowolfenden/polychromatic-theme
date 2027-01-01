@@ -5,9 +5,9 @@
         "module": "nodenext",
         "moduleResolution": "nodenext",
         "lib": ["es2022"],
+        "noEmit": true,
         "strict": true,
         "removeComments": true,
-        "noEmitOnError": true,
         "noUncheckedIndexedAccess": true,
         "exactOptionalPropertyTypes": true,
         "noImplicitReturns": true,
@@ -20,5 +20,5 @@
         "types": ["node"]
     },
     "include": ["**/*.mts", "**/*.json"],
-    "exclude": ["./node_modules/**"]
+    "exclude": ["node_modules"]
 }

@@ -5,21 +5,21 @@
             "label": "Build themes",
             "type": "process",
             "command": "bash",
-            "args": ["-c", "npm run --silent build -- ${input:build}"],
+            "args": ["-c", "npm run build -- ${input:build}"],
             "problemMatcher": []
         },
         {
             "label": "Package to VSIX",
             "type": "process",
             "command": "bash",
-            "args": ["-c", "npm run --silent package"],
+            "args": ["-c", "npm run package"],
             "problemMatcher": []
         },
         {
             "label": "Publish release",
             "type": "process",
             "command": "bash",
-            "args": ["-c", "npm run --silent release -- ${input:release}"],
+            "args": ["-c", "npm run release -- ${input:release}"],
             "problemMatcher": []
         }
     ],
